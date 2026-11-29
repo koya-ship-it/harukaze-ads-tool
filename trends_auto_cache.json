@@ -3278,69 +3278,2328 @@
   ]
  },
  "ceo_ai_chatgpt": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 1306,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 1301,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/Dfow1snPzGg/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "仕事でAIを使う時のNG行動②👇フルはコメント欄から #AIツール #効率化 #生成AI",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 1294,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.99,
+    "postedAt": "2026-11-12T18:45:28+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Db-feJuP_Vq/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Copilotを使いこなす完全版⑥👇フルはコメント欄から #AIツール #効率化 #Copilot",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 994,
+    "likes": 2,
+    "comments": 1,
+    "ratio": 0.76,
+    "postedAt": "2026-08-13T19:11:20+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcQdN-pvzmH/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Copilotを使いこなす完全版⑨👇フルはコメント欄から #AIツール #効率化 #Copilot",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 764,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.59,
+    "postedAt": "2026-08-20T18:37:56+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd3fBnrz0O-/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "会社運営で使えるClaude Skills①👇フルはコメント欄から #AIツール #効率化 #Claude",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 510,
+    "likes": 3,
+    "comments": 1,
+    "ratio": 0.39,
+    "postedAt": "2026-09-29T18:55:03+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd8uoLETRuR/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "会社運営で使えるClaude Skills②👇フルはコメント欄から #AIツール #効率化 #Claude",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 493,
+    "likes": 3,
+    "comments": 1,
+    "ratio": 0.38,
+    "postedAt": "2026-10-01T19:47:35+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DddvYSlSgJP/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "管理職のためのClaude Code活用⑥👇フルはコメント欄から #AIツール #効率化 #ClaudeCode",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 326,
+    "likes": 1,
+    "comments": 1,
+    "ratio": 0.25,
+    "postedAt": "2026-09-19T18:58:10+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/De35R44PGdu/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "NotebookLMプロの活用法③👇フルはコメント欄から #AIツール #効率化 #NotebookLM",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 316,
+    "likes": 2,
+    "comments": 1,
+    "ratio": 0.24,
+    "postedAt": "2026-10-24T19:16:23+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfjuvUGPr7R/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "仕事でAIを使う時のNG行動①👇フルはコメント欄から #AIツール #効率化 #生成AI",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 298,
+    "likes": 1,
+    "comments": 1,
+    "ratio": 0.23,
+    "postedAt": "2026-11-10T19:50:31+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df1osONvgcI/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "仕事でAIを使う時のNG行動④👇フルはコメント欄から #AIツール #効率化 #生成AI",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 292,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.22,
+    "postedAt": "2026-11-17T18:43:55+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfJ2NEPPmXE/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Gemini×NotebookLM連携術②👇フルはコメント欄から #AIツール #効率化 #Gemini",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 269,
+    "likes": 1,
+    "comments": 1,
+    "ratio": 0.21,
+    "postedAt": "2026-10-31T18:35:24+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dc5sfd4zhEJ/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "業務で使えるAntigravity活用術⑥👇フルはコメント欄から #AIツール #効率化 #Antigravity",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 262,
+    "likes": 1,
+    "comments": 1,
+    "ratio": 0.2,
+    "postedAt": "2026-09-05T18:59:45+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df61bltvcyd/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "仕事でAIを使う時のNG行動⑤👇フルはコメント欄から #AIツール #効率化 #生成AI",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 253,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.19,
+    "postedAt": "2026-11-19T19:11:33+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfWzTuWvVPK/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Gemini×NotebookLM連携術④👇フルはコメント欄から #AIツール #効率化 #Gemini",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 250,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.19,
+    "postedAt": "2026-11-05T19:20:17+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeboQH9Plyk/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Excel業務をAIで自動化②👇フルはコメント欄から #AIツール #効率化 #Excel",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 253,
+    "likes": 1,
+    "comments": 1,
+    "ratio": 0.19,
+    "postedAt": "2026-10-13T19:48:53+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Db5WFuMPrQP/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Copilotを使いこなす完全版⑤👇フルはコメント欄から #AIツール #効率化 #Copilot",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 243,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.19,
+    "postedAt": "2026-08-11T19:13:10+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dfbmaijv0TF/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Gemini×NotebookLM連携術⑤👇フルはコメント欄から #AIツール #効率化 #Gemini",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 238,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.18,
+    "postedAt": "2026-11-07T16:03:50+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfRnL34PdyG/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Gemini×NotebookLM連携術③👇フルはコメント欄から #AIツール #効率化 #Gemini",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 231,
+    "likes": 1,
+    "comments": 1,
+    "ratio": 0.18,
+    "postedAt": "2026-11-03T18:58:57+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DdYoRPcvyYz/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "管理職のためのClaude Code活用⑤👇フルはコメント欄から #AIツール #効率化 #ClaudeCode",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 217,
+    "likes": 1,
+    "comments": 1,
+    "ratio": 0.17,
+    "postedAt": "2026-09-17T19:19:48+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DdGk0f6P1B7/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "管理職のためのClaude Code活用②👇フルはコメント欄から #AIツール #効率化 #ClaudeCode",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 220,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.17,
+    "postedAt": "2026-09-10T19:02:55+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcijubkPVbW/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "業務で使えるAntigravity活用術②👇フルはコメント欄から #AIツール #効率化 #Antigravity",
+    "username": "ceo_ai_chatgpt",
+    "followers": 1301,
+    "views": 225,
+    "likes": 0,
+    "comments": 1,
+    "ratio": 0.17,
+    "postedAt": "2026-08-27T19:21:07+09:00"
+   }
+  ]
  },
  "koba.blog": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 1074,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 1075,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/CurAXwUsJ-N/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "←オカンでもできる こんにちは、こばです！ 今回はオカンでもできたインスタの収益方法紹介します！ 今回の投稿内容 ①身の回りの中から商品を選ぶ ②Amazonアソシエイトと検索する",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 4130,
+    "likes": 89,
+    "comments": 0,
+    "ratio": 3.84,
+    "postedAt": "2023-07-14T18:00:31+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Cu9CLEHgkSd/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "↑ブログで月3万攻略 こんにちは、こばです！ 楽天で売っている商品を紹介して 相手が買ってくれたら売り上げのMAX20％をもらえます。 ぶっちゃけこれ極めれば 海外旅行にバンバン行",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 2197,
+    "likes": 55,
+    "comments": 0,
+    "ratio": 2.04,
+    "postedAt": "2023-07-21T18:02:38+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CvZWrjKyVW2/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "↑ブログで月3万攻略 こんにちは、こばです！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返そう！ 今回はドラマを見るだけで月３万円を作る攻略法を解説！ ぶっち",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 2167,
+    "likes": 42,
+    "comments": 0,
+    "ratio": 2.02,
+    "postedAt": "2023-08-01T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CvWzCgoSlgW/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "↑ブログで月3万攻略 こんにちは、こばです！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返そう！ 今回はChatGPTを使った月３万円を作る方法を紹介 ①A8",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 2000,
+    "likes": 38,
+    "comments": 3,
+    "ratio": 1.86,
+    "postedAt": "2023-07-31T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Cv_-neeS9sg/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は『自動でマニュアルを作成する方法』を紹介 マニュアルを作るのって超めんどく",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 1883,
+    "likes": 30,
+    "comments": 17,
+    "ratio": 1.75,
+    "postedAt": "2023-08-16T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CwPbYQeS1pG/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は『Youtubeの作業BGM動画の作り方』を紹介 AI使えば、誰でも簡単に",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 1765,
+    "likes": 73,
+    "comments": 84,
+    "ratio": 1.64,
+    "postedAt": "2023-08-22T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Cu34l1rRzTd/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "←アニメ好き必見 こんにちは、こばです！ 今回はアニメを見て月1万の収益を得る方法を 徹底解説します。 ぶっちゃけこれ極めれば 毎日アニメを見て過ごせる夢の生活を送れます。 では、",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 1582,
+    "likes": 28,
+    "comments": 0,
+    "ratio": 1.47,
+    "postedAt": "2023-07-19T18:03:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CvMexFxyZ6Q/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "「はち」とコメントでA8netのサイトURLを送ります こんにちは、こばです！ これ知らないと損です。 ブログがなくても誰でも無料で登録できる 超有名なASPサイト[A8ネット]と",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 1081,
+    "likes": 20,
+    "comments": 1,
+    "ratio": 1.01,
+    "postedAt": "2023-07-27T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CwkPf1zh86r/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は「AI使って画像を高画質化する方法」を紹介 パワポ資料で必要な画像が画質が",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 1033,
+    "likes": 23,
+    "comments": 3,
+    "ratio": 0.96,
+    "postedAt": "2023-08-30T20:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CwchJvQShAx/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は「AI使って議事録を作る方法」を紹介 AI使えば、もう手作業で議事録を作ら",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 1014,
+    "likes": 33,
+    "comments": 14,
+    "ratio": 0.94,
+    "postedAt": "2023-08-27T20:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CwFIRjOS7hN/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は『ChatGPTで使える最強のテンプレート』を紹介 すでに知ってる人はコレ",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 840,
+    "likes": 34,
+    "comments": 16,
+    "ratio": 0.78,
+    "postedAt": "2023-08-18T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CwC4AntyAoh/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は『AIアバターでプレゼン資料の作り方』を紹介 なんと今回は100％AIだけ",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 839,
+    "likes": 23,
+    "comments": 0,
+    "ratio": 0.78,
+    "postedAt": "2023-08-17T21:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CwJolePSt3x/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今回は『今回は仕事で使える最新AIツール7選』を紹介 ChatGPT公開から半年以上経ち、 数多くのAIツールが出現してきましたが、これらは生き残って よ",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 804,
+    "likes": 24,
+    "comments": 1,
+    "ratio": 0.75,
+    "postedAt": "2023-08-20T12:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CvmOxlvr220/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "「命令」とコメントでサイトURL送ります◎ 今は忙しい！という方は あとで活用できるように 【保存】しておきましょう🙆 今回は『超おすすめのプロンプトサイト』 を紹介するよ 初めの",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 781,
+    "likes": 28,
+    "comments": 6,
+    "ratio": 0.73,
+    "postedAt": "2023-08-06T18:02:11+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Cv9Zz5AS_8V/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は『CanvaでAI美女を作る方法』を紹介 だれでも一度はAI美女を作りたい",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 734,
+    "likes": 23,
+    "comments": 4,
+    "ratio": 0.68,
+    "postedAt": "2023-08-15T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CwXXhEnSDu3/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ヤ・バ・い保存しないと！ 今は30秒も時間がないという方は とりあえず【保存】してあとで見返して！ 今回は「画像を動画にする方法」を紹介 AI使えば、誰でも簡単に画像だけで動画を作",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 722,
+    "likes": 40,
+    "comments": 17,
+    "ratio": 0.67,
+    "postedAt": "2023-08-25T20:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CvRoR5_SRiW/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "↑ブログで月3万攻略 こんにちは、こばです！ これ知らないと損です。 今回は楽天アフィリエイトについて紹介します。 今は30秒も時間がないという方は とりあえず【保存】してあとで見",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 714,
+    "likes": 22,
+    "comments": 1,
+    "ratio": 0.66,
+    "postedAt": "2023-07-29T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Cuyu-jpRZOU/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "←ブログマスターになるならコレ こんにちは、こばです！ 今回はブログのキーワード選定に役立つツールを紹介します！ それは、ruri-co（るりこ）ブラウザ上で利用できる無料の「類似",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 708,
+    "likes": 31,
+    "comments": 4,
+    "ratio": 0.66,
+    "postedAt": "2023-07-17T18:05:32+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CvEwWTKugWr/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "↑ブログで月3万攻略 こんにちは、こばです！ 今回はブログ運営に欠かせない神ツールを10コ紹介するので 見逃し厳禁です！ ①ブログ：WordPress ②レンタルサーバー：コノハウ",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 697,
+    "likes": 18,
+    "comments": 0,
+    "ratio": 0.65,
+    "postedAt": "2023-07-24T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CuwKV0orUTv/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "←ゴロゴロしながらアフィリエイト こんにちは、こばです！ 今回は楽天×インスタの収益方法紹介します！ 今回の投稿内容 ①楽天アフィリエイトと検索 ②楽天アフィリエイトに無料で ②紹",
+    "username": "koba.blog",
+    "followers": 1075,
+    "views": 704,
+    "likes": 24,
+    "comments": 0,
+    "ratio": 0.65,
+    "postedAt": "2023-07-16T18:04:22+09:00"
+   }
+  ]
  },
  "ctgptlb": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 17899,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 17874,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/DCIkDpgycLE/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「フェロ」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 586468,
+    "likes": 4535,
+    "comments": 2598,
+    "ratio": 32.81,
+    "postedAt": "2024-11-09T11:29:25+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C-KXSg9xJeu/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画の趣旨としては、通常公開されている通販サイトのレビュー情報の分析を想定して作成しています！ 公開されていない顧客情報を分析する際は、機密情報の管理に厳重に注意してください！ 動",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 517478,
+    "likes": 3752,
+    "comments": 1229,
+    "ratio": 28.95,
+    "postedAt": "2024-08-02T18:08:30+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C-UpfgSvzUn/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「営業」とコメントください ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 494011,
+    "likes": 1661,
+    "comments": 463,
+    "ratio": 27.64,
+    "postedAt": "2024-08-06T18:00:10+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DAuwCSqSePg/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「優秀」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 230166,
+    "likes": 1279,
+    "comments": 426,
+    "ratio": 12.88,
+    "postedAt": "2024-10-05T14:20:25+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DFg1OYbSEre/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「会議」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 51260,
+    "likes": 217,
+    "comments": 94,
+    "ratio": 2.87,
+    "postedAt": "2025-02-01T11:19:48+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DCsulOiSqVF/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「自動」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 49674,
+    "likes": 271,
+    "comments": 139,
+    "ratio": 2.78,
+    "postedAt": "2024-11-23T12:31:53+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DDV4gh6SKLd/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「CSV」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 32634,
+    "likes": 138,
+    "comments": 79,
+    "ratio": 1.83,
+    "postedAt": "2024-12-09T12:08:37+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DDiuSw5S-Dh/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「12」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 30156,
+    "likes": 83,
+    "comments": 150,
+    "ratio": 1.69,
+    "postedAt": "2024-12-14T11:48:12+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DEq3gNIy9un/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「洋書」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 27465,
+    "likes": 96,
+    "comments": 46,
+    "ratio": 1.54,
+    "postedAt": "2025-01-11T12:13:53+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DFPHeN8yOBw/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「天才」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 26400,
+    "likes": 117,
+    "comments": 21,
+    "ratio": 1.48,
+    "postedAt": "2025-01-25T14:08:21+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C_P3hrdS6GK/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「すごい」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 25161,
+    "likes": 170,
+    "comments": 486,
+    "ratio": 1.41,
+    "postedAt": "2024-08-29T17:57:38+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C-41YsPyLQ7/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介しています！ ================ ストーリーズでも有益",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 24926,
+    "likes": 89,
+    "comments": 2,
+    "ratio": 1.39,
+    "postedAt": "2024-08-20T19:16:27+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C_XI89OSifj/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「商品」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 21777,
+    "likes": 131,
+    "comments": 82,
+    "ratio": 1.22,
+    "postedAt": "2024-09-01T13:44:37+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C-MkF9qRpfP/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「アイデア」とコメントください ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 21072,
+    "likes": 210,
+    "comments": 165,
+    "ratio": 1.18,
+    "postedAt": "2024-08-03T14:38:45+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DBQt2XwyWyq/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「関数」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 18932,
+    "likes": 119,
+    "comments": 171,
+    "ratio": 1.06,
+    "postedAt": "2024-10-18T18:55:33+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DBkkBy3yRJh/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「リサーチ」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 17000,
+    "likes": 99,
+    "comments": 165,
+    "ratio": 0.95,
+    "postedAt": "2024-10-26T11:54:28+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DAfI7aXyyZi/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「翻訳」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 16365,
+    "likes": 71,
+    "comments": 155,
+    "ratio": 0.92,
+    "postedAt": "2024-09-29T12:50:12+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DEHZN2txRHF/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「ジェミニ」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 16324,
+    "likes": 84,
+    "comments": 69,
+    "ratio": 0.91,
+    "postedAt": "2024-12-28T17:35:57+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DD0vMgDyeOc/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「サム」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用法を紹介",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 16318,
+    "likes": 72,
+    "comments": 85,
+    "ratio": 0.91,
+    "postedAt": "2024-12-21T11:42:18+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DFCCpT3yMUQ/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "動画内で紹介している方法の 詳細が知りたい方は「スケジュール」とコメント！ ChatGPT研究所がInstagram発信を開始しました！ ChatGPTはじめ、最新AIツールの活用",
+    "username": "ctgptlb",
+    "followers": 17874,
+    "views": 15704,
+    "likes": 103,
+    "comments": 109,
+    "ratio": 0.88,
+    "postedAt": "2025-01-20T12:13:38+09:00"
+   }
+  ]
  },
  "shunsource": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 10017,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 10005,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/DXJaQS8AmI_/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "便利なAIツール見つけた！ 会議中、メモに必死で話に集中できない…そんな悩みが一瞬で解決！ HiDock P1 は、いつも使ってるワイヤレスイヤホンをつけたまま録音できる世界初のA",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 53983,
+    "likes": 12,
+    "comments": 0,
+    "ratio": 5.4,
+    "postedAt": "2026-04-15T18:25:32+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd1G4-_K_r6/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ChatGPTシークレットコード10選 ChatGPTは、長い指示を書かなくても 短い“コード”を入れるだけで回答を変えやすくなります。 今回は、実際に使いやすいものを10個厳選👇",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 38343,
+    "likes": 162,
+    "comments": 1,
+    "ratio": 3.83,
+    "postedAt": "2026-09-28T20:46:15+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DYeZOI7CAYM/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "やっぱりNELLマットレス快適だった…… NELLマットレス(nell_mattress)に変えて1ヶ月くらい経ったけど、 腰の痛みがかなり減った気がする！ 本当におすすめだから、",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 14002,
+    "likes": 24,
+    "comments": 0,
+    "ratio": 1.4,
+    "postedAt": "2026-05-18T18:26:48+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd3rKdNiMb5/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "実はChatGPTには、 仕事や情報収集をかなりラクにできる便利機能があります。 今回は、その中でも実用的なものを5つ厳選👇 ① Scheduled Tasks 決まった時間にCh",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 5931,
+    "likes": 19,
+    "comments": 0,
+    "ratio": 0.59,
+    "postedAt": "2026-09-29T20:41:37+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfHWwibCku4/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ChatGPTの文章、毎回長押しでコピーしてない？ それ、かなり時間を無駄にしてる！ 指示の最後に、この一言を足すだけ👇 「コードブロックで出力して」 答えが枠に入って、右上のボタ",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 3021,
+    "likes": 13,
+    "comments": 0,
+    "ratio": 0.3,
+    "postedAt": "2026-10-30T19:23:07+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfErCMuidj8/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "総理も「大至急」と呼びかけたPHPの穴。 みんなも注意⚠️ サイトを持っている人は、今すぐ確認👇 ・管理画面でPHPのバージョンを見る ・8.2以上 → 最新に更新 ・8.1以前 ",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 2862,
+    "likes": 10,
+    "comments": 0,
+    "ratio": 0.29,
+    "postedAt": "2026-10-29T18:26:34+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DewIMPQCzVU/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Opus 5.5に動画編集を丸投げした結果👇 前半が撮ったままの素材（無音10か所・言い間違い5か所） 後半がOpus 5.5が編集した動画です。 ついでに中身は「Opus 5.5",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 2926,
+    "likes": 12,
+    "comments": 0,
+    "ratio": 0.29,
+    "postedAt": "2026-10-21T18:54:15+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DdGl_iPCGCo/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ChatGPTの最新モデル「GPT-6 Astra」にCanvaを操作させて絵を描かせてみた結果... ⚠️全く僕は操作してません AIでどんどん作業を効率化していこう！",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 2767,
+    "likes": 13,
+    "comments": 4,
+    "ratio": 0.28,
+    "postedAt": "2026-09-10T19:14:41+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfUJOj2CE3U/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "「リアル」とコメントで、コピペで使えるプロンプト集をDMで送ります📩 この写真、AIだって気づきました？ 「超リアル」「8K」って頼むほど、なぜかAIっぽくなる。 本物っぽくするに",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 2338,
+    "likes": 3,
+    "comments": 2,
+    "ratio": 0.23,
+    "postedAt": "2026-11-04T18:35:18+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeeIpYmCfYb/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "今見てるこの映像、全部Claudeが作りました！ 動画編集ソフトは、一度も開いてません。 作り方と、そのまま使える指示文をNotionにまとめました🎁 欲しい人は「モーション」とコ",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 2320,
+    "likes": 18,
+    "comments": 43,
+    "ratio": 0.23,
+    "postedAt": "2026-10-14T19:28:28+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd6E587iW2o/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "このリール、僕は1秒も編集してません！ カット・テロップ・効果音・図解作成まで、 全部「Opus 5.5」が編集しました。 僕がやったことは、撮った素材渡して編集の依頼をしただけ。",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 2316,
+    "likes": 8,
+    "comments": 0,
+    "ratio": 0.23,
+    "postedAt": "2026-09-30T19:06:20+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfO5EFGiB5m/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "8つの使い方と、そのまま使える頼み方をまとめました🎁 欲しい人は「機能」とコメントしてください。 DMで送ります📩 ① Computer Use：パソコンを代わりに操作 ② GPT",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1993,
+    "likes": 8,
+    "comments": 2,
+    "ratio": 0.2,
+    "postedAt": "2026-11-02T17:38:55+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcDtHolCUO9/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Claudeに「〜して」とだけで投げてる人、めちゃくちゃ損してます。 「」をコピペ→▶の[ ]を埋めるだけ。保存して明日1つ試してみてください！ ★は\"2手目\"。ここまでやる人がほ",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1943,
+    "likes": 6,
+    "comments": 4,
+    "ratio": 0.19,
+    "postedAt": "2026-08-15T19:55:21+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DbIZslYCUWb/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "「動画界のNano Bananaが登場…？🍌」 最近、AI動画生成のクオリティがさらに上がったと思いませんか？！ 今回テストしたモデルは、Gemini Omni Flash！ hi",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1753,
+    "likes": 3,
+    "comments": 0,
+    "ratio": 0.18,
+    "postedAt": "2026-07-23T19:02:13+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcIx1Y7iZe9/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "今回もClaudeで使えるプロンプト10選を紹介します。 Part1をまだチェックしていない人は、Part1から見てくださいね！ 「」をコピペ→▶の[ ]を埋めるだけ。 ★は\"2手",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1723,
+    "likes": 4,
+    "comments": 0,
+    "ratio": 0.17,
+    "postedAt": "2026-08-17T19:08:08+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgKRqZKiybn/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Museを初期設定のまま使うのは、超危険です。 話した内容の使われ方、つながっているアプリ、Museがした作業。 使う前に、この4つだけは確認しておいてください！ AIに自分の仕事",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1639,
+    "likes": 9,
+    "comments": 1,
+    "ratio": 0.16,
+    "postedAt": "2026-11-25T19:07:17+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd_IgxqiOgk/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "知らないと損！ 今日から使えるショートカット10選 毎回マウスで操作してるなら、 この10個だけでも覚えるとかなり時短できます！ WindowsとMac、両方まとめました👇 ① 閉",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1508,
+    "likes": 4,
+    "comments": 0,
+    "ratio": 0.15,
+    "postedAt": "2026-10-02T18:14:58+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgMxUWWiBP0/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "【3日間限定】「顔」とコメントで、そのまま貼れる設定の文と、使える頼み方をDMで送ります📩 ChatGPTで写真を加工したら、なんか別人…になったことありませんか？ 原因は、頼み方",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1445,
+    "likes": 3,
+    "comments": 1,
+    "ratio": 0.14,
+    "postedAt": "2026-11-26T18:21:46+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DdV695tCtPd/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Codexで家族旅行の旅程表作ってみた結果... プロンプトに情報入れたら、細かく行き先も考えてくれて、かわいい旅程表を作ってくれた🎉 こんな作業自分でやろうとすると何時間もかかる",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1382,
+    "likes": 3,
+    "comments": 0,
+    "ratio": 0.14,
+    "postedAt": "2026-09-16T18:07:21+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Da2TMEViRzO/",
+    "genre": [
+     "AI系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Claude × Higgsfield MCPがヤバい... 作り方知りたい人は動画を最後までチェック！ ⚠️1週間限定です",
+    "username": "shunsource",
+    "followers": 10005,
+    "views": 1276,
+    "likes": 3,
+    "comments": 3,
+    "ratio": 0.13,
+    "postedAt": "2026-07-16T18:33:37+09:00"
+   }
+  ]
  },
  "kamoshika_en": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 66532,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 66495,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/C7WXln9yvzK/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "これを買え！ kamoshika_en ←仕事術やキャリアの構築方法を発信してます！ お疲れ様です。 カモシカ（kamoshika_en）です。 新生活が始まってもまだ必要なツール",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 1178502,
+    "likes": null,
+    "comments": 2,
+    "ratio": 17.72,
+    "postedAt": "2024-05-24T20:29:32+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CyQninNSKnj/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "kamoshika_en ←仕事術やキャリアの構築方法を発信してます！ お疲れ様です。 カモシカ（kamoshika_en）です。 普段からよく送るようなメールの内容は今日の方法を",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 665868,
+    "likes": 2768,
+    "comments": 4,
+    "ratio": 10.01,
+    "postedAt": "2023-10-11T22:10:15+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DVGASquE05m/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "正社員になりたいと思う意欲がある方だけ読んでください。 今回ご紹介した多摩チャレは東京都の事業なので、民間ではカバーしきれない層も正社員就職に向けて後押ししてくれます。 僕も実際に",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 234337,
+    "likes": null,
+    "comments": 0,
+    "ratio": 3.52,
+    "postedAt": "2026-02-23T17:34:32+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DDQmG8XBb9z/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "社会人も10年経験するとタスク処理の方法を聞くだけで仕事を任せた方がいい人なのか、そうでないのかが判別できるようになります。 多くの社会人が人から積まれたタスクのみに向き合っていて",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 76728,
+    "likes": null,
+    "comments": 2,
+    "ratio": 1.15,
+    "postedAt": "2024-12-07T10:50:55+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C5f_qdES-Vh/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "kamoshika_en ←仕事術やキャリアの構築方法を発信してます！ お疲れ様です。 カモシカ（kamoshika_en）です。 意外にPDFって編集できないと思われてますが、普",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 70735,
+    "likes": null,
+    "comments": 0,
+    "ratio": 1.06,
+    "postedAt": "2024-04-08T21:15:18+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Cx-ZRFhSQ0D/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "kamoshika_en ←仕事術やキャリアの構築方法を発信してます！ お疲れ様です。 カモシカ（kamoshika_en）です。 今日はパワポをちょっと良くするテクニックのご紹介",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 62935,
+    "likes": null,
+    "comments": 2,
+    "ratio": 0.95,
+    "postedAt": "2023-10-04T20:27:16+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CyvbXkBy8Mw/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "kamoshika_en ←仕事術やキャリアの構築方法を発信してます！ お疲れ様です。 カモシカ（kamoshika_en）です。 プレゼン資料をコツコツ作ってますが、スクショ１つ",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 57555,
+    "likes": 282,
+    "comments": 1,
+    "ratio": 0.87,
+    "postedAt": "2023-10-23T21:19:25+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C2BWnXFSDdM/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "kamoshika_en ←仕事術やキャリアの構築方法を発信してます！ お疲れ様です。 カモシカ（kamoshika_en）です。 2024年今年の目標の１つが睡眠の質を上げること",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 53353,
+    "likes": 163,
+    "comments": 3,
+    "ratio": 0.8,
+    "postedAt": "2024-01-13T10:01:08+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DHI00tghoxt/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "マクドナルド理論って知ってましたか？ 人に頼れないって悩みを持ってる人は参考にしてみてね。 てか頼れる人は自然と使ってるよね？",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 31452,
+    "likes": null,
+    "comments": 0,
+    "ratio": 0.47,
+    "postedAt": "2025-03-13T20:31:03+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DHV2pT6h1t5/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "読書や勉強が自然と習慣化する方法 ①【具体的な計画を立てる】 『朝起きた後、好きな本を10ページ読む』というように、「いつ」「どこで」「何を」「どのくらい」やるかを事前に明確に決め",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 29365,
+    "likes": null,
+    "comments": 0,
+    "ratio": 0.44,
+    "postedAt": "2025-03-18T21:57:29+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DG-ea75BDJc/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "オススメの本は考える技術・書く技術です。 まずは大前提で大事なのは相手と前提条件を合わせること。その後にピラミッド構造で文章を組み立てます。 これで明日からあなたも文章出来すぎくん",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 27973,
+    "likes": null,
+    "comments": 2,
+    "ratio": 0.42,
+    "postedAt": "2025-03-09T20:06:48+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CxpthKTSjro/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 27683,
+    "likes": null,
+    "comments": 1,
+    "ratio": 0.42,
+    "postedAt": "2023-09-26T19:30:43+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DKzK6QphR--/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "プレゼン資料の作成に臨む後輩の筆がなかなか進まなかったので、悩まずにサクサク進める方法を教えました。",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 25621,
+    "likes": null,
+    "comments": 3,
+    "ratio": 0.39,
+    "postedAt": "2025-06-12T20:45:30+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C3-AL-4SX-v/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "世の中AI、AIってうるさいけど…よく使い方わかってない人！いますよね？ AIに奪われる仕事なんてごく少数で実際はAIが使えない人が使える人から奪われるだけだと思ってます。 ビジネ",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 24315,
+    "likes": 70,
+    "comments": 0,
+    "ratio": 0.37,
+    "postedAt": "2024-03-01T19:52:26+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DHF010Qh7C4/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "本音を話すと、これで人生が成果で溢れかえるなんてことはないかもしれません。 でもこの2冊の手帳が僕の人生を変えたことは事実です。 少なくとも明日の仕事イヤだなって気持ちはなくなるの",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 21421,
+    "likes": null,
+    "comments": 0,
+    "ratio": 0.32,
+    "postedAt": "2025-03-12T16:35:53+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DVfyng8k-Mq/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "新生活を始める方へのアドバイスとして、マットレスはシングルではなく、セミダブル以上にしてください。 大きさは1.2倍ですが、新生活のQOLは2倍以上になります。 もっと睡眠に投資し",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 20418,
+    "likes": null,
+    "comments": 1,
+    "ratio": 0.31,
+    "postedAt": "2026-03-05T17:57:42+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DC8QtblhdM5/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "最近多用してるAI画像生成ツールを紹介しました！ 使い方は ①自分の写真を3枚読み込ませてレプリカを作成する ②文章で指示するとレプリカの髪型や服装や背景を変化させた画像を作成して",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 19893,
+    "likes": 56,
+    "comments": 0,
+    "ratio": 0.3,
+    "postedAt": "2024-11-29T13:18:19+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Detv-0UzGD9/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "忙しい毎日に、「歩く」をプラス。 デスクワーク中心で、運動はつい後回し。 そんな毎日に、折りたたみルームランナーWalkingPad。 ・天気を気にせず、自宅でウォーキング ・動画",
+    "username": "kamoshika_en",
+    "followers": 66495,
+    "views": 12640,
+    "likes": 22,
+    "comments": 0,
+    "ratio": 0.19,
+    "postedAt": "2026-10-20T20:44:34+09:00"
+   }
+  ]
  },
  "fu_ta.setuzei": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 52583,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 52554,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/C2au6lQPQ9L/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "👇領収書はなぜ保管するのか？ それは、税務調査に入った時に この費用は必要経費だったんです！と証明するための 証拠になるから！ そのため、 青色申告者は7年 白色申告者は5年の保管",
+    "username": "fu_ta.setuzei",
+    "followers": 52554,
+    "views": 88819,
+    "likes": 801,
+    "comments": 30,
+    "ratio": 1.69,
+    "postedAt": "2024-01-23T06:30:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C2ItUcvvbnd/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "【👇午後ルーティン暴露】 午後からの動画撮るの撮影間に合わず ここに書き出します😂 午後はわりとゆっくり過ごすこと多い！ 【１３〜15時】までは4番目君をお昼寝させて 3番目君も一",
+    "username": "fu_ta.setuzei",
+    "followers": 52554,
+    "views": 67402,
+    "likes": 516,
+    "comments": 40,
+    "ratio": 1.28,
+    "postedAt": "2024-01-16T06:30:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C4MxkE5PKJe/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "【給与所得者の住宅借入金等特別控除申告書】 確定申告する個人事業主は この紙いらんやーーん！てハナシ みんなー！😭 確定申告お疲れ様！！ 3/17は皆んな大好きこるじぃと 確定申告",
+    "username": "fu_ta.setuzei",
+    "followers": 52554,
+    "views": 40564,
+    "likes": 204,
+    "comments": 13,
+    "ratio": 0.77,
+    "postedAt": "2024-03-07T13:27:53+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C5D8hkuJL-Q/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✅還付申告すると所得税は返ってくるけど 過去に払った住民税も返ってくる？！ ✅保育料にも影響ある？ 知りたい方は動画見てみて〜//",
+    "username": "fu_ta.setuzei",
+    "followers": 52554,
+    "views": 39237,
+    "likes": 170,
+    "comments": 3,
+    "ratio": 0.75,
+    "postedAt": "2024-03-28T23:41:48+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/C3Ev-gtv0GJ/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "経営セーフティ共済の添付書類忘れてた話。 5分で終わる！",
+    "username": "fu_ta.setuzei",
+    "followers": 52554,
+    "views": 830,
+    "likes": 109,
+    "comments": 8,
+    "ratio": 0.02,
+    "postedAt": "2024-02-08T14:08:34+09:00"
+   }
+  ]
  },
  "api_mywork": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 10227,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 10276,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/DVYXChUEllc/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×副業がんばる女の平日vlog #社会人vlog #早起き#朝活 #副業 #vlog",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 1102767,
+    "likes": 10326,
+    "comments": 0,
+    "ratio": 107.31,
+    "postedAt": "2026-03-02T20:38:30+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DVqTUFZxGQ8/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×副業がんばる女の平日vlog 今日は簡単にツナマヨパスタです🐟✨ 小麦粉控えてるので大豆の麺使ってる！ #簡単レシピ #早起き#朝活 #副業 #vlog",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 82673,
+    "likes": 561,
+    "comments": 4,
+    "ratio": 8.05,
+    "postedAt": "2026-03-09T19:54:23+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Ddv4EYzSW9l/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "Claudeに楽天アフィリを全部お願いして 寝てる間に投稿が入る流れをまとめました✨ 『Claude×楽天アフィリ 自動投稿プロンプト＋商品の選び方』は プロフィールのリンクから受",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 60223,
+    "likes": 788,
+    "comments": 90,
+    "ratio": 5.86,
+    "postedAt": "2026-09-26T20:00:55+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DV5yVB4moL4/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "【皆様にご報告】 私から1つご報告です！ この度、本業として 勤めている企業を退職いたします🌸 理由としては… 現状維持を辞めて 次の挑戦をしたい！と思ったから✨ ダブルワークは楽",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 39347,
+    "likes": 454,
+    "comments": 20,
+    "ratio": 3.83,
+    "postedAt": "2026-03-15T20:10:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DXbj_EtkQW3/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "1日15時間仕事と勉強がんばる韓国住み女の1日👩‍💻🇰🇷 #朝活 #社会人vlog #早起き #vlog #韓国留学",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 33997,
+    "likes": 338,
+    "comments": 5,
+    "ratio": 3.31,
+    "postedAt": "2026-04-22T19:33:19+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DVDmRwuERla/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×副業がんばる女の平日vlog👩‍💻 #社会人vlog #早起き#朝活 #副業 #vlog",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 31666,
+    "likes": 253,
+    "comments": 3,
+    "ratio": 3.08,
+    "postedAt": "2026-02-22T19:08:01+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DU78uZzEv_4/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "今ゼロから副業やるなら…これはやらない🙅‍♀️ ①ただとりあえず案件に応募する ②資格を取る ③落ち着いてから始める 逆に・・・ 私が今ゼロから副業やるならこうする って動きはno",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 28049,
+    "likes": 186,
+    "comments": 776,
+    "ratio": 2.73,
+    "postedAt": "2026-02-19T19:54:54+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DZcW2BXvYlQ/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "本業しながらふく業時間を作る私なりのコツは…👩‍💻 ①環境にこだわる カフェでやると 周りも勉強していたり お仕事していたり 集中力が家と全然違う！！ 平日の日中は仕事で 時間は限",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 27496,
+    "likes": 252,
+    "comments": 2,
+    "ratio": 2.68,
+    "postedAt": "2026-06-11T20:07:47+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DUnU8Q8ksCp/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×副業がんばる女の1月の生活費💰 #社会人 #早起き#朝活 #副業 #生活費",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 27111,
+    "likes": 146,
+    "comments": 7,
+    "ratio": 2.64,
+    "postedAt": "2026-02-11T19:35:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Db8D-uIvWbR/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×複業がんばる女帰宅後vlog まさかこんな方法が あるなんて🤔 AIの勢い本当に凄まじい、、 動画内で紹介した・・・ Tシャツ販売の手順 noteにまとめました！📖 プロ",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 25055,
+    "likes": 201,
+    "comments": 3,
+    "ratio": 2.44,
+    "postedAt": "2026-08-12T20:33:39+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DZSKvzWPH2p/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "案件獲得する日のvlog👩‍💻 フォローと、 『好きな季節』をコメントで 案件サイトの詳しい使い方と 案件応募しても仕事が取れない人がやってしまっていること🥲 をまとめたnote送",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 24943,
+    "likes": 241,
+    "comments": 350,
+    "ratio": 2.43,
+    "postedAt": "2026-06-07T21:01:45+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DZ9x_DhPyQa/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×複業がんばる女の朝活vlog リールで紹介した・・・ ChatGPT使ってnote販売する プロンプトと手順を まとめちゃいました👩‍💻 見たい！って方は プロフィールリ",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 23796,
+    "likes": 134,
+    "comments": 0,
+    "ratio": 2.32,
+    "postedAt": "2026-06-24T19:34:57+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DZ2EfPUP9Pz/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×複業がんばる女の退勤後vlog 今日シェアしたステッカーの作り方 まとめたnoteは公式LINEでプレゼントしております🫶！ (つい最近LINE開設しました〜!!!) プ",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 23604,
+    "likes": 187,
+    "comments": 3,
+    "ratio": 2.3,
+    "postedAt": "2026-06-21T19:40:48+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DVio363mjhR/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×副業がんばる女の平日vlog #社会人vlog #早起き#朝活 #副業 #vlog",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 22838,
+    "likes": 256,
+    "comments": 4,
+    "ratio": 2.22,
+    "postedAt": "2026-03-06T20:25:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DVOAOmRASSj/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×副業がんばる女の平日Vlog👩‍💻 『副業しないと食べていけないの？』 とコメントいただきました。 私が副業を始めたのは お金のためだけじゃなく 自分に自信をつけたかった",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 22861,
+    "likes": 190,
+    "comments": 3,
+    "ratio": 2.22,
+    "postedAt": "2026-02-26T20:05:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DaXqhxCPVP1/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×複業がんばる女朝活vlog 動画内で紹介した・・・ 日本語翻訳の手順まとめました！📖 プロフィールの公式LINEから プレゼントしてるので 見てみてください🎁 #朝活 #",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 18212,
+    "likes": 107,
+    "comments": 2,
+    "ratio": 1.77,
+    "postedAt": "2026-07-04T20:45:43+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DaFhikch5p2/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "25歳、独身女に起こったこと。 ・・・ 自分に合った在宅ワークが分かる 在宅ワーク診断GPTsを 作ってしまいました…！！❤️‍🔥 公式LINEでプレゼント中！ プロフィールリンク",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 14792,
+    "likes": 71,
+    "comments": 1,
+    "ratio": 1.44,
+    "postedAt": "2026-06-27T19:40:09+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DWQ6e7_kdQp/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手勤務×副業がんばる女の平日vlog 最終出勤日の1日💐 現状維持ではなく、 自分のやりたいことに素直な人生に🌷✨ やりたいことに蓋をせず 毎日ワクワク過ごす社会人を増やす✨ 変",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 14769,
+    "likes": 186,
+    "comments": 1,
+    "ratio": 1.44,
+    "postedAt": "2026-03-24T19:46:42+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DYrbxkgPtKU/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "大手で働きながら副業を始めて、 時間や場所に縛られない働き方を 叶えてみたい…！ 人生で一度は海外で住んでみたい…！ と思い・・・ 今は韓国で暮らしています🙂‍↕️✨ 最初はスキル",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 14697,
+    "likes": 95,
+    "comments": 3,
+    "ratio": 1.43,
+    "postedAt": "2026-05-23T20:06:53+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd0_l94PDjM/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "ClaudeCodeで書いたnoteが1週間で売れた、その流れとプロンプトをまとめました✨ 『【1週間で売れた】Claude Code×note販売プロンプト＋売り方の型』は プロ",
+    "username": "api_mywork",
+    "followers": 10276,
+    "views": 11275,
+    "likes": 74,
+    "comments": 1,
+    "ratio": 1.1,
+    "postedAt": "2026-09-28T19:42:29+09:00"
+   }
+  ]
  },
  "bb_ai.pon": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 6714,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 6709,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/DFFPLp5yu34/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "デスク環境を見直しました💻 こんにちは𖠚ᐝ 在宅ワーク7年目の bb_ai.pon です𖠋𖠿 ￣￣￣￣￣￣￣￣￣￣￣￣ ノートパソコンって充電1日もたないし 充電ケーブルが大きくて",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 2,
+    "ratio": null,
+    "postedAt": "2025-01-21T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DDg3pBzSgNS/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "目に優しいデスク環境💻✨ ⁡ こんにちは𖠚ᐝ もうすぐ在宅ワーク7年目の bb_ai.pon です𖠋𖠿 ￣￣￣￣￣￣￣￣￣￣￣￣ SNSでよく見る人は 歯を大切にしてる人多いけど ",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 4,
+    "ratio": null,
+    "postedAt": "2024-12-13T18:30:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DCGsN_TSrpU/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "フィンガープリンセスになってない？ 何か学びたいなら bb_ai.pon ←私と同じ独学まずやってみて ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 𓃻独学して遠回りしたからプロに習っ",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 25,
+    "ratio": null,
+    "postedAt": "2024-11-08T18:05:10+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DAlBkcwykpi/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "在宅ワークしたいけどサロンや講座に入るべきか問題 独学続けて6年目のAIPONが答えていきます𖠚ᐝ ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣ 一言じゃ収まらない💦 黙ってたけど",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 9,
+    "ratio": null,
+    "postedAt": "2024-10-01T19:40:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CyibyFTyEyj/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "bb_ai.pon ☜雑誌に紹介されました🤗PR 主婦のバイブル📖サンキュ！で お仕事について紹介していただきました👏✨ ⁡ 初めての出産育児であたふたしていた私は サンキュ！で活",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 0,
+    "ratio": null,
+    "postedAt": "2023-10-18T20:12:26+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CxkhSJMSzEM/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "bb_ai.pon ☜お家で働きたいママへ 私がお家で働こうと思ったきっかけは… ⁡ 上司から \"もし会社辞めても仕事を頼みたい\" と言われたから👏 ⁡ 社内で人手不足なことを フ",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 0,
+    "ratio": null,
+    "postedAt": "2023-09-24T19:12:03+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CxaUauhyCit/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "選んでた曲が消えてしまって アフレコも消えちゃったので キャプションも見て下さると嬉しいです🥹 ⁡ SNSやブログって 【企業】さんが仕事としてよく見てます👀 ⁡ 気づいてない人が",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 2,
+    "ratio": null,
+    "postedAt": "2023-09-20T20:02:48+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CxVEgiVyqLL/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "bb_ai.pon ☜画像作成やってみた結果🔍 canvaを使ってインスタ画像作成してみました💡 ⁡ でも ココナラ公式から連絡があり canvaの共有URLを送るやり取りは 🆖と",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 1,
+    "ratio": null,
+    "postedAt": "2023-09-18T19:07:42+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CtdmdUzMNWK/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "bb_ai.pon ☜webライターやってみた結果📝 ⁡ インスタやブログを始めてみると 企業から声かけてもらえることが増えました🥹🎉 ⁡ クラウドソーシングとかにも たくさんライ",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 0,
+    "ratio": null,
+    "postedAt": "2023-06-14T16:42:12+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CtGlYYqS_xh/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "bb_ai.pon ☜フォロワーさんに聞きました👀 実際にクラウドソーシングで お仕事GETできなくて凹んでる方 なんとなんと70%‼️😱 ⁡ ⁡ 始めの一歩を踏み出したのに 簡単",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 6,
+    "ratio": null,
+    "postedAt": "2023-06-05T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Cs5tYJ_rMOk/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "bb_ai.pon ☜在宅ワークのリアルをチェック👀 『ワードプレス』って知ってるかな？ ⁡ ブログ記事を書くツールなんですが いろいろお仕事あるので 一度探してみてね👍 ⁡ 私は",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 14,
+    "ratio": null,
+    "postedAt": "2023-05-31T18:00:00+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/CrS7UjxPh8J/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "bb_ai.pon ☜在宅ワークのこと知りたかったらフォロー👀 ⁡よく何してるの？って聞かれるのでちょっと自己紹介🤏 わたしは福岡在住の男の子ママです🌱 息子が産まれてからフリーラ",
+    "username": "bb_ai.pon",
+    "followers": 6709,
+    "views": null,
+    "likes": null,
+    "comments": 2,
+    "ratio": null,
+    "postedAt": "2023-04-21T20:00:00+09:00"
+   }
+  ]
  },
  "eikorin_222": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 3111,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
+  "followers": 3105,
   "items": []
  },
  "mamacreator_labo": {
-  "fetchedAt": "2026-11-25T21:55:00+09:00",
-  "followers": 1951,
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "items": []
+  "followers": 1949,
+  "items": [
+   {
+    "url": "https://www.instagram.com/reel/DcaUCR2BEGm/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 「ママになったら、 自分のやりたいことは諦めるしかないのかな。」 娘が生まれてから、 そんなふうに思ったことがありました。 大好きだった仕事には戻れない。 でも、",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 1323,
+    "likes": 10,
+    "comments": 0,
+    "ratio": 0.68,
+    "postedAt": "2026-08-24T14:29:46+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfvqWexRedy/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 「私にはできない。」 そう思っていたことも 一歩踏み出した先に 新しい可能性が広がっている。 朝来クリエイタースクール1期生として 学び、現在は幅広いお仕事に携わ",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 1204,
+    "likes": 21,
+    "comments": 0,
+    "ratio": 0.62,
+    "postedAt": "2026-11-15T11:02:57+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/De0zHQqPvO9/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ ＼2026年もあと3ヶ月！／ 「今年も何も変わらないまま終わりたくない…！」「今年中に在宅ワークへの一歩を踏み出したい」 そんなふうに思っている方も多いのでは？😌",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 1137,
+    "likes": 12,
+    "comments": 0,
+    "ratio": 0.58,
+    "postedAt": "2026-10-23T14:23:59+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfRK5NbN94y/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 子どもとの時間も 私の「好き」も大切にしたい 💻✨ そんな想いから始めた 私のクリエイター1年目。 小さな時間を積み重ねながら 少しずつ「好き」が仕事につながるよ",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 959,
+    "likes": 15,
+    "comments": 0,
+    "ratio": 0.49,
+    "postedAt": "2026-11-03T14:50:40+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dcu4sdWhkSp/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 「両立できてるママ」なんて、実はいない？ 在宅ワークなら 子育てと仕事をうまく両立できると思ってました。 でも実際は 予定通りになんて全然進まない😂 それでも 「",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 932,
+    "likes": 10,
+    "comments": 0,
+    "ratio": 0.48,
+    "postedAt": "2026-09-01T14:14:36+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeqUXTAvb9r/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 🌸 2年連続となる鳥取講座が開講！ 🌸 鳥取市女性リモートクリエイター講座 2期がスタートしました✨ 今年度は20名の受講生が新たな一歩を踏み出しました！ 画像編",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 916,
+    "likes": 21,
+    "comments": 0,
+    "ratio": 0.47,
+    "postedAt": "2026-10-19T12:42:58+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfjrF5gubfO/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 私の初めての実案件は ママクリエイターラボから紹介いただいた Figmaの広告制作案件でした 💻🌸 分からないことや迷うこともありましたが 講師の方が一つひとつ丁",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 869,
+    "likes": 10,
+    "comments": 0,
+    "ratio": 0.45,
+    "postedAt": "2026-11-10T19:18:20+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcUncWpviEz/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ パソコンが開けない日でも、デザインスキルは伸ばせます！😊 夏休みで子どもがずっと家にいると「自分の時間がない…」って焦ってしまいますよね。 でも待ってください！ ",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 737,
+    "likes": 10,
+    "comments": 0,
+    "ratio": 0.38,
+    "postedAt": "2026-08-22T09:23:36+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/De8Li_ZhLr9/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ \\ サポーターとして迎えた、新しいスタート🤝🌸 / 鳥取市女性リモートクリエイター講座、2期が開講しました！ 開講式では、2期生の皆さんの前向きな姿勢や 新しいこ",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 724,
+    "likes": 14,
+    "comments": 0,
+    "ratio": 0.37,
+    "postedAt": "2026-10-26T11:12:23+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfWVDl5hsNz/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 「私って、、、誰？」 子どもが生まれてから、 いつの間にか「ママ」でいることが 私の全てになっていました。 家族は大切。 でも、ふと 「ママじゃない”私自身”って",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 665,
+    "likes": 11,
+    "comments": 0,
+    "ratio": 0.34,
+    "postedAt": "2026-11-05T14:55:45+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dd3O_ZlBQut/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 朝来クリエイタースクール4期 開講しました👏 兵庫県朝来市で 今年も「朝来クリエイタースクール」がスタート✨ 朝来市が実施する 「働きたい女性のためのデジタルマー",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 666,
+    "likes": 17,
+    "comments": 0,
+    "ratio": 0.34,
+    "postedAt": "2026-09-29T16:34:46+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfyHua-tcow/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 「時間がないから、新しいことは始められない…」 そう思っていませんか？🌿 仕事に子育てに、毎日あっという間。 新しいことを始める時間なんてないと思っていました。 ",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 637,
+    "likes": 9,
+    "comments": 0,
+    "ratio": 0.33,
+    "postedAt": "2026-11-16T09:57:53+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeOmW5JB7Z8/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 「子育てが落ち着いてから、スキルアップを始めよう」 …そう思っていませんか？ 実は、それ逆なんです。 1人目の育休後は時短で復帰。 時間も、任される仕事も限られて",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 635,
+    "likes": 7,
+    "comments": 0,
+    "ratio": 0.33,
+    "postedAt": "2026-10-08T18:21:25+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DdAySSJtcUK/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ ＼不安解消！AIで仕事がなくなるってほんと？／ 今はAIで資料やデザイン、動画もサクッと制作できて すごく便利なツールです！✨ AIがあって、今からデザインなどの",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 638,
+    "likes": 5,
+    "comments": 0,
+    "ratio": 0.33,
+    "postedAt": "2026-09-08T13:04:52+09:00"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df_hasPBeOi/",
+    "genre": [
+     "在宅・副業系"
+    ],
+    "kind": "リール・ショート動画",
+    "memo": "✽.｡.:*・ﾟ 在宅ワークってどんな仕事をするの？🤔 「特別なスキルがないと難しそう…」 そんなイメージを持っていませんか？ 実は、在宅ワークにはさまざまな仕事があります！ 例え",
+    "username": "mamacreator_labo",
+    "followers": 1949,
+    "views": 482,
+    "likes": 11,
+    "comments": 0,
+    "ratio": 0.25,
+    "postedAt": "2026-11-21T14:52:29+09:00"
+   }
+  ]
  },
  "horiemonai": {
-  "fetchedAt": "2026-11-26T05:32:51+09:00",
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
-  "followers": 1835,
+  "followers": 1836,
   "items": [
    {
     "url": "https://www.instagram.com/reel/DPvsunYCcpW/",
@@ -3350,11 +5609,11 @@
     "kind": "リール・ショート動画",
     "memo": "オープンソースの倫理規定について話しました！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 872,
     "likes": 10,
     "comments": 1,
-    "ratio": 0.48,
+    "ratio": 0.47,
     "postedAt": "2025-10-13T19:00:43+09:00"
    },
    {
@@ -3365,7 +5624,7 @@
     "kind": "リール・ショート動画",
     "memo": "ChatGPTとオープンAIの違いとは？ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 811,
     "likes": 6,
     "comments": 0,
@@ -3380,8 +5639,8 @@
     "kind": "リール・ショート動画",
     "memo": "APIとOSSの違いについて解説します - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非",
     "username": "horiemonai",
-    "followers": 1835,
-    "views": 510,
+    "followers": 1836,
+    "views": 512,
     "likes": 2,
     "comments": 0,
     "ratio": 0.28,
@@ -3395,8 +5654,8 @@
     "kind": "リール・ショート動画",
     "memo": "使い方にはパターンがあります - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニア",
     "username": "horiemonai",
-    "followers": 1835,
-    "views": 505,
+    "followers": 1836,
+    "views": 506,
     "likes": 2,
     "comments": 0,
     "ratio": 0.28,
@@ -3410,7 +5669,7 @@
     "kind": "リール・ショート動画",
     "memo": "Grokについて解説しました！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニ",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 473,
     "likes": 0,
     "comments": 0,
@@ -3425,7 +5684,7 @@
     "kind": "リール・ショート動画",
     "memo": "AI 秘書が超簡単に作れちゃいます！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エ",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 482,
     "likes": 4,
     "comments": 0,
@@ -3440,7 +5699,7 @@
     "kind": "リール・ショート動画",
     "memo": "Opalについて解説しました！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニ",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 455,
     "likes": 1,
     "comments": 0,
@@ -3455,7 +5714,7 @@
     "kind": "リール・ショート動画",
     "memo": "最新モデルについて解説します！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニ",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 447,
     "likes": 1,
     "comments": 0,
@@ -3470,7 +5729,7 @@
     "kind": "リール・ショート動画",
     "memo": "NotebookLMに似た機能が 搭載されている？ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 419,
     "likes": 6,
     "comments": 0,
@@ -3485,7 +5744,7 @@
     "kind": "リール・ショート動画",
     "memo": "ChatGPTに課金するメリットとは？ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 426,
     "likes": 1,
     "comments": 0,
@@ -3500,7 +5759,7 @@
     "kind": "リール・ショート動画",
     "memo": "社内情報を漏らしません！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニア向け",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 404,
     "likes": 0,
     "comments": 0,
@@ -3515,7 +5774,7 @@
     "kind": "リール・ショート動画",
     "memo": "自分仕様にカスタマイズしてみてください！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 396,
     "likes": 1,
     "comments": 0,
@@ -3530,7 +5789,7 @@
     "kind": "リール・ショート動画",
     "memo": "OSSならではの利点とは？ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニア向",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 384,
     "likes": 1,
     "comments": 0,
@@ -3545,7 +5804,7 @@
     "kind": "リール・ショート動画",
     "memo": "自由に操るコツを解説！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニア向け／",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 380,
     "likes": 1,
     "comments": 0,
@@ -3560,7 +5819,7 @@
     "kind": "リール・ショート動画",
     "memo": "仕事効率を爆上げしましょう！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニア",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 349,
     "likes": 1,
     "comments": 0,
@@ -3575,7 +5834,7 @@
     "kind": "リール・ショート動画",
     "memo": "ChatGPTの使い分け方について 解説しました！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 356,
     "likes": 1,
     "comments": 0,
@@ -3590,7 +5849,7 @@
     "kind": "リール・ショート動画",
     "memo": "Xに搭載した面白いAIとは？ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニア",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 331,
     "likes": 2,
     "comments": 0,
@@ -3605,7 +5864,7 @@
     "kind": "リール・ショート動画",
     "memo": "AIモデルはどうやって区別する？ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジ",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 330,
     "likes": 1,
     "comments": 0,
@@ -3620,7 +5879,7 @@
     "kind": "リール・ショート動画",
     "memo": "通話代行もできる スーパーエージェント - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 286,
     "likes": 1,
     "comments": 0,
@@ -3635,7 +5894,7 @@
     "kind": "リール・ショート動画",
     "memo": "情報を効率的に情報収集！ - - - - - - - - - - - - - - - - - - - - — - - - - - - - ▪プロフィール ＼未経験の非エンジニア向け",
     "username": "horiemonai",
-    "followers": 1835,
+    "followers": 1836,
     "views": 277,
     "likes": 2,
     "comments": 0,
@@ -3645,7 +5904,7 @@
   ]
  },
  "bytech_officials": {
-  "fetchedAt": "2026-11-26T05:32:51+09:00",
+  "fetchedAt": "2026-11-29T17:18:31+09:00",
   "status": "ok",
   "followers": 14,
   "items": [
