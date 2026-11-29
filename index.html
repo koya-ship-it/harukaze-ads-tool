@@ -878,6 +878,30 @@ ${free.map(k => '・' + fixTxt[k]).join('\n')}`;
   const rule3 = fixed.length === 2
     ? `5案は、元のバナーとも、5案どうしでも別物にする。変える要素（${fixTxt[free[0]].split('（')[0]}）の方向を、案ごとに根本から変える。固定した2つには手を付けない。`
     : '5案は、元のバナーとも、5案どうしでも別物にする。レイアウト、トーン＆マナー、世界観、主役の絵を、案ごとに根本から変える。';
+  if (B.kind === 'lp') return `DesignNOWのLP機能で、次の広告バナーと同じ世界観・同じコンセプトのLPを作ってください。バナーを押した人が、開いた瞬間に「さっきの広告の続きだ」と分かるLPにして、予約率を上げるのが目的です。
+
+${head}
+■ 文章（ライティング）の決まり
+1. 文章は、今のLP（上の「リンク先のLP」）をそのまま使う。最初に今のLPを開いて、全セクションの文言・順番・CTAの文言とリンク先・日時・講師名・実績の数字を書き出す。
+2. 文言は書き換えない。変えてよいのは、ファーストビューのメインコピーをバナーのメインコピーにそろえることだけ。そろえる時は、今のLPの約束と食い違わないかを確かめ、変える前と後を並べて見せる。
+3. 今のLPが開けない・読み取れない時は、推測で書かずに止まり、LPの原稿を渡すよう求める。DesignNOWのナレッジにこの講座の情報があれば、事実確認に使う。
+
+■ 見た目（世界観）の決まり
+1. バナーを読み取り、配色（地の色・文字の色・差し色）、書体の印象、主役の絵の種類とタッチ、余白の取り方、全体の温度感を言葉にする。これをLP全体の決まりにする。
+2. ファーストビューは、バナーをそのまま縦に伸ばした続きに見えるように作る。同じ地の色、同じ主役の絵（同じタッチで描き直してよい）、同じメインコピー。
+3. 2つ目以降のセクションも同じ世界観でそろえる。途中で別の配色や別のタッチの絵に変えない。写真を使うセクションも、色味をバナーに合わせる。
+4. CTAボタンは、バナーの世界観の中で一番目立つ色にする。文言とリンク先は今のLPのまま。
+5. スマホで見る前提。文字は読める大きさにし、1画面に情報を詰め込まない。
+
+■ 進め方
+1. 作る前に「今のLPの構成の書き出し」「バナーから読み取った世界観」「ファーストビューの案」を見せて、一度止まる。
+2. OKが出たら全体を作る。レイアウトは今のLPの順番を基本にし、変える所があれば理由を1行ずつ書く。
+3. 出す前に、バナーとLPのファーストビューを並べた比較の1枚を作り、同じ広告の続きに見えるかを自分で確かめる。
+
+■ 出すもの
+- LP一式（スマホ幅）。名前は「${c.name}_LP」。
+- バナーとファーストビューを並べた比較の1枚。
+- 今のLPから変えた所の一覧（文言・順番・見た目）。`;
   if (B.kind === 'motion') return `DesignNOWの動画（モーション）機能で、次の広告バナーを動画広告にしてください。
 
 ${head}
@@ -926,8 +950,8 @@ function aiRender() {
     <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで始める</button><button class="btn primary" data-brief="claude">Claudeで始める</button><button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
     <div class="ai-ok" id="aiOk"></div><textarea id="aiTxt" readonly ${open ? '' : 'hidden'}></textarea>
     <div class="ai-n">${imgOk(c.videoUrl) ? '「Codexで始める」「Claudeで始める」を押すと、依頼文と動画のURLが入った状態で、それぞれの新しい会話が開きます。AIが動画を自分で取ってきて読み取ります。' : '「Codexで始める」「Claudeで始める」を押すと、依頼文が入った状態で新しい会話が開きます。この広告は動画の実物が取れていないので、動画ファイルを一緒に添付してから送ってください。'}</div>` : `
-    <div class="ai-h"><b>DesignNOWでより良いクリエイティブにする</b><span>固定する要素を決めて（2つまで）、残りをガラッと変えた5案を作ります</span></div>
-    <div class="ai-r"><span>作るもの</span>${seg('kind', [['banner', '改善案を5案'], ['motion', '動画にする']])}</div>
+    <div class="ai-h"><b>DesignNOWでより良いクリエイティブにする</b><span>${B.kind === 'lp' ? 'このバナーと同じ世界観・コンセプトのLPを作ります。文章は今のLPをそのまま使います' : B.kind === 'motion' ? 'このバナーを動画広告にします' : '固定する要素を決めて（2つまで）、残りをガラッと変えた5案を作ります'}</span></div>
+    <div class="ai-r"><span>作るもの</span>${seg('kind', [['banner', '改善案を5案'], ['motion', '動画にする'], ['lp', 'この世界観でLPを作る']])}</div>
     ${B.kind === 'banner' ? `<div class="ai-r"><span>固定する要素</span><div class="seg">${[['auto', 'AIが分析して決める'], ['copy', 'コピー'], ['material', '素材'], ['world', '世界観']].map(([v, l]) => `<button data-fx="${v}" class="${(v === 'auto' ? !B.fix.length : B.fix.includes(v)) ? 'on' : ''}">${l}</button>`).join('')}</div><em class="ai-fx">2つまで選べます</em></div>` : ''}
     <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで作る</button><button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
     <div class="ai-ok" id="aiOk"></div><textarea id="aiTxt" readonly ${open ? '' : 'hidden'}></textarea>
