@@ -783,6 +783,7 @@ function viewLp() {
 
 /* ---------- 改善案づくり：DesignNOW（Codex／Claude Code）に渡す依頼文を、この広告の実物と成績から組み立てる ---------- */
 let BRIEF = '', BRIEF_ID = null;
+let MKT = { items: [] };  /* マーケツールから持ってきた予約数（marketing.json） */
 const B = { fix: [], kind: 'banner' };  /* fix：固定する要素（空＝AIが決める。2つまで選べる）。kind：banner＝改善5案、motion＝動画にする */
 function briefFor(c) {
   const m = stat(c), lp = lpOf(c.lpId) || {}, proj = AD_DATA.projects.find(p => p.campaignIds.includes(c.campaignId));
@@ -968,6 +969,17 @@ function render() {
     if (x) { const m = derive(sum(AD_DATA.creatives.filter(inCamp).flatMap(c => slice(c))));
       $('.kpis').insertAdjacentHTML('afterend', `<div class="card ext"><div class="card-h"><h2>登録のあと</h2><span class="sub">${esc(P().extra.source)} ・ ${esc(P().extra.asOf)}時点</span></div>
         <div class="mgrid"><div>LINEリスト<b class="num">${int(x.line)}</b>${delta(x.line, px.line)}</div><div>個別予約<b class="num">${int(x.booking)}</b>${delta(x.booking, px.booking)}</div><div>成約<b class="num">${int(x.deals)}</b>${delta(x.deals, px.deals)}</div><div>売上（入金）<b class="num">${yen(x.paid)}</b>${delta(x.paid, px.paid)}</div><div>ROAS（入金÷広告費）<b class="num">${m.spend ? (x.paid / m.spend * 100).toFixed(0) + '%' : '—'}</b></div></div></div>`); }
+    const mk = (MKT.items || []).filter(i => P().campaignIds.includes(i.campaignId));
+    if (mk.length) {
+      const all = AD_DATA.creatives[0].daily, wset = new Set(all.slice(...win()).map(d => +d.date));
+      const day = v => { const [y, m, dd] = String(v).split('-').map(Number); return +new Date(y, m - 1, dd); };
+      const spend = derive(sum(AD_DATA.creatives.filter(inCamp).flatMap(c => slice(c)))).spend;
+      const html = mk.map(i => { const t = { ad: 0, list: 0 }; (i.daily || []).forEach(r => { if (wset.has(day(r.date))) { t.ad += +r.ad || 0; t.list += +r.list || 0; } });
+        return `<div class="card ext"><div class="card-h"><h2>${esc(i.label || '予約')}</h2><span class="sub">${esc(MKT.source || '')} ・ ${esc(MKT.asOf || '')}時点</span></div>
+        <div class="mgrid"><div>広告からの予約<b class="num">${int(t.ad)}</b></div><div>広告からの予約1人の費用<b class="num">${t.ad && spend ? yen(spend / t.ad) : '—'}</b></div><div>既存リストからの予約<b class="num">${int(t.list)}</b></div><div>予約の合計（全期間）<b class="num">${int(i.reserveTotal)}</b></div><div>LINE内の予約ボタン（広告用）<b class="num">${int(i.adClicks)}</b></div></div>
+        <div class="sub" style="margin-top:8px">広告・既存リストの人数は、今見ている期間に予約ボタンから入った人。合計は公式LINEのタグの人数で、ほかの経路の人も含みます。</div></div>`; }).join('');
+      $('.kpis').insertAdjacentHTML('afterend', html);
+    }
     drawChart();
   }
 }
@@ -1015,6 +1027,7 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
 document.addEventListener('change', e => { if (e.target.id === 'alw') { AL.w = e.target.value; render(); } });
 document.addEventListener('input', e => { if (e.target.id !== 'trq') return; T.q = e.target.value; render(); const i = $('#trq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
+fetch('marketing.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { MKT = a; if (S.view === 'dash') render(); } }).catch(() => {});
 fetch('trends_youtube.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { YT = a; if (S.view === 'trend') render(); } }).catch(() => {});
 fetch('trends_auto.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { AUTO = a; if (S.view === 'trend') render(); } }).catch(() => {});
 fetch('trends.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : []).then(a => { TRENDS = Array.isArray(a) ? a : []; if (S.view === 'trend') render(); }).catch(() => {});
