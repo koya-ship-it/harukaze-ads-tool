@@ -248,6 +248,8 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
 .ai-r > span { width: 78px; flex: none; }
 .ai-r .seg button { font-size: 12px; padding: 5px 10px; }
 .ai-fx { font-style: normal; font-size: 11px; color: #8a8a85; }
+.kpi .fc label { display: inline-flex; align-items: center; gap: 4px; }
+.kpi .fc input { width: 78px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; font: inherit; font-variant-numeric: tabular-nums; }
 .deal-a { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
 .deal-n { font-size: 11.5px; color: var(--ink-2); flex: 1; min-width: 200px; }
 .deal-c { font-size: 12px; color: var(--green-dark); margin-top: 6px; }
@@ -657,18 +659,26 @@ function viewDash() {
   const top = [...cs].map(c => ({ c, m: stat(c) })).sort((a, b) => b.m.listin - a.m.listin);
   const alerts = (hasT() ? top.filter(x => status(x.m)[0] !== 'good') : top.filter(x => x.m.spend > 0)).sort((a, b) => b.m.cpa - a.m.cpa).slice(0, 4);
   const fn = [['表示', now.imp], ['クリック', now.click], ['LP到達', now.lpview], ['リストイン', now.listin]];
+  /* 予約数＝マーケツールから持ってきた「広告からの予約」（今見ている期間）。数字が無い導線は null */
+  const pj = S.proj ? P() : null, mk = (MKT.items || []).filter(i => !pj || pj.campaignIds.includes(i.campaignId));
+  const wset = new Set(AD_DATA.creatives[0].daily.slice(...win()).map(d => +d.date)), dayN = v => { const [y, m, x] = String(v).split('-').map(Number); return +new Date(y, m - 1, x); };
+  const rsv = mk.length ? mk.reduce((t, i) => t + (i.daily || []).reduce((a, r) => a + (wset.has(dayN(r.date)) ? +r.ad || 0 : 0), 0), 0) : null;
+  const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
-  <div class="kpis">
-    ${un ? `<div class="card kpi hero"><div class="l">クリック数（${perLbl()}）</div><div class="v">${int(now.click)}<small>回</small></div>
-      <div class="s">${delta(now.click, prev.click)}<span>${prevLbl()}</span></div>
-      <div class="s"><span>リストインはMetaで計測できていません</span></div></div>` : `<div class="card kpi hero"><div class="l">リストイン数（${perLbl()}）</div><div class="v">${int(now.listin)}<small>件</small></div>
+  <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card kpi hero"><div class="l">リストイン数（${perLbl()}）</div><div class="v">${int(now.listin)}<small>件</small></div>
       <div class="s">${delta(now.listin, prev.listin)}<span>${prevLbl()}</span></div>
-      ${hasG ? `<div class="goalbar"><i style="width:${goalPct}%"></i></div>` : ''}
-      <div class="s"><span>${last.getMonth() + 1}月の合計 <b class="num">${int(month)}</b>${hasG ? ` / 目標 ${int(AD_DATA.monthlyGoal)}件（${goalPct.toFixed(0)}%）` : '件'}</span></div></div>`}
-    ${un ? k('1クリックの費用', now.click ? yen(now.cpc) : '—', delta(now.cpc, prev.cpc, true)) : k('1リストインの費用', cpaTxt(now), delta(now.cpa, prev.cpa, true), hasT() ? `<span>目標 ${yen(AD_DATA.targetCpa)}</span>` : '')}
-    ${k('使った広告費', yen(now.spend), delta(now.spend, prev.spend))}
-    ${k('クリック率', pct(now.ctr), delta(now.ctr, prev.ctr))}
-    ${k('登録率（クリック→リストイン）', pct(now.cvr, 1), delta(now.cvr, prev.cvr))}
+      <div class="s"><span>${un ? 'Metaで登録をほぼ計測できていません（参考値）' : `${last.getMonth() + 1}月の合計 <b class="num">${int(month)}</b>${hasG ? ` / 目標 ${int(AD_DATA.monthlyGoal)}件` : '件'}`}</span></div></div>
+    <div class="card kpi hero"><div class="l">予約数（${perLbl()}・広告から）</div><div class="v">${rsv === null ? '—' : int(rsv)}<small>${rsv === null ? '' : '人'}</small></div>
+      <div class="s"><span>${rsv === null ? 'マーケツールの数字がまだ入っていません' : `${esc(MKT.source || 'マーケツール')} ・ ${esc(MKT.asOf || '')}時点`}</span></div></div>
+    ${k('使った広告費', yen(now.spend), delta(now.spend, prev.spend), `<span>クリック率 ${pct(now.ctr)}</span>`)}
+    ${k('リストインCPA（1件の費用）', cpaTxt(now), delta(now.cpa, prev.cpa, true), hasT() ? `<span>目標 ${yen(AD_DATA.targetCpa)}</span>` : '')}
+    <div class="card kpi"><div class="l">予約CPA（予約1人の費用）</div><div class="v">${rsv && now.spend ? yen(now.spend / rsv) : '—'}</div><div class="s"><span>広告費 ÷ 広告からの予約</span></div></div>
+    <div class="card kpi"><div class="l">ROAS予測</div><div class="v">${rsv && now.spend ? (rsv * FC.rate / 100 * FC.price / now.spend * 100).toFixed(0) + '%' : '—'}</div>
+      <div class="s fc"><label>予約→成約 <input type="number" data-fc="rate" value="${FC.rate}" min="0" max="100" step="0.1">%</label><label>単価 <input type="number" data-fc="price" value="${FC.price}" min="0" step="1000">円</label></div>
+      <div class="s"><span>${rsv ? `見込み 成約 ${(rsv * FC.rate / 100).toFixed(1)}件 ・ 売上 ${yen(rsv * FC.rate / 100 * FC.price)}` : '予約数が入ると出ます'}</span></div></div>
+    <div class="card kpi"><div class="l">実際のROAS</div><div class="v">${dl.amt > 0 && now.spend ? (dl.amt / now.spend * 100).toFixed(0) + '%' : '—'}</div>
+      <div class="s"><span>${dl.n ? `成約 ${int(dl.n)}件 ・ 売上 ${yen(dl.amt)}` : '成約を記入すると出ます'}</span></div></div>
   </div>
   <div class="grid2">
     <div class="card"><div class="card-h"><h2>日ごとのリストイン</h2>
@@ -787,6 +797,10 @@ function viewLp() {
 
 /* ---------- 改善案づくり：DesignNOW（Codex／Claude Code）に渡す依頼文を、この広告の実物と成績から組み立てる ---------- */
 let BRIEF = '', BRIEF_ID = null;
+/* ROAS予測に使う想定値（予約→成約の率・単価）。このブラウザにだけ覚える */
+const FC = { rate: 4, price: 298000 };
+try { Object.assign(FC, JSON.parse(localStorage.getItem('hz-fc') || '{}')); } catch (e) {}
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.fc; if (!k) return; const v = +e.target.value; if (!(v >= 0)) return; FC[k] = v; try { localStorage.setItem('hz-fc', JSON.stringify(FC)); } catch (x) {} render(); });
 let DEALS = [];  /* 手で記入した成約（deals.json）。adId が空の行は導線全体の成約 */
 /* 今見ている期間の成約を合計する。pred で広告や導線を絞る */
 function dealSum(pred) {
