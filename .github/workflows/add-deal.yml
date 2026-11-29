@@ -1,0 +1,57 @@
+name: 成約を記入する
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: '広告の番号（広告ツールの「成約を記入する」を押すとコピーされます。導線全体に付ける時はキャンペーンの番号）'
+        required: true
+        type: string
+      count:
+        description: '成約の件数（間違えた分を消す時は -1 のようにマイナスで）'
+        required: true
+        default: '1'
+        type: string
+      amount:
+        description: '売上の合計（円・数字だけ。分からなければ 0）'
+        required: true
+        default: '0'
+        type: string
+      date:
+        description: '成約した日（例 2026-11-30。空なら今日）'
+        required: false
+        type: string
+      memo:
+        description: 'メモ（空でもよい。公開ページなので、お客さんの名前は書かない）'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency: update-data
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: deals.json に足す
+        env:
+          DEAL_TARGET: ${{ inputs.target }}
+          DEAL_COUNT: ${{ inputs.count }}
+          DEAL_AMOUNT: ${{ inputs.amount }}
+          DEAL_DATE: ${{ inputs.date }}
+          DEAL_MEMO: ${{ inputs.memo }}
+        run: python scripts/add_deal.py
+      - name: 保存する
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals.json
+          git diff --cached --quiet || git commit -m "成約を記入"
+          git pull --rebase
+          git push

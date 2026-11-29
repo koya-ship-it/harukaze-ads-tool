@@ -248,6 +248,9 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
 .ai-r > span { width: 78px; flex: none; }
 .ai-r .seg button { font-size: 12px; padding: 5px 10px; }
 .ai-fx { font-style: normal; font-size: 11px; color: #8a8a85; }
+.deal-a { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.deal-n { font-size: 11.5px; color: var(--ink-2); flex: 1; min-width: 200px; }
+.deal-c { font-size: 12px; color: var(--green-dark); margin-top: 6px; }
 .ai-ok { margin-top: 6px; min-height: 0; }
 .ai-ok { font-size: 12px; color: var(--green-dark); font-weight: 600; }
 .ai textarea { width: 100%; height: 260px; margin-top: 10px; border: 1px solid var(--line); border-radius: 6px; padding: 10px; font: 12px/1.6 ui-monospace, Menlo, monospace; background: #fff; resize: vertical; }
@@ -728,9 +731,9 @@ function viewRank() {
     <div class="seg"><button data-mode="card" class="${S.mode === 'card' ? 'on' : ''}">カード</button><button data-mode="table" class="${S.mode === 'table' ? 'on' : ''}">表</button></div></div>`;
   const noTag = list.filter(({ c }) => c.tag === false).length;
   const tagNote = list.some(({ c }) => 'tag' in c) && noTag ? `<div class="tagnote">成約とつなぐ目印（URLパラメータの utm_content）が付いていない広告：<b>${noTag}本</b>／${list.length}本。付いていない広告は、クリエイティブごとの成約率に入りません。</div>` : '';
-  if (S.mode === 'table') return bar + tagNote + `<div class="card tablewrap"><table class="tb"><thead><tr><th>順位</th><th>クリエイティブ</th>${hasT() ? '<th>状態</th>' : ''}<th>リストイン</th><th>1件の費用</th><th>広告費</th><th>表示</th><th>クリック</th><th>クリック率</th><th>登録率</th><th>LP</th></tr></thead><tbody>
+  if (S.mode === 'table') return bar + tagNote + `<div class="card tablewrap"><table class="tb"><thead><tr><th>順位</th><th>クリエイティブ</th>${hasT() ? '<th>状態</th>' : ''}<th>リストイン</th><th>1件の費用</th><th>成約</th><th>広告費</th><th>表示</th><th>クリック</th><th>クリック率</th><th>登録率</th><th>LP</th></tr></thead><tbody>
     ${list.map(({ c, m }, i) => `<tr data-cr="${c.id}"><td class="num">${i + 1}</td><td><div class="cn">${thumb(c, 's')}${esc(c.name)}</div></td>
-      ${hasT() ? `<td>${stTag(m)}</td>` : ''}<td class="num"><b>${int(m.listin)}</b></td><td class="num">${cpaTxt(m)}</td><td class="num">${yen(m.spend)}</td>
+      ${hasT() ? `<td>${stTag(m)}</td>` : ''}<td class="num"><b>${int(m.listin)}</b></td><td class="num">${cpaTxt(m)}</td><td class="num">${(n => n ? int(n) : '—')(dealSum(d => d.adId === c.id).n)}</td><td class="num">${yen(m.spend)}</td>
       <td class="num">${int(m.imp)}</td><td class="num">${int(m.click)}</td><td class="num">${pct(m.ctr)}</td><td class="num">${pct(m.cvr, 1)}</td><td>${esc(lpOf(c.lpId).name)}</td></tr>`).join('')}
     </tbody></table></div>`;
   return bar + tagNote + `<div class="rank">${list.map(({ c, m }, i) => `
@@ -740,6 +743,7 @@ function viewRank() {
         <div class="nm"><span>${esc(c.name)}</span>${stTag(m)}</div>${c.dup ? `<div class="adset">広告セット：${esc(c.adset)}</div>` : ''}
         <div class="hero"><b class="num">${int(m.listin)}</b><span>リストイン ・ 1件 ${cpaTxt(m)}</span></div>
         <div class="ms"><div>広告費<b class="num">${yen(m.spend)}</b></div><div>クリック率<b class="num">${pct(m.ctr)}</b></div><div>登録率<b class="num">${pct(m.cvr, 1)}</b></div></div>
+        ${(t => t.n ? `<div class="deal-c">成約 <b>${int(t.n)}</b>件${t.amt ? ' ・ 売上 ' + yen(t.amt) : ''}</div>` : '')(dealSum(d => d.adId === c.id))}
         <div class="lp">→ ${esc(lpOf(c.lpId).name)}${c.tag === false ? ' ・ <span class="notag">目印なし</span>' : ''}</div>
       </div></button>`).join('')}</div>`;
 }
@@ -783,6 +787,19 @@ function viewLp() {
 
 /* ---------- 改善案づくり：DesignNOW（Codex／Claude Code）に渡す依頼文を、この広告の実物と成績から組み立てる ---------- */
 let BRIEF = '', BRIEF_ID = null;
+let DEALS = [];  /* 手で記入した成約（deals.json）。adId が空の行は導線全体の成約 */
+/* 今見ている期間の成約を合計する。pred で広告や導線を絞る */
+function dealSum(pred) {
+  if (!AD_DATA.creatives.length) return { n: 0, amt: 0 };
+  const wset = new Set(AD_DATA.creatives[0].daily.slice(...win()).map(d => +d.date));
+  const day = v => { const [y, m, dd] = String(v).split('-').map(Number); return +new Date(y, m - 1, dd); };
+  return DEALS.filter(d => pred(d) && wset.has(day(d.date))).reduce((t, d) => ({ n: t.n + (+d.count || 0), amt: t.amt + (+d.amount || 0) }), { n: 0, amt: 0 });
+}
+/* 成約の数字のまとまり（成約数・売上・成約率・成約1件の費用・ROAS）。m は同じ範囲の広告の数字 */
+function dealGrid(t, m, id, note) {
+  return `<div class="mgrid"><div>成約<b class="num">${int(t.n)}</b></div><div>売上<b class="num">${t.amt ? yen(t.amt) : '—'}</b></div><div>成約率（成約÷リストイン）<b class="num">${t.n > 0 && m.listin ? (t.n / m.listin * 100).toFixed(1) + '%' : '—'}</b></div><div>成約1件の費用<b class="num">${t.n > 0 && m.spend ? yen(m.spend / t.n) : '—'}</b></div><div>ROAS（売上÷広告費）<b class="num">${t.amt > 0 && m.spend ? (t.amt / m.spend * 100).toFixed(0) + '%' : '—'}</b></div></div>
+    <div class="deal-a"><a class="btn" data-deal="${esc(id)}" href="${REPO}/actions/workflows/add-deal.yml" target="_blank" rel="noopener">成約を記入する</a><span class="deal-n" id="dealOk">${note}</span></div>`;
+}
 let MKT = { items: [] };  /* マーケツールから持ってきた予約数（marketing.json） */
 const B = { fix: [], kind: 'banner' };  /* fix：固定する要素（空＝AIが決める。2つまで選べる）。kind：banner＝改善5案、motion＝動画にする */
 function briefFor(c) {
@@ -939,6 +956,7 @@ function openDrawer(id) {
       <div class="mgrid">
         <div>広告費<b class="num">${yen(m.spend)}</b></div><div>表示<b class="num">${int(m.imp)}</b></div><div>クリック<b class="num">${int(m.click)}</b></div>
         <div>クリック率<b class="num">${pct(m.ctr)}</b></div><div>1クリックの費用<b class="num">${yen(m.cpc)}</b></div><div>登録率<b class="num">${pct(m.cvr, 1)}</b></div></div>
+      <div><div class="sec-t">成約（手で記入 ・ ${recent()}）</div>${dealGrid(dealSum(d => d.adId === c.id), m, c.id, 'この広告から成約した件数を入れます。')}</div>
       <div><div class="sec-t">つながっているLP</div>
         <div class="lpmini">${lpSw(lp)}
           <span style="flex:1;min-width:0"><b>${esc(lp.name)}</b><div style="font-size:11.5px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(lp.url)}</div></span>
@@ -969,6 +987,8 @@ function render() {
     if (x) { const m = derive(sum(AD_DATA.creatives.filter(inCamp).flatMap(c => slice(c))));
       $('.kpis').insertAdjacentHTML('afterend', `<div class="card ext"><div class="card-h"><h2>登録のあと</h2><span class="sub">${esc(P().extra.source)} ・ ${esc(P().extra.asOf)}時点</span></div>
         <div class="mgrid"><div>LINEリスト<b class="num">${int(x.line)}</b>${delta(x.line, px.line)}</div><div>個別予約<b class="num">${int(x.booking)}</b>${delta(x.booking, px.booking)}</div><div>成約<b class="num">${int(x.deals)}</b>${delta(x.deals, px.deals)}</div><div>売上（入金）<b class="num">${yen(x.paid)}</b>${delta(x.paid, px.paid)}</div><div>ROAS（入金÷広告費）<b class="num">${m.spend ? (x.paid / m.spend * 100).toFixed(0) + '%' : '—'}</b></div></div></div>`); }
+    { const pm = derive(sum(AD_DATA.creatives.filter(inCamp).flatMap(c => slice(c)))), t = dealSum(d => P().campaignIds.includes(d.campaignId)), cid = P().campaignIds[0];
+      $('.kpis').insertAdjacentHTML('afterend', `<div class="card ext"><div class="card-h"><h2>成約</h2><span class="sub">手で記入 ・ ${recent()}</span></div>${dealGrid(t, pm, cid, 'どの広告か分かる成約は、その広告を開いて記入してください。ここからは導線全体の成約として入ります。')}</div>`); }
     const mk = (MKT.items || []).filter(i => P().campaignIds.includes(i.campaignId));
     if (mk.length) {
       const all = AD_DATA.creatives[0].daily, wset = new Set(all.slice(...win()).map(d => +d.date));
@@ -985,11 +1005,14 @@ function render() {
 }
 document.addEventListener('click', e => {
   if (S.calOpen && !e.target.closest('#cal,#calBtn')) { S.calOpen = false; S.pick = null; $('#cal').hidden = true; }
-  const t = e.target.closest('[data-al],[data-fx],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-tk],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
+  const t = e.target.closest('[data-deal],[data-al],[data-fx],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-tk],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
   if (e.target.id === 'shade') return closeDrawer();
   if (!t) return;
   const d = t.dataset;
   if (d.al) { AL[d.al] = d.al === 'days' ? +d.av : d.av; render(); return; }
+  if (d.deal) { const ok = t.parentNode.querySelector('.deal-n'), done = v => { if (ok) ok.textContent = v; };
+    (navigator.clipboard ? navigator.clipboard.writeText(d.deal) : Promise.reject()).then(() => done(`番号 ${d.deal} をコピーしました。開いた画面の「Run workflow」を押し、1つ目の欄に貼り付けて、件数と売上を入れてください。数分で反映されます。`), () => done(`開いた画面の「Run workflow」を押し、1つ目の欄にこの番号を入れてください：${d.deal}`));
+    return; }
   if (d.fx) {
     if (d.fx === 'auto') B.fix = [];
     else if (B.fix.includes(d.fx)) B.fix = B.fix.filter(k => k !== d.fx);
@@ -1027,6 +1050,7 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
 document.addEventListener('change', e => { if (e.target.id === 'alw') { AL.w = e.target.value; render(); } });
 document.addEventListener('input', e => { if (e.target.id !== 'trq') return; T.q = e.target.value; render(); const i = $('#trq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
+fetch('deals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (Array.isArray(a)) { DEALS = a; if (S.view !== 'home' && S.view !== 'trend') render(); } }).catch(() => {});
 fetch('marketing.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { MKT = a; if (S.view === 'dash') render(); } }).catch(() => {});
 fetch('trends_youtube.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { YT = a; if (S.view === 'trend') render(); } }).catch(() => {});
 fetch('trends_auto.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { AUTO = a; if (S.view === 'trend') render(); } }).catch(() => {});
