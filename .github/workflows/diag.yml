@@ -1,4 +1,4 @@
-name: 調査：計測の窓ごとの登録数
+name: 調査：配信の設定と、計測の窓ごとの登録数
 
 on:
   workflow_dispatch:
@@ -34,4 +34,6 @@ jobs:
           CAMPAIGN_ID: ${{ inputs.campaign }}
           SINCE: ${{ inputs.since }}
           UNTIL: ${{ inputs.until }}
-        run: python scripts/diag_attribution.py
+        run: |
+          python scripts/diag_settings.py
+          python scripts/diag_attribution.py
