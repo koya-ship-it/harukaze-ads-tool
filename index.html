@@ -1015,9 +1015,9 @@ function aiRender() {
     <div class="ai-h"><b>DesignNOWでより良いクリエイティブにする</b><span>${B.kind === 'lp' ? 'このバナーと同じ世界観・コンセプトのLPを作ります。文章は今のLPをそのまま使います' : B.kind === 'motion' ? 'このバナーを動画広告にします' : '伸びているバナーに寄せたまま、1か所だけ違う5案を作ります。固定する要素は2つまで選べます'}</span></div>
     <div class="ai-r"><span>作るもの</span>${seg('kind', [['banner', '改善案を5案'], ['motion', '動画にする'], ['lp', 'この世界観でLPを作る']])}</div>
     ${B.kind === 'banner' ? `<div class="ai-r"><span>固定する要素</span><div class="seg">${[['auto', 'AIが分析して決める'], ['copy', 'コピー'], ['material', '素材'], ['world', '世界観']].map(([v, l]) => `<button data-fx="${v}" class="${(v === 'auto' ? !B.fix.length : B.fix.includes(v)) ? 'on' : ''}">${l}</button>`).join('')}</div><em class="ai-fx">2つまで選べます</em></div>` : ''}
-    <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで作る</button><button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
+    <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで作る</button>${B.kind === 'motion' ? '<button class="btn primary" data-brief="claude">Claude Codeで作る</button>' : ''}<button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
     <div class="ai-ok" id="aiOk"></div><textarea id="aiTxt" readonly ${open ? '' : 'hidden'}></textarea>
-    <div class="ai-n">「Codexで作る」を押すと、依頼文が入った状態でCodexの新しいスレッドが開きます。DesignNOWがこの広告の画像と成績を読んで作り始めます。</div>`;
+    <div class="ai-n">${B.kind === 'motion' ? '「Codexで作る」「Claude Codeで作る」を押すと、依頼文が入った状態で、それぞれの新しい会話が開きます。' : '「Codexで作る」を押すと、依頼文が入った状態でCodexの新しいスレッドが開きます。'}DesignNOWがこの広告の画像と成績を読んで作り始めます。</div>`;
   $('#aiTxt').value = BRIEF;
 }
 /* ---------- クリエイティブの詳細 ---------- */
