@@ -150,6 +150,12 @@ select.sel { border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px
 .rank { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 12px; }
 .rc { padding: 0; text-align: left; overflow: hidden; display: block; width: 100%; }
 .rc:hover { border-color: var(--ink-3); }
+.rc.off .thumb { filter: blur(2px) brightness(.5) saturate(.5); }
+.rc.off .pad { opacity: .55; }
+.rc.off:hover .thumb { filter: brightness(.75) saturate(.8); } .rc.off:hover .pad { opacity: .85; }
+.rc .offbadge { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; font-weight: 800; letter-spacing: .08em; text-shadow: 0 1px 6px rgba(0,0,0,.6); pointer-events: none; }
+.tb tr.off td { opacity: .5; } .tb tr.off .thumb { filter: blur(1px) brightness(.55); }
+.offtag { margin-left: 8px; font-size: 11px; font-weight: 700; color: var(--ink-3); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; white-space: nowrap; }
 .rc .pad { padding: 10px 12px 12px; }
 .rc .thumb { border-radius: 0; font-size: 17px; padding: 14px; }
 .rc .rkbadge { position: absolute; top: 8px; left: 8px; background: #fff; color: var(--ink); font-size: 12px; font-weight: 800; border-radius: 6px; padding: 2px 8px; }
@@ -566,10 +572,12 @@ function delta(now, prev, lowerIsGood) {
   const r = (now - prev) / prev, good = lowerIsGood ? r <= 0 : r >= 0;
   return `<span class="delta ${good ? 'good' : 'bad'}">${r >= 0 ? '+' : ''}${(r * 100).toFixed(0)}%</span>`;
 }
+/* 停止済み＝Metaで広告・広告セット・キャンペーンのどれかが止まっている（または削除・不承認）。status が無い古いデータでは判定しない */
+const isOff = c => /PAUSED|ARCHIVED|DELETED|DISAPPROVED/.test(c.status || '');
 function ranked() {
   const list = AD_DATA.creatives.filter(inCamp).map(c => ({ c, m: stat(c) }));
   const key = S.sort;
-  list.sort((a, b) => key === 'cpa' ? a.m.cpa - b.m.cpa : b.m[key] - a.m[key]);
+  list.sort((a, b) => (isOff(a.c) - isOff(b.c)) || (key === 'cpa' ? a.m.cpa - b.m.cpa : b.m[key] - a.m[key]));  /* 停止済みは、成績にかかわらず下へ */
   return list;
 }
 
@@ -756,18 +764,18 @@ function viewRank() {
   const sorts = [['listin', 'リストイン数'], ['cpa', '1件の費用が安い'], ['ctr', 'クリック率'], ['spend', '広告費']];
   const bar = `<div class="toolbar"><span class="lbl">並び順</span>
     <div class="seg">${sorts.map(([k, l]) => `<button data-sort="${k}" class="${S.sort === k ? 'on' : ''}">${l}</button>`).join('')}</div>
-    <span class="spacer"></span><span class="lbl">${list.length}本 ・ ${recent()}</span>
+    <span class="spacer"></span><span class="lbl">${list.length}本${(n => n ? `（うち停止済み ${n}本）` : '')(list.filter(x => isOff(x.c)).length)} ・ ${recent()}</span>
     <div class="seg"><button data-mode="card" class="${S.mode === 'card' ? 'on' : ''}">カード</button><button data-mode="table" class="${S.mode === 'table' ? 'on' : ''}">表</button></div></div>`;
   const noTag = list.filter(({ c }) => c.tag === false).length;
   const tagNote = list.some(({ c }) => 'tag' in c) && noTag ? `<div class="tagnote">成約とつなぐ目印（URLパラメータの utm_content）が付いていない広告：<b>${noTag}本</b>／${list.length}本。付いていない広告は、クリエイティブごとの成約率に入りません。</div>` : '';
   if (S.mode === 'table') return bar + tagNote + `<div class="card tablewrap"><table class="tb"><thead><tr><th>順位</th><th>クリエイティブ</th>${hasT() ? '<th>状態</th>' : ''}<th>リストイン</th><th>1件の費用</th><th>成約</th><th>広告費</th><th>表示</th><th>クリック</th><th>クリック率</th><th>登録率</th><th>LP</th></tr></thead><tbody>
-    ${list.map(({ c, m }, i) => `<tr data-cr="${c.id}"><td class="num">${i + 1}</td><td><div class="cn">${thumb(c, 's')}${esc(c.name)}</div></td>
+    ${list.map(({ c, m }, i) => `<tr data-cr="${c.id}" class="${isOff(c) ? 'off' : ''}"><td class="num">${isOff(c) ? '—' : i + 1}</td><td><div class="cn">${thumb(c, 's')}${esc(c.name)}${isOff(c) ? '<span class="offtag">停止済み</span>' : ''}</div></td>
       ${hasT() ? `<td>${stTag(m)}</td>` : ''}<td class="num"><b>${int(m.listin)}</b></td><td class="num">${cpaTxt(m)}</td><td class="num">${(n => n ? int(n) : '—')(dealSum(d => d.adId === c.id).n)}</td><td class="num">${yen(m.spend)}</td>
       <td class="num">${int(m.imp)}</td><td class="num">${int(m.click)}</td><td class="num">${pct(m.ctr)}</td><td class="num">${pct(m.cvr, 1)}</td><td>${esc(lpOf(c.lpId).name)}</td></tr>`).join('')}
     </tbody></table></div>`;
   return bar + tagNote + `<div class="rank">${list.map(({ c, m }, i) => `
-    <button class="card rc" data-cr="${c.id}">
-      <div style="position:relative">${thumb(c)}<span class="rkbadge ${i < 3 ? 'g' : ''}">${i + 1}位</span></div>
+    <button class="card rc${isOff(c) ? ' off' : ''}" data-cr="${c.id}">
+      <div style="position:relative">${thumb(c)}${isOff(c) ? '<span class="offbadge">停止済み</span>' : `<span class="rkbadge ${i < 3 ? 'g' : ''}">${i + 1}位</span>`}</div>
       <div class="pad">
         <div class="nm"><span>${esc(c.name)}</span>${stTag(m)}</div>${c.dup ? `<div class="adset">広告セット：${esc(c.adset)}</div>` : ''}
         <div class="hero"><b class="num">${int(m.listin)}</b><span>リストイン ・ 1件 ${cpaTxt(m)}</span></div>
@@ -1068,9 +1076,9 @@ function notices() {
     rows.forEach(({ c, m }) => {
       const zero = m.listin === 0 && m.spend >= minSpend;
       const high = m.listin > 0 && (tgt ? m.cpa > tgt * 1.5 : isFinite(all.cpa) && m.cpa > all.cpa * 1.5 && m.spend >= 5000);
-      if (!zero && !high) return;
+      if (!zero && !high || isOff(c)) return;  /* もう止めてある広告は知らせない */
       const why = zero ? `広告費 ${yen(m.spend)}・リストイン0件` : `1件 ${yen(m.cpa)}（${tgt ? '目標' : '導線の平均'}の${(m.cpa / (tgt || all.cpa)).toFixed(1)}倍）・${int(m.listin)}件・広告費 ${yen(m.spend)}`;
-      const clicked = m.ctr >= all.ctr * .9, isVideo = c.format === 'video';
+      const clicked = m.ctr >= all.ctr * .9, isVideo = c.format === '動画';
       const idea = clicked
         ? `クリック率は ${pct(m.ctr)} で、導線の平均（${pct(all.ctr)}）並み以上です。広告は押されているのに、登録につながっていません。<b>LPをこの広告の世界観にそろえる</b>のが次の一手です。`
         : `クリック率が ${pct(m.ctr)} で、導線の平均（${pct(all.ctr)}）より低く、掴みが弱いです。<b>いったん止めて${best && best.c.id !== c.id ? '、「' + esc(best.c.name) + '」に予算を寄せる' : ''}</b>のが先です。試すなら、素材と世界観はそのままで、コピーだけ変えた案を出します。`;
