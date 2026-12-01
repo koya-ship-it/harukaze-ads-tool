@@ -604,7 +604,7 @@ const ADLIB_WORDS = ['AI 副業', '生成AI 講座', 'AI スクール', 'Webデ�
 /* 広告費は公開されていないので、代わりに「長く配信が続いている＝止められていない＝当たっている可能性が高い」で絞る。
    配信開始日が N日以上前で、今も配信中の広告だけを開く */
 /* 決まった会社の広告だけを見る時の一覧。id は広告ライブラリの広告主（Facebookページ）の番号。足す時はここに1行 */
-const ADLIB_ADV = [['61566777003390', 'スキルプラス（Addness）'], ['61551212912826', 'アドネス株式会社']];
+const ADLIB_ADV = [['419793851222563', 'スキルプラス（Addness）'], ['134322769758304', 'アドネス株式会社']];  /* Facebookページの番号とは別物。広告ライブラリの page_id を入れる */
 const AL = { w: ADLIB_WORDS[0], days: 60, media: 'video', adv: '' };
 function adlib() {
   const p = new URLSearchParams({ active_status: 'active', ad_type: 'all', country: 'JP', is_targeted_country: 'false', media_type: AL.media, ...(AL.adv ? { search_type: 'page', view_all_page_id: AL.adv } : { search_type: 'keyword_unordered', q: AL.w }) });
