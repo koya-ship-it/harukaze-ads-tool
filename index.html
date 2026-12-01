@@ -1076,7 +1076,7 @@ function notices() {
         : `クリック率が ${pct(m.ctr)} で、導線の平均（${pct(all.ctr)}）より低く、掴みが弱いです。<b>いったん止めて${best && best.c.id !== c.id ? '、「' + esc(best.c.name) + '」に予算を寄せる' : ''}</b>のが先です。試すなら、素材と世界観はそのままで、コピーだけ変えた案を出します。`;
       add('bad', { title: 'CPAが悪い：' + c.name, why, idea, cr: c.id, kind: clicked && !isVideo ? 'lp' : 'banner', fix: clicked ? [] : ['material', 'world'], crLbl: clicked && !isVideo ? 'この世界観でLPを作る' : 'コピーを変えた5案を作る' });
     });
-    if (best && !(tgt && best.m.cpa > tgt)) add('good', { title: '伸びています：' + best.c.name, why: `1件 ${yen(best.m.cpa)}・${int(best.m.listin)}件・広告費 ${yen(best.m.spend)}`,
+    if (best && !(tgt && best.m.cpa > tgt)) add('good', { title: (tgt ? '伸びています：' : 'この導線で一番良い広告：') + best.c.name, why: `1件 ${yen(best.m.cpa)}・${int(best.m.listin)}件・広告費 ${yen(best.m.spend)}`,
       idea: 'この広告に寄せたまま、<b>1か所だけ変えた5案</b>を出して、さらに伸びる形を探します。素材と世界観は固定して、コピーだけを変えます。', cr: best.c.id, kind: 'banner', fix: ['material', 'world'], crLbl: '1点だけ変えた5案を作る' });
   });
   if (AD_DATA.tokenExpiresAt) { const left = Math.ceil((new Date(AD_DATA.tokenExpiresAt) - new Date()) / 864e5);
