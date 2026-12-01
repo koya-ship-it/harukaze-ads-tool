@@ -603,9 +603,11 @@ function embedOf(u) {
 const ADLIB_WORDS = ['AI 副業', '生成AI 講座', 'AI スクール', 'Webデザイン スクール', 'デザイン 講座', '在宅ワーク', '副業 スクール', 'SNS運用 講座', '動画編集 スクール', '無料セミナー AI'];
 /* 広告費は公開されていないので、代わりに「長く配信が続いている＝止められていない＝当たっている可能性が高い」で絞る。
    配信開始日が N日以上前で、今も配信中の広告だけを開く */
-const AL = { w: ADLIB_WORDS[0], days: 60, media: 'video' };
+/* 決まった会社の広告だけを見る時の一覧。id は広告ライブラリの広告主（Facebookページ）の番号。足す時はここに1行 */
+const ADLIB_ADV = [['61566777003390', 'スキルプラス（Addness）'], ['61551212912826', 'アドネス株式会社']];
+const AL = { w: ADLIB_WORDS[0], days: 60, media: 'video', adv: '' };
 function adlib() {
-  const p = new URLSearchParams({ active_status: 'active', ad_type: 'all', country: 'JP', is_targeted_country: 'false', media_type: AL.media, search_type: 'keyword_unordered', q: AL.w });
+  const p = new URLSearchParams({ active_status: 'active', ad_type: 'all', country: 'JP', is_targeted_country: 'false', media_type: AL.media, ...(AL.adv ? { search_type: 'page', view_all_page_id: AL.adv } : { search_type: 'keyword_unordered', q: AL.w }) });
   if (AL.days) { const d = new Date(Date.now() - AL.days * 864e5); p.set('start_date[max]', d.toISOString().slice(0, 10)); }
   p.set('sort_data[mode]', 'total_impressions'); p.set('sort_data[direction]', 'desc');
   return 'https://www.facebook.com/ads/library/?' + p.toString();
@@ -627,12 +629,13 @@ function viewTrend() {
   const aseg = (k, opts) => `<div class="seg">${opts.map(([v, l]) => `<button data-al="${k}" data-av="${v}" class="${String(AL[k]) === String(v) ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   const lib = `<div class="card adlib"><div class="card-h"><h2>他社の当たっている広告を探す</h2><span class="sub">Metaの広告ライブラリ ・ 日本 ・ 今も配信中</span></div>
     <div class="adlib-b">
-      <select class="sel" id="alw" aria-label="探す言葉">${ADLIB_WORDS.map(w => `<option ${w === AL.w ? 'selected' : ''}>${esc(w)}</option>`).join('')}</select>
+      <select class="sel" id="ala" aria-label="広告主"><option value="">言葉で探す</option>${ADLIB_ADV.map(([id, n]) => `<option value="${id}" ${id === AL.adv ? 'selected' : ''}>${esc(n)}の広告</option>`).join('')}</select>
+      ${AL.adv ? '' : `<select class="sel" id="alw" aria-label="探す言葉">${ADLIB_WORDS.map(w => `<option ${w === AL.w ? 'selected' : ''}>${esc(w)}</option>`).join('')}</select>`}
       ${aseg('days', [[90, '90日以上 配信中'], [60, '60日以上'], [30, '30日以上'], [0, 'すべて']])}
       ${aseg('media', [['video', '動画'], ['image', '画像'], ['all', '両方']])}
       <a class="btn primary" href="${esc(adlib())}" target="_blank" rel="noopener">広告ライブラリで開く ↗</a>
     </div>
-    <div class="adlib-n">他社の広告費は、Metaが公開していないので見られません。代わりに「長く配信が続いている広告」で絞ります。成果の出ない広告は止められるので、60日・90日と続いている広告は、当たっている可能性が高い広告です。良いものはURLを「＋ URLを足す」で残せます。</div></div>`;
+    <div class="adlib-n">他社の広告費は、Metaが公開していないので見られません。代わりに「長く配信が続いている広告」で絞ります。成果の出ない広告は止められるので、60日・90日と続いている広告は、当たっている可能性が高い広告です。会社を選ぶと、その会社が今出している広告を、表示が多い順（＝伸びている順）に開きます。広告を開くと、飛び先のLPも見られます。良いものはURLを「＋ URLを足す」で残せます。</div></div>`;
   if (!ALL.length) return lib + `<div class="tr-bar"><span class="spacer"></span>${add}</div><div class="tr-empty"><b>まだ1件も入っていません。</b><br>見ておきたいInstagramのアカウントを登録すると、そのリールが再生数の多い順にここへ自動で並びます。<br>今は、Instagramを読むための権限の追加と、アカウントの登録を待っている状態です。<br>見つけたものを手で足したい時は、右上の「＋ URLを足す」から入れられます。</div>`;
   return lib + bar + (list.length ? `<div class="trs">${list.slice(0, 30).map(t => { const e = embedOf(t.url);
     return `<div class="tr">${e.src ? `<div class="tr-emb ${e.cls}"><iframe src="${esc(e.src)}" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture" title="${esc(e.site)}"></iframe></div>` : `<div class="tr-emb"><div class="tr-link"><b style="font-size:14px;color:var(--ink)">${esc(e.site)}</b>このサイトはここに埋め込めないので、リンクで開きます。<a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">開く ↗</a></div></div>`}
@@ -1197,7 +1200,7 @@ document.addEventListener('click', e => {
   render(); if (d.go || d.lp || d.home || d.proj) scrollTo(0, 0);
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
-document.addEventListener('change', e => { if (e.target.id === 'alw') { AL.w = e.target.value; render(); } });
+document.addEventListener('change', e => { if (e.target.id === 'alw') { AL.w = e.target.value; render(); } if (e.target.id === 'ala') { AL.adv = e.target.value; if (AL.adv) { AL.media = 'all'; AL.days = 0; } render(); } });
 document.addEventListener('input', e => { if (e.target.id !== 'trq') return; T.q = e.target.value; render(); const i = $('#trq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
 fetch('deals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (Array.isArray(a)) { DEALS = a; if (S.view !== 'home' && S.view !== 'trend') render(); } }).catch(() => {});
 fetch('marketing.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { MKT = a; if (S.view === 'dash') render(); } }).catch(() => {});
