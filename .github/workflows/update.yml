@@ -7,12 +7,12 @@ on:
 
 permissions:
   contents: write
-
-concurrency: update-data
+  actions: write
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    concurrency: update-data   # 数字を書き込む間だけ、ほかの書き込み（成約の記入など）と重ならないようにする
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,3 +42,29 @@ jobs:
           [ -f trends_auto_cache.json ] && git add trends_auto_cache.json || true
           git diff --cached --quiet || git commit -m "数字を更新（Meta）"
           git push
+
+  # 30分後に、このワークフロー自身をもう一度呼ぶ。
+  # GitHubの定期実行（上のcron）は混雑で何時間も遅れることがあり、30分おきが守られないため。
+  # cronは、この連鎖が何かで切れた時に立て直す保険として残している。
+  next:
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      ME: ${{ github.run_id }}
+    steps:
+      - name: すでに待っている実行があれば、自分は呼ばずに終わる（連鎖を1本に保つ）
+        id: chk
+        run: |
+          older=$(gh api "repos/$REPO/actions/workflows/update.yml/runs?per_page=30" \
+            -q "[.workflow_runs[] | select(.status != \"completed\") | select(.id < $ME)] | length")
+          echo "older=$older" >> "$GITHUB_OUTPUT"
+          echo "自分より前から動いている実行: $older 件"
+      - name: 28分待って、次を呼ぶ
+        if: steps.chk.outputs.older == '0'
+        run: |
+          sleep 1680
+          gh workflow run update.yml -R "$REPO" --ref "${{ github.ref_name }}"
