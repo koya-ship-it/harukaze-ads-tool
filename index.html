@@ -126,6 +126,23 @@ select.sel { border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px
 .alert { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
 .alert:last-child { border-bottom: 0; }
 .alert .why { color: var(--ink-3); font-size: 12px; }
+#ntBtn { position: relative; }
+#ntBtn .nt-n { background: var(--red); color: #fff; font-size: 11px; border-radius: 9px; padding: 0 6px; line-height: 17px; min-width: 17px; text-align: center; }
+#ntBtn .nt-n[hidden] { display: none; }
+#ntPanel { position: fixed; top: 60px; right: 16px; width: min(460px, calc(100vw - 32px)); max-height: calc(100vh - 80px); overflow-y: auto; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 12px 32px rgba(22,27,36,.16); z-index: 30; }
+#ntPanel[hidden] { display: none; }
+.nt-h { padding: 12px 16px; border-bottom: 1px solid var(--line); display: flex; align-items: baseline; gap: 8px; position: sticky; top: 0; background: #fff; }
+.nt-h b { font-size: 14px; } .nt-h span { font-size: 11.5px; color: var(--ink-3); }
+.nt-p { padding: 8px 16px; background: var(--bg); font-size: 12px; font-weight: 700; color: var(--ink-2); display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); }
+.nt-p label { margin-left: auto; font-weight: 600; color: var(--ink-3); display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+.nt-p input { width: 84px; border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; font: inherit; font-size: 12px; text-align: right; background: #fff; }
+.nt-i { padding: 12px 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.nt-i .t { display: flex; gap: 8px; align-items: flex-start; font-weight: 700; line-height: 1.5; } .nt-i .t .st { flex: none; margin-top: 1px; }
+.nt-i .why { color: var(--ink-3); font-size: 12px; margin: 4px 0 0; line-height: 1.6; }
+.nt-i .idea { margin: 8px 0 0; padding: 8px 10px; background: var(--bg); border-radius: 6px; font-size: 12.5px; line-height: 1.7; color: var(--ink-2); }
+.nt-i .idea b { color: var(--ink); }
+.nt-i .act { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+.nt-f { padding: 10px 16px; font-size: 11.5px; color: var(--ink-3); line-height: 1.7; }
 
 /* ランキング */
 .toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
@@ -370,6 +387,7 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
       </div>
       <div class="spacer"></div>
       <span class="sample">サンプルデータ</span>
+      <button class="btn" id="ntBtn" data-nt="1" aria-label="通知">🔔 通知 <span class="nt-n" id="ntN" hidden></span></button>
       <div id="periodWrap" style="display:flex;gap:8px;align-items:center;position:relative">
         <div class="seg" id="period" aria-label="期間">
           <button data-d="1">今日</button><button data-d="7">7日</button><button data-d="14" class="on">14日</button><button data-d="30">30日</button>
@@ -382,6 +400,7 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
   </div>
 </div>
 
+<div id="ntPanel" hidden aria-label="通知"></div>
 <div class="shade" id="shade"></div>
 <aside class="drawer" id="drawer" aria-label="クリエイティブの詳細"></aside>
 <div class="tip" id="tip"></div>
@@ -1027,6 +1046,64 @@ function openDrawer(id) {
 const closeDrawer = () => { $('#drawer').classList.remove('open'); $('#shade').classList.remove('open'); };
 
 /* ---------- 描画と操作 ---------- */
+/* ---------- 通知（CPAが悪い広告と、次にやる改善案） ----------
+   見ている期間とは関係なく、直近3日の数字で判定する。目標CPAは導線ごとにこのブラウザにだけ覚える。
+   目標が空の時は、導線の平均とくらべて判定する。 */
+const NT = { cpa: {}, open: false }, NT_DAYS = 3;
+try { Object.assign(NT.cpa, JSON.parse(localStorage.getItem('hz-nt') || '{}')); } catch (e) {}
+function notices() {
+  const out = [];
+  (AD_DATA.projects || []).forEach(p => {
+    const rows = AD_DATA.creatives.filter(c => p.campaignIds.includes(c.campaignId)).map(c => ({ c, m: derive(sum(c.daily.slice(-NT_DAYS))) })).filter(x => x.m.spend > 0);
+    if (!rows.length) return;
+    const all = derive(sum(rows.map(x => x.m))), tgt = +NT.cpa[p.id] || +AD_DATA.targetCpa || 0, minSpend = tgt ? tgt * 2 : 10000;
+    const add = (lev, o) => out.push({ lev, pid: p.id, ...o });
+    const lpRate = all.lpview ? all.listin / all.lpview : null;
+    const lpBad = all.spend >= 30000 && all.lpview >= 500 && lpRate < .01;
+    if (lpBad) add('bad', { title: 'LPで落ちています', why: `LPを開いた ${int(all.lpview)}回 → リストイン ${int(all.listin)}件（${pct(lpRate)}）・広告費 ${yen(all.spend)}`,
+      idea: '広告を替えるより先に、<b>LPを見直す</b>のが効きます。広告は押されているのに、LPで登録されていません。一番クリックされているバナーの世界観に、LPをそろえてください。', go: 'lp', goLbl: 'LPを見る' });
+    if (tgt && isFinite(all.cpa) && all.cpa > tgt) add(all.cpa > tgt * 1.5 ? 'bad' : 'mid', { title: '導線全体のCPAが目標を超えています', why: `1件 ${yen(all.cpa)}（目標 ${yen(tgt)} の${(all.cpa / tgt).toFixed(1)}倍）・${int(all.listin)}件・広告費 ${yen(all.spend)}`,
+      idea: '下の「CPAが悪い広告」を止めて、<b>成績の良い広告に予算を寄せる</b>のが先です。', go: 'rank', goLbl: '広告を並べて見る' });
+    const best = rows.filter(x => x.m.listin >= 3).sort((a, b) => a.m.cpa - b.m.cpa)[0];
+    rows.forEach(({ c, m }) => {
+      const zero = m.listin === 0 && m.spend >= minSpend;
+      const high = m.listin > 0 && (tgt ? m.cpa > tgt * 1.5 : isFinite(all.cpa) && m.cpa > all.cpa * 1.5 && m.spend >= 5000);
+      if (!zero && !high) return;
+      const why = zero ? `広告費 ${yen(m.spend)}・リストイン0件` : `1件 ${yen(m.cpa)}（${tgt ? '目標' : '導線の平均'}の${(m.cpa / (tgt || all.cpa)).toFixed(1)}倍）・${int(m.listin)}件・広告費 ${yen(m.spend)}`;
+      const clicked = m.ctr >= all.ctr * .9, isVideo = c.format === 'video';
+      const idea = clicked
+        ? `クリック率は ${pct(m.ctr)} で、導線の平均（${pct(all.ctr)}）並み以上です。広告は押されているのに、登録につながっていません。<b>LPをこの広告の世界観にそろえる</b>のが次の一手です。`
+        : `クリック率が ${pct(m.ctr)} で、導線の平均（${pct(all.ctr)}）より低く、掴みが弱いです。<b>いったん止めて${best && best.c.id !== c.id ? '、「' + esc(best.c.name) + '」に予算を寄せる' : ''}</b>のが先です。試すなら、素材と世界観はそのままで、コピーだけ変えた案を出します。`;
+      add('bad', { title: 'CPAが悪い：' + c.name, why, idea, cr: c.id, kind: clicked && !isVideo ? 'lp' : 'banner', fix: clicked ? [] : ['material', 'world'], crLbl: clicked && !isVideo ? 'この世界観でLPを作る' : 'コピーを変えた5案を作る' });
+    });
+    if (best && !(tgt && best.m.cpa > tgt)) add('good', { title: '伸びています：' + best.c.name, why: `1件 ${yen(best.m.cpa)}・${int(best.m.listin)}件・広告費 ${yen(best.m.spend)}`,
+      idea: 'この広告に寄せたまま、<b>1か所だけ変えた5案</b>を出して、さらに伸びる形を探します。素材と世界観は固定して、コピーだけを変えます。', cr: best.c.id, kind: 'banner', fix: ['material', 'world'], crLbl: '1点だけ変えた5案を作る' });
+  });
+  if (AD_DATA.tokenExpiresAt) { const left = Math.ceil((new Date(AD_DATA.tokenExpiresAt) - new Date()) / 864e5);
+    if (left < 10) out.push({ lev: left < 0 ? 'bad' : 'mid', pid: '', title: left < 0 ? 'Metaのトークンが切れています' : `Metaのトークンがあと${left}日で切れます`, why: '切れると、数字の自動更新が止まります。', idea: 'トークンを作り直して、入れ替えてください。' }); }
+  const ord = { bad: 0, mid: 1, good: 2 };
+  return out.sort((a, b) => ord[a.lev] - ord[b.lev]);
+}
+function ntHtml(list) {
+  const lbl = { bad: '要対応', mid: '注意', good: '好調' };
+  const ps = (AD_DATA.projects || []).filter(p => AD_DATA.creatives.some(c => p.campaignIds.includes(c.campaignId) && c.daily.slice(-NT_DAYS).some(d => d.spend > 0)));
+  const sec = p => { const it = list.filter(n => n.pid === p.id);
+    return `<div class="nt-p">${esc(p.name)}<label>目標CPA ¥<input type="number" min="0" step="100" inputmode="numeric" data-ntcpa="${esc(p.id)}" value="${+NT.cpa[p.id] || ''}" placeholder="未設定"></label></div>` +
+      (it.length ? it.map(item).join('') : `<div class="nt-i" style="color:var(--ink-3)">今のところ、気になる点はありません。</div>`); };
+  const item = n => `<div class="nt-i"><div class="t"><span class="st ${n.lev}">${lbl[n.lev]}</span><span>${esc(n.title)}</span></div>
+    <div class="why">${esc(n.why)}</div><div class="idea"><b>改善案</b>　${n.idea}</div>
+    ${n.cr || n.go ? `<div class="act">${n.cr ? `<button class="btn primary" data-ntcr="${esc(n.cr)}" data-ntp="${esc(n.pid)}" data-ntk="${n.kind}" data-ntf="${(n.fix || []).join(',')}">${esc(n.crLbl)}</button><button class="btn" data-ntcr="${esc(n.cr)}" data-ntp="${esc(n.pid)}">広告を見る</button>` : ''}${n.go ? `<button class="btn" data-ntgo="${n.go}" data-ntp="${esc(n.pid)}">${esc(n.goLbl)}</button>` : ''}</div>` : ''}</div>`;
+  const rest = list.filter(n => !n.pid);
+  return `<div class="nt-h"><b>通知</b><span>直近${NT_DAYS}日の数字で判定 ・ ${esc(String(AD_DATA.updatedAt || ''))} 更新</span><div class="spacer"></div><button class="btn" data-nt="1">閉じる</button></div>
+    ${ps.length ? ps.map(sec).join('') : '<div class="nt-i" style="color:var(--ink-3)">直近3日に配信している広告がありません。</div>'}${rest.map(item).join('')}
+    <div class="nt-f">判定の基準：目標CPAを入れると、目標の1.5倍を超えた広告と、目標の2倍の広告費を使ってリストイン0件の広告を知らせます。目標が空の時は、導線の平均の1.5倍を超えた広告と、1万円使って0件の広告を知らせます。目標CPAは、このブラウザにだけ覚えます。</div>`;
+}
+function ntRender() {
+  const list = notices(), n = list.filter(x => x.lev !== 'good').length, b = $('#ntN');
+  if (b) { b.textContent = n; b.hidden = !n; }
+  const pn = $('#ntPanel'); if (!pn) return; pn.hidden = !NT.open; if (NT.open) { const y = pn.scrollTop; pn.innerHTML = ntHtml(list); pn.scrollTop = y; }
+}
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.ntcpa; if (!k) return; const v = +e.target.value; if (v > 0) NT.cpa[k] = v; else delete NT.cpa[k]; try { localStorage.setItem('hz-nt', JSON.stringify(NT.cpa)); } catch (x) {} ntRender(); });
 function render() {
   if (!S.proj && S.view !== 'trend') S.view = 'home';
   $('#page').innerHTML = { trend: viewTrend, home: viewHome, dash: viewDash, rank: viewRank, lp: viewLp }[S.view]();
@@ -1061,13 +1138,18 @@ function render() {
     }
     drawChart();
   }
+  try { ntRender(); } catch (e) { console.error(e); }
 }
 document.addEventListener('click', e => {
   if (S.calOpen && !e.target.closest('#cal,#calBtn')) { S.calOpen = false; S.pick = null; $('#cal').hidden = true; }
-  const t = e.target.closest('[data-deal],[data-al],[data-fx],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-tk],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
+  if (NT.open && !e.target.closest('#ntPanel,#ntBtn')) { NT.open = false; $('#ntPanel').hidden = true; }
+  const t = e.target.closest('[data-nt],[data-ntcr],[data-ntgo],[data-deal],[data-al],[data-fx],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-tk],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
   if (e.target.id === 'shade') return closeDrawer();
   if (!t) return;
   const d = t.dataset;
+  if (d.nt) { NT.open = !NT.open; ntRender(); return; }
+  if (d.ntcr) { NT.open = false; if (d.ntp) enter(d.ntp); if (d.ntk) { B.kind = d.ntk; B.fix = d.ntf ? d.ntf.split(',') : []; } render(); openDrawer(d.ntcr); return; }
+  if (d.ntgo) { NT.open = false; if (d.ntp) enter(d.ntp); S.view = d.ntgo; render(); scrollTo(0, 0); return; }
   if (d.al) { AL[d.al] = d.al === 'days' ? +d.av : d.av; render(); return; }
   if (d.deal) { const ok = t.parentNode.querySelector('.deal-n'), done = v => { if (ok) ok.textContent = v; };
     (navigator.clipboard ? navigator.clipboard.writeText(d.deal) : Promise.reject()).then(() => done(`番号 ${d.deal} をコピーしました。開いた画面の「Run workflow」を押し、1つ目の欄に貼り付けて、件数と売上を入れてください。数分で反映されます。`), () => done(`開いた画面の「Run workflow」を押し、1つ目の欄にこの番号を入れてください：${d.deal}`));
