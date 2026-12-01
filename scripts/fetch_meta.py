@@ -38,6 +38,16 @@ LISTIN_CANDIDATES = [
 ]
 
 
+USAGE = {}  # Metaが返す「利用枠をどれだけ使ったか」。最後に1行で出す（30分おきの更新が枠に収まっているかを見るため）
+
+
+def note_usage(headers):
+    for k in ('x-app-usage', 'x-ad-account-usage', 'x-business-use-case-usage'):
+        v = headers.get(k)
+        if v:
+            USAGE[k] = v[:400]
+
+
 def api(path, params, soft=False, token=None, quiet=False):
     """Graph APIを呼ぶ。ページ送りをたどって全件返す。"""
     ver = os.environ.get('META_API_VERSION', '').strip()
@@ -48,8 +58,10 @@ def api(path, params, soft=False, token=None, quiet=False):
     while url:
         try:
             with urllib.request.urlopen(url, timeout=90) as r:
+                note_usage(r.headers)
                 d = json.loads(r.read().decode())
         except urllib.error.HTTPError as e:
+            note_usage(e.headers)
             body = e.read().decode(errors='replace')
             try:
                 msg = json.loads(body).get('error', {}).get('message', body)
@@ -59,6 +71,7 @@ def api(path, params, soft=False, token=None, quiet=False):
                 if not quiet:
                     print(f'  （読めませんでした {path}: {msg}）')
                 return None
+            print('Metaの利用枠:', USAGE)
             sys.exit(f'Metaからエラーが返りました（{e.code}）: {msg}')
         if 'data' not in d or not isinstance(d['data'], list):
             return d
@@ -290,6 +303,8 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=1)
         f.write('\n')
     print(f'data.json を書き換えました：広告 {len(data["creatives"])}本・キャンペーン {len(data["campaigns"])}個・LP {len(data["lps"])}本')
+
+    print('Metaの利用枠:', USAGE)
 
 
 if __name__ == '__main__':
