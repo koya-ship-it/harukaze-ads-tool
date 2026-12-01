@@ -2,7 +2,7 @@ name: Metaから数字を取る
 
 on:
   schedule:
-    - cron: '5,35 * * * *'   # 30分おき（終日）。リストインをその日のうちに追えるように。Meta側の反映が30〜50分遅れるので、これより細かくしても変わらない
+    - cron: '30 */3 * * *'   # 3時間おきの保険。ふだんは下の next ジョブが3時間ごとに呼び直す。GitHubの定期実行は何時間も遅れることがあるため
   workflow_dispatch:
 
 permissions:
@@ -43,14 +43,14 @@ jobs:
           git diff --cached --quiet || git commit -m "数字を更新（Meta）"
           git push
 
-  # 30分後に、このワークフロー自身をもう一度呼ぶ。
-  # GitHubの定期実行（上のcron）は混雑で何時間も遅れることがあり、30分おきが守られないため。
+  # 約3時間後に、このワークフロー自身をもう一度呼ぶ（本人の指定：確認は3時間おきでよい。Metaの利用上限にも当たりにくい）。
+  # GitHubの定期実行（上のcron）は混雑で何時間も遅れることがあり、間隔が守られないため。
   # cronは、この連鎖が何かで切れた時に立て直す保険として残している。
   next:
     needs: update
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 190
     env:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
@@ -63,8 +63,8 @@ jobs:
             -q "[.workflow_runs[] | select(.status != \"completed\") | select(.id < $ME)] | length")
           echo "older=$older" >> "$GITHUB_OUTPUT"
           echo "自分より前から動いている実行: $older 件"
-      - name: 28分待って、次を呼ぶ
+      - name: 2時間55分待って、次を呼ぶ
         if: steps.chk.outputs.older == '0'
         run: |
-          sleep 1680
+          sleep 10500
           gh workflow run update.yml -R "$REPO" --ref "${{ github.ref_name }}"
