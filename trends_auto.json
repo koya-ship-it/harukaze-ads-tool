@@ -1,6 +1,6 @@
 {
  "rule": "直近180日・再生数がフォロワー数の10倍以上（企業・メディアは3倍以上）",
- "updatedAt": "2026-12-03T04:05:39+09:00",
+ "updatedAt": "2026-12-03T07:01:38+09:00",
  "accounts": 142,
  "checked": 142,
  "items": [
@@ -42,11 +42,11 @@
    "kind": "リール・ショート動画",
    "memo": "おヨネ【デビュー前〜現在】 #おヨネ #ほんまやでなんでやねんしらんけど",
    "username": "if_series_with_ai",
-   "followers": 7977,
-   "views": 3317352,
-   "likes": 12582,
+   "followers": 7975,
+   "views": 3321215,
+   "likes": 12608,
    "comments": 98,
-   "ratio": 415.86,
+   "ratio": 416.45,
    "postedAt": "2026-09-13T18:55:38+09:00"
   },
   {
@@ -57,11 +57,11 @@
    "kind": "リール・ショート動画",
    "memo": "尿意がないのに「念のためトイレ」に行くとどうなる？ #トイレ #頻尿 #人体くん",
    "username": "jintaikun_official",
-   "followers": 106111,
-   "views": 2587076,
-   "likes": 16359,
-   "comments": 266,
-   "ratio": 24.38,
+   "followers": 106386,
+   "views": 2631348,
+   "likes": 16648,
+   "comments": 267,
+   "ratio": 24.73,
    "postedAt": "2026-11-22T18:00:04+09:00"
   },
   {
@@ -72,11 +72,11 @@
    "kind": "リール・ショート動画",
    "memo": "靴下を履いたまま寝るとどうなる？ #冷え性 #末端冷え性 #人体くん",
    "username": "jintaikun_official",
-   "followers": 106111,
-   "views": 2486239,
-   "likes": 9758,
-   "comments": 122,
-   "ratio": 23.43,
+   "followers": 106386,
+   "views": 2528911,
+   "likes": 9913,
+   "comments": 123,
+   "ratio": 23.77,
    "postedAt": "2026-10-11T19:00:04+09:00"
   },
   {
@@ -87,11 +87,11 @@
    "kind": "リール・ショート動画",
    "memo": "ZONE【当時〜現在】",
    "username": "if_series_with_ai",
-   "followers": 7977,
-   "views": 1996570,
+   "followers": 7975,
+   "views": 1996590,
    "likes": 4446,
    "comments": 86,
-   "ratio": 250.29,
+   "ratio": 250.36,
    "postedAt": "2026-07-07T22:02:19+09:00"
   },
   {
@@ -102,11 +102,11 @@
    "kind": "リール・ショート動画",
    "memo": "M!LK【デビュー前×現在】 #好きすぎて滅 #爆裂愛してる #イイじゃん #佐野勇人",
    "username": "if_series_with_ai",
-   "followers": 7977,
-   "views": 1563403,
-   "likes": 10779,
+   "followers": 7975,
+   "views": 1563501,
+   "likes": 10778,
    "comments": 72,
-   "ratio": 195.99,
+   "ratio": 196.05,
    "postedAt": "2026-08-24T11:44:44+09:00"
   },
   {
@@ -117,11 +117,11 @@
    "kind": "リール・ショート動画",
    "memo": "目覚ましを止めて二度寝を繰り返すとどうなる？ #目覚まし #二度寝 #人体くん",
    "username": "jintaikun_official",
-   "followers": 106111,
-   "views": 1494335,
-   "likes": 16862,
-   "comments": 84,
-   "ratio": 14.08,
+   "followers": 106386,
+   "views": 1518570,
+   "likes": 17134,
+   "comments": 86,
+   "ratio": 14.27,
    "postedAt": "2026-11-08T19:00:05+09:00"
   },
   {
@@ -147,12 +147,27 @@
    "kind": "リール・ショート動画",
    "memo": "鼻水をかまずにすすり続けるとどうなる？ #鼻水 #鼻炎 #風邪 #人体くん",
    "username": "jintaikun_official",
-   "followers": 106111,
-   "views": 1366512,
-   "likes": 9558,
-   "comments": 83,
-   "ratio": 12.88,
+   "followers": 106386,
+   "views": 1393892,
+   "likes": 9772,
+   "comments": 84,
+   "ratio": 13.1,
    "postedAt": "2026-11-25T18:00:05+09:00"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgbyMzgTtj4/",
+   "genre": [
+    "もしも・科学系"
+   ],
+   "kind": "リール・ショート動画",
+   "memo": "みんな人間になりたがるのに、 この子はまた猫を選んだらしい。 次も、うちに来いよ。 #猫 #猫のいる暮らし #キジトラ",
+   "username": "gensou_ai_",
+   "followers": 5122,
+   "views": 1331387,
+   "likes": 53583,
+   "comments": 640,
+   "ratio": 259.93,
+   "postedAt": "2026-12-02T14:18:55+09:00"
   },
   {
    "url": "https://www.instagram.com/reel/Deq_khfRvtz/",
@@ -162,9 +177,9 @@
    "kind": "リール・ショート動画",
    "memo": "軸固定カラコンを毎日付けるとどうなる？ #軸固定カラコン #コンタクトレンズ #人体くん",
    "username": "jintaikun_official",
-   "followers": 106111,
-   "views": 1327035,
-   "likes": 3655,
+   "followers": 106386,
+   "views": 1330649,
+   "likes": 3657,
    "comments": 28,
    "ratio": 12.51,
    "postedAt": "2026-10-19T19:00:10+09:00"
@@ -387,11 +402,11 @@
    "kind": "リール・ショート動画",
    "memo": "もしも病棟がサンリオ仕様だったら3選♡ #ハローキティ #看護師あるある #看護師の日常 #AI動画 #サンリオ",
    "username": "hibiki_ai1208",
-   "followers": 6937,
-   "views": 501436,
+   "followers": 6932,
+   "views": 501560,
    "likes": null,
    "comments": 310,
-   "ratio": 72.28,
+   "ratio": 72.35,
    "postedAt": "2026-10-22T19:34:43+09:00"
   },
   {
@@ -432,11 +447,11 @@
    "kind": "リール・ショート動画",
    "memo": "AKB48 2期生【当時×現在】 #AKB48 #チームK #アイドル #shorts #thenandnow",
    "username": "if_series_with_ai",
-   "followers": 7977,
-   "views": 449776,
+   "followers": 7975,
+   "views": 449783,
    "likes": 1216,
    "comments": 15,
-   "ratio": 56.38,
+   "ratio": 56.4,
    "postedAt": "2026-06-06T17:10:47+09:00"
   },
   {
@@ -447,11 +462,11 @@
    "kind": "リール・ショート動画",
    "memo": "看護師通勤バックあるある５選！ あなたのバックはどのタイプ？コメントで教えてね！ #看護師 #看護師あるある #看護師の日常 #夜勤明け #AI動画",
    "username": "hibiki_ai1208",
-   "followers": 6937,
-   "views": 398662,
-   "likes": 1274,
-   "comments": 26,
-   "ratio": 57.47,
+   "followers": 6932,
+   "views": 399193,
+   "likes": 1278,
+   "comments": 27,
+   "ratio": 57.59,
    "postedAt": "2026-10-16T20:25:56+09:00"
   },
   {
@@ -477,11 +492,11 @@
    "kind": "リール・ショート動画",
    "memo": "もしも病棟がディズニー仕様だったら４選！ みんなはどの病棟がいい？コメントで教えてね！ #看護師 #看護師あるある #ai動画 #看護師の日常 #ディズニー",
    "username": "hibiki_ai1208",
-   "followers": 6937,
-   "views": 391047,
-   "likes": 8348,
+   "followers": 6932,
+   "views": 391133,
+   "likes": 8347,
    "comments": 107,
-   "ratio": 56.37,
+   "ratio": 56.42,
    "postedAt": "2026-10-18T20:17:30+09:00"
   },
   {
@@ -552,11 +567,11 @@
    "kind": "リール・ショート動画",
    "memo": "もしも病棟がマリオ仕様だったら7選！ #もしも動画 #看護師あるある #マリオ #AI動画 #看護師",
    "username": "hibiki_ai1208",
-   "followers": 6937,
-   "views": 244418,
-   "likes": 5715,
+   "followers": 6932,
+   "views": 244625,
+   "likes": 5722,
    "comments": 94,
-   "ratio": 35.23,
+   "ratio": 35.29,
    "postedAt": "2026-11-01T20:01:21+09:00"
   },
   {
@@ -567,11 +582,11 @@
    "kind": "リール・ショート動画",
    "memo": "地元の病院で働く看護師あるある５選 みんなのあるあるも教えて🩷 #看護師 #看護師あるある #夜勤明け #看護師の日常 #AI動画",
    "username": "hibiki_ai1208",
-   "followers": 6937,
-   "views": 228277,
+   "followers": 6932,
+   "views": 228289,
    "likes": 958,
    "comments": 15,
-   "ratio": 32.91,
+   "ratio": 32.93,
    "postedAt": "2026-10-03T21:09:59+09:00"
   },
   {
@@ -598,10 +613,10 @@
    "memo": "もしも、人類がちいかわ語しか話せなくなったら… #ちいかわ #もしも #もしもシリーズ #メディアトライ",
    "username": "mediatry_official",
    "followers": 449,
-   "views": 199506,
-   "likes": 6147,
+   "views": 201519,
+   "likes": 6212,
    "comments": 31,
-   "ratio": 444.33,
+   "ratio": 448.82,
    "postedAt": "2026-11-05T18:00:55+09:00"
   },
   {
@@ -612,11 +627,11 @@
    "kind": "リール・ショート動画",
    "memo": "【夢のコラボ?!】タチバナ家とさくら家がまさかの大集合！ もしも『あたしンち』のタチバナ家と『ちびまる子ちゃん』のさくら家が、同じ下町に暮らしていたら…？ お母さんたちの賑やかな日",
    "username": "ai_moshimo_world",
-   "followers": 1041,
-   "views": 190693,
-   "likes": 745,
-   "comments": 22,
-   "ratio": 183.18,
+   "followers": 1043,
+   "views": 190772,
+   "likes": 746,
+   "comments": 23,
+   "ratio": 182.91,
    "postedAt": "2026-11-07T09:46:11+09:00"
   },
   {
@@ -672,11 +687,11 @@
    "kind": "リール・ショート動画",
    "memo": "AI動画って難しそう…と思ってる人へ。 gensou.aiなら、画像や参考動画を入れて、作りたい内容を文章で入力するだけ。 今回はこの2匹のワンちゃんを使って、 「社長になった犬」",
    "username": "gensou_ai_",
-   "followers": 4030,
-   "views": 59047,
+   "followers": 5122,
+   "views": 59432,
    "likes": null,
    "comments": 1,
-   "ratio": 14.65,
+   "ratio": 11.6,
    "postedAt": "2026-07-12T18:21:49+09:00"
   },
   {
@@ -687,11 +702,11 @@
    "kind": "リール・ショート動画",
    "memo": "【間違い探し】昭和・平成レトロなお部屋の中に、時代に合わない「令和の最新アイテム」が3つだけ紛れ込んでいます！👀💡 一見するとフツーの1992年（平成4年）の日常風景ですが…… よ",
    "username": "ai_moshimo_world",
-   "followers": 1041,
-   "views": 56891,
+   "followers": 1043,
+   "views": 56934,
    "likes": 71,
    "comments": 8,
-   "ratio": 54.65,
+   "ratio": 54.59,
    "postedAt": "2026-10-18T14:16:25+09:00"
   },
   {
@@ -717,11 +732,11 @@
    "kind": "リール・ショート動画",
    "memo": "昭和の農村風景の中に、令和のアイテムが3つ隠れています！ あなたは全部見つけられましたか？ 「〇個見つけた！」「〇〇が見つけにくい！」など、ぜひコメントで教えてください！ ① Bl",
    "username": "ai_moshimo_world",
-   "followers": 1041,
-   "views": 49139,
+   "followers": 1043,
+   "views": 49555,
    "likes": 98,
    "comments": 3,
-   "ratio": 47.2,
+   "ratio": 47.51,
    "postedAt": "2026-11-05T08:19:51+09:00"
   },
   {
@@ -733,10 +748,10 @@
    "memo": "人類が消えて30年。ここ、本当に渋谷？ 【Instagram Reels｜キャプション】 いつもは人でいっぱいの渋谷に、誰もいない。 2056年。道路から木が生えて、看板が落ちた街",
    "username": "moshimo_ai_short",
    "followers": 236,
-   "views": 48595,
-   "likes": 285,
+   "views": 48621,
+   "likes": 286,
    "comments": 17,
-   "ratio": 205.91,
+   "ratio": 206.02,
    "postedAt": "2026-11-01T08:32:06+09:00"
   },
   {
@@ -808,10 +823,10 @@
    "memo": "ハロウィンの夜、本物の死神が警察に呼び止められた。 鎌を見せても、魔力を見せても、警察はまさかの通常運転。 威厳たっぷりの死神と、真顔の警察A、驚きが隠せない警察B。 あなたなら、",
    "username": "moshimo_ai_short",
    "followers": 236,
-   "views": 30340,
+   "views": 30357,
    "likes": 199,
    "comments": 7,
-   "ratio": 128.56,
+   "ratio": 128.63,
    "postedAt": "2026-10-18T01:29:08+09:00"
   },
   {
@@ -867,11 +882,11 @@
    "kind": "リール・ショート動画",
    "memo": "「この昭和の食卓、何かおかしい…？」 家族で囲む温かいお鍋の風景。 一見、懐かしい昭和の日常ですが…… 実は【令和の最新アイテム】が3つ隠れています！ あなたは全部見つけられました",
    "username": "ai_moshimo_world",
-   "followers": 1041,
-   "views": 22763,
+   "followers": 1043,
+   "views": 22795,
    "likes": 66,
    "comments": 6,
-   "ratio": 21.87,
+   "ratio": 21.86,
    "postedAt": "2026-10-23T07:32:13+09:00"
   },
   {
@@ -898,10 +913,10 @@
    "memo": "2026年。着物の人がスマホを使って、お団子はQR決済。 もし江戸時代が終わらなかったら、日本の日常はどうなっていた？ 未来（みく）が歩くのは、江戸の暮らしが今まで続いてきた城下町",
    "username": "moshimo_ai_short",
    "followers": 236,
-   "views": 19926,
-   "likes": 151,
+   "views": 19929,
+   "likes": 152,
    "comments": 4,
-   "ratio": 84.43,
+   "ratio": 84.44,
    "postedAt": "2026-10-20T08:17:08+09:00"
   },
   {
@@ -913,10 +928,10 @@
    "memo": "MBTIタイプ別、無人島の過ごし方 #mbti #mbti診断 #生成ai #無人島 #メディアトライ",
    "username": "mediatry_official",
    "followers": 449,
-   "views": 18785,
+   "views": 18834,
    "likes": 117,
    "comments": 9,
-   "ratio": 41.84,
+   "ratio": 41.95,
    "postedAt": "2026-11-06T17:53:51+09:00"
   },
   {
@@ -927,11 +942,11 @@
    "kind": "リール・ショート動画",
    "memo": "昭和80年代の縁日に、タイムスリップ……！？👘🏮 ……と思いきや、実は【令和のアイテム】が「3つ」隠れています！ 一見すると懐かしい昭和のお祭り風景ですが、よく見ると完全に時代違い",
    "username": "ai_moshimo_world",
-   "followers": 1041,
-   "views": 15887,
+   "followers": 1043,
+   "views": 15892,
    "likes": 23,
    "comments": 0,
-   "ratio": 15.26,
+   "ratio": 15.24,
    "postedAt": "2026-10-29T08:26:10+09:00"
   },
   {
@@ -988,10 +1003,10 @@
    "memo": "もしも全員が先まで行って、1台ずつ交互に合流したら？ 一宮JCT（名神 上り）で、柵を合流の先まで延ばして1台ずつ交互に入る形にしたら、渋滞で失った時間が約3割減り、渋滞の区間の通",
    "username": "rina_on_screen",
    "followers": 10,
-   "views": 11123,
+   "views": 11160,
    "likes": 15,
    "comments": 0,
-   "ratio": 1112.3,
+   "ratio": 1116.0,
    "postedAt": "2026-11-16T10:00:06+09:00"
   },
   {
@@ -1033,7 +1048,7 @@
    "memo": "MBTI別、旅行での過ごし方 #mbti #旅行 #占い #メディアトライ",
    "username": "mediatry_official",
    "followers": 449,
-   "views": 9648,
+   "views": 9649,
    "likes": 51,
    "comments": 4,
    "ratio": 21.49,
@@ -1048,10 +1063,10 @@
    "memo": "1台が30秒遅れただけで、バスが2台いっしょに 1本の線＝1台のバス、細い帯＝停留所で待っている人。遅れたバスは待つ人を多く乗せてさらに遅れ、後ろのバスは空いていて追いつきます。模",
    "username": "rina_on_screen",
    "followers": 10,
-   "views": 8971,
+   "views": 8985,
    "likes": 18,
    "comments": 1,
-   "ratio": 897.1,
+   "ratio": 898.5,
    "postedAt": "2026-11-16T15:00:04+09:00"
   },
   {
@@ -1078,7 +1093,7 @@
    "memo": "もしも世界中の海がゼリーになったら… #メディアトライ #もしもシリーズ",
    "username": "mediatry_official",
    "followers": 449,
-   "views": 7660,
+   "views": 7661,
    "likes": 42,
    "comments": 1,
    "ratio": 17.06,
@@ -1123,10 +1138,10 @@
    "memo": "もしも渋滞の輪に、速さを変えない車を1台入れたら？ 渋滞の波が回る輪（22台）で、1台だけ時速27kmを保ち、前が空いても詰めない車に替えました。模型では波が消え、強いブレーキの回",
    "username": "rina_on_screen",
    "followers": 10,
-   "views": 5643,
+   "views": 5664,
    "likes": 18,
    "comments": 0,
-   "ratio": 564.3,
+   "ratio": 566.4,
    "postedAt": "2026-11-16T20:15:05+09:00"
   },
   {
@@ -1153,7 +1168,7 @@
    "memo": "🇯🇵 日本代表、ついに必殺技解禁。⚽🔥 舞台はW杯決勝。 相手はサッカー王国ブラジル🇧🇷 しかし、この試合は何かがおかしい…。 ⚡ 超次元シュート炸裂！ 🧤 GKまで必殺技で応戦！",
    "username": "moshimo_ai_short",
    "followers": 236,
-   "views": 5210,
+   "views": 5211,
    "likes": 39,
    "comments": 2,
    "ratio": 22.08,
@@ -1228,10 +1243,10 @@
    "memo": "真上の雨は、まず頭に落ちます。速く動くと、頭に当たる粒は増える？減る？走る人と歩く人の札で数えました。答えは YouTube の本編「雨の中は、走るのと歩くの、どっちが濡れない？」",
    "username": "rina_on_screen",
    "followers": 10,
-   "views": 1631,
+   "views": 1632,
    "likes": 8,
    "comments": 0,
-   "ratio": 163.1,
+   "ratio": 163.2,
    "postedAt": "2026-11-16T08:00:05+09:00"
   }
  ]
