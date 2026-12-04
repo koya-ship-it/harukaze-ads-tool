@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" sizes="180x180" href="favicon-180.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
@@ -287,6 +288,7 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
 .adlib-w a { padding: 6px 10px; border-left: 1px solid var(--line); color: var(--blue); text-decoration: none; font-weight: 600; }
 .adlib-w a:hover { background: #f3f6fd; }
 .adlib-n { padding: 6px 16px 14px; font-size: 11.5px; color: var(--ink-3); line-height: 1.6; }
+.rvq { flex: 0 1 240px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 12.5px; background: #fff; }
 .tr-rule { font-size: 11.5px; color: var(--ink-3); margin: -6px 0 10px; }
 .tr-empty { border: 1px dashed #cfcec8; border-radius: 8px; padding: 34px 20px; text-align: center; color: var(--ink-2); font-size: 13px; line-height: 1.9; }
 #back { margin-right: 4px; white-space: nowrap; }
@@ -581,25 +583,10 @@ function ranked() {
   return list;
 }
 
-/* ---------- トレンド（伸びているクリエイティブの置き場） ----------
-   trends.json に入っているURLを、公式の埋め込みで並べる。足す時は GitHub の「トレンドを足す」から。 */
-const REPO = 'https://github.com/koya-ship-it/harukaze-ads-tool';
-const CLAUDE_URL = 'claude://code/new';  /* Claudeアプリの Code の新しいセッションを開くリンク。?q= を付けると、依頼文が入った状態で開く */
-const CODEX_URL = 'codex://threads/new';  /* ChatGPTアプリ（Codex）の新しいスレッドを開くリンク。?prompt= を付けると、依頼文が入った状態で開く */
-let TRENDS = [], AUTO = { items: [] }, YT = { items: [] };
-const T = { q: '', genre: '', kind: '', site: '', sort: 'views', src: '' };
-const man = n => n == null ? '—' : n >= 1e4 ? (n / 1e4).toFixed(n >= 1e5 ? 0 : 1) + '万' : int(n);
-function embedOf(u) {
-  let m;
-  if ((m = u.match(/^https:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(reel|reels|p|tv)\/([\w-]+)/))) return { site: 'Instagram', cls: 'ig', src: `https://www.instagram.com/${m[1] === 'p' ? 'p' : 'reel'}/${m[2]}/embed/` };
-  if ((m = u.match(/^https:\/\/(?:www\.|m\.)?tiktok\.com\/@[\w.-]+\/video\/(\d+)/))) return { site: 'TikTok', cls: 'tt', src: `https://www.tiktok.com/embed/v2/${m[1]}` };
-  if ((m = u.match(/^https:\/\/(?:www\.|m\.)?youtube\.com\/shorts\/([\w-]{6,})/))) return { site: 'YouTube', cls: 'yt', src: `https://www.youtube.com/embed/${m[1]}` };
-  if ((m = u.match(/^https:\/\/(?:(?:www\.|m\.)?youtube\.com\/watch\?(?:.*&)?v=|youtu\.be\/)([\w-]{6,})/))) return { site: 'YouTube', cls: 'yt wide', src: `https://www.youtube.com/embed/${m[1]}` };
-  if (/^https:\/\/(?:www\.)?facebook\.com\/ads\/library/.test(u)) return { site: 'Meta広告ライブラリ' };
-  if (/^https:\/\/ads\.tiktok\.com\//.test(u)) return { site: 'TikTok Creative Center' };
-  try { return { site: new URL(u).hostname.replace(/^www\./, '') }; } catch (e) { return { site: 'リンク' }; }
-}
-/* 今、実際に配信されている他社の広告は、Metaの広告ライブラリで見られる（数字や動画そのものは公式には取れないので、検索済みの画面を開く） */
+/* ---------- トレンド（他社の広告と、その飛び先のLP） ----------
+   rivals.json に、決めた会社が今出している広告を「表示が多い順」で入れてある（Metaの広告ライブラリの並び）。
+   広告費は公開されていないので、順位・配信が続いている日数・同じ広告の本数で「伸びているか」を見る。
+   画像は1コマ目を小さくして rivals/ に置く。動画本体は置かず、広告ライブラリで再生する。LPはコピーせず、相手のページをそのまま枠の中に出す。 */
 const ADLIB_WORDS = ['AI 副業', '生成AI 講座', 'AI スクール', 'Webデザイン スクール', 'デザイン 講座', '在宅ワーク', '副業 スクール', 'SNS運用 講座', '動画編集 スクール', '無料セミナー AI'];
 /* 広告費は公開されていないので、代わりに「長く配信が続いている＝止められていない＝当たっている可能性が高い」で絞る。
    配信開始日が N日以上前で、今も配信中の広告だけを開く */
@@ -612,20 +599,23 @@ function adlib() {
   p.set('sort_data[mode]', 'total_impressions'); p.set('sort_data[direction]', 'desc');
   return 'https://www.facebook.com/ads/library/?' + p.toString();
 }
+let RIV = { items: [], lps: [], advertisers: [] };
+const R = { tab: 'ads', adv: '', sort: 'rank', lp: '', q: '', only: '' };
+const rvDays = t => Math.max(1, Math.round((Date.now() - new Date(t.start + 'T00:00:00+09:00')) / 864e5));
+const rvLib = t => 'https://www.facebook.com/ads/library/?id=' + encodeURIComponent(t.id);
+const rvLp = u => (RIV.lps || []).find(l => l.url === u) || { url: u, title: '' };
+const rvLpName = u => rvLp(u).title || String(u).replace(/^https?:\/\//, '');
+const rvThumb = (t, cls = '') => imgOk(t.thumb)
+  ? `<div class="thumb ${cls}" style="background:#e9e8e3 url('${esc(encodeURI(t.thumb))}') center/cover"><span class="fmt">${esc(t.format)}</span></div>`
+  : `<div class="thumb ${cls}" style="background:linear-gradient(135deg,#40444d,#8a93a6)"><span class="fmt">${esc(t.format)}</span>${esc(t.title || '').slice(0, 24)}</div>`;
+const rvName = t => t.title || String(t.body || '').split('\n')[0].slice(0, 40) || '（見出しなし）';
+function rvList() {
+  const q = R.q.trim().toLowerCase();
+  const list = (RIV.items || []).filter(t => (!R.adv || t.page === R.adv) && (!R.only || t.link === R.only) && (!q || [t.title, t.body, t.page, t.link].join(' ').toLowerCase().includes(q)));
+  const key = { rank: (x, y) => x.rank - y.rank, days: (x, y) => rvDays(y) - rvDays(x), copies: (x, y) => y.copies - x.copies }[R.sort];
+  return list.sort((x, y) => key(x, y) || x.rank - y.rank);
+}
 function viewTrend() {
-  /* 自動で集めた分（Instagramの決めたアカウントのリール）と、手で足した分を一緒に並べる */
-  const ALL = [...(AUTO.items || []).map(t => ({ ...t, auto: true, site: 'Instagram' })), ...(YT.items || []).map(t => ({ ...t, auto: true, site: 'YouTube' })), ...TRENDS.map(t => ({ ...t, postedAt: t.addedAt }))].filter(t => /^https:\/\//.test(t.url || ''));
-  const cnt = k => ALL.reduce((a, t) => { [].concat(t[k] || []).forEach(v => a[v] = (a[v] || 0) + 1); return a; }, {});
-  const chips = (k, c) => Object.entries(c).map(([v, n]) => `<button class="chip ${T[k] === v ? 'on' : ''}" data-tk="${k}" data-tv="${esc(v)}">${esc(v)}<small>${n}</small></button>`).join('');
-  const q = T.q.trim().toLowerCase();
-  const key = { views: t => t.views || 0, ratio: t => t.ratio || 0, new: t => +new Date(t.postedAt || 0) }[T.sort];
-  const list = ALL.filter(t => (!T.genre || [].concat(t.genre || []).includes(T.genre)) && (!T.kind || t.kind === T.kind) && (!T.site || t.site === T.site) && (!T.src || (T.src === 'auto') === !!t.auto) && (!q || [t.memo, t.url, t.kind, [].concat(t.genre || []).join(' '), t.username, t.addedBy, t.query].join(' ').toLowerCase().includes(q)))
-    .sort((a, b) => (T.site ? 0 : (b.site === 'Instagram') - (a.site === 'Instagram')) || key(b) - key(a) || +new Date(b.postedAt || 0) - +new Date(a.postedAt || 0));
-  const add = `<a class="btn" href="${REPO}/actions/workflows/add-trend.yml" target="_blank" rel="noopener">＋ URLを足す</a>`;
-  const seg = `<div class="seg">${[['views', '再生数が多い'], ['ratio', 'フォロワー・登録者比で伸びた'], ['new', '新しい']].map(([k, l]) => `<button data-tk="sort" data-tv="${k}" class="${T.sort === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
-  const bar = `<div class="tr-bar"><input id="trq" type="search" placeholder="メモ・アカウント・ジャンルで探す" value="${esc(T.q)}">${seg}<span class="spacer"></span><span class="lbl">${list.length} / ${ALL.length}件${AUTO.updatedAt ? ' ・ 自動取得 ' + esc(String(AUTO.updatedAt).slice(5, 16).replace('T', ' ').replace('-', '/')) : ''}</span>${add}</div>
-    ${AUTO.rule || YT.rule ? `<div class="tr-rule">自動で集める基準 ─ ${AUTO.rule ? `Instagram：${esc(AUTO.rule)}のリール（見ているアカウント ${AUTO.accounts || ''}個のうち ${AUTO.checked || 0}個を確認済み。回数制限があるので3時間ごとに10個ずつ進みます）` : ''}${AUTO.rule && YT.rule ? '　／　' : ''}${YT.rule ? `YouTube：${esc(YT.rule)}（言葉で検索）` : ''}</div>` : ''}
-    <div class="tr-bar">${chips('genre', cnt('genre'))}${Object.keys(cnt('site')).length > 1 ? chips('site', cnt('site')) : ''}${chips('kind', cnt('kind'))}${TRENDS.length && (AUTO.items || []).length ? `<button class="chip ${T.src === 'auto' ? 'on' : ''}" data-tk="src" data-tv="auto">自動で集めた分</button><button class="chip ${T.src === 'man' ? 'on' : ''}" data-tk="src" data-tv="man">手で足した分</button>` : ''}</div>`;
   const aseg = (k, opts) => `<div class="seg">${opts.map(([v, l]) => `<button data-al="${k}" data-av="${v}" class="${String(AL[k]) === String(v) ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   const lib = `<div class="card adlib"><div class="card-h"><h2>他社の当たっている広告を探す</h2><span class="sub">Metaの広告ライブラリ ・ 日本 ・ 今も配信中</span></div>
     <div class="adlib-b">
@@ -635,14 +625,75 @@ function viewTrend() {
       ${aseg('media', [['video', '動画'], ['image', '画像'], ['all', '両方']])}
       <a class="btn primary" href="${esc(adlib())}" target="_blank" rel="noopener">広告ライブラリで開く ↗</a>
     </div>
-    <div class="adlib-n">他社の広告費は、Metaが公開していないので見られません。代わりに「長く配信が続いている広告」で絞ります。成果の出ない広告は止められるので、60日・90日と続いている広告は、当たっている可能性が高い広告です。会社を選ぶと、その会社が今出している広告を、表示が多い順（＝伸びている順）に開きます。広告を開くと、飛び先のLPも見られます。良いものはURLを「＋ URLを足す」で残せます。</div></div>`;
-  if (!ALL.length) return lib + `<div class="tr-bar"><span class="spacer"></span>${add}</div><div class="tr-empty"><b>まだ1件も入っていません。</b><br>見ておきたいInstagramのアカウントを登録すると、そのリールが再生数の多い順にここへ自動で並びます。<br>今は、Instagramを読むための権限の追加と、アカウントの登録を待っている状態です。<br>見つけたものを手で足したい時は、右上の「＋ URLを足す」から入れられます。</div>`;
-  return lib + bar + (list.length ? `<div class="trs">${list.slice(0, 30).map(t => { const e = embedOf(t.url);
-    return `<div class="tr">${e.src ? `<div class="tr-emb ${e.cls}"><iframe src="${esc(e.src)}" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture" title="${esc(e.site)}"></iframe></div>` : `<div class="tr-emb"><div class="tr-link"><b style="font-size:14px;color:var(--ink)">${esc(e.site)}</b>このサイトはここに埋め込めないので、リンクで開きます。<a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">開く ↗</a></div></div>`}
-      <div class="tr-b">${t.auto ? `<div class="tr-st"><span>再生<b class="num">${man(t.views)}</b></span><span>いいね<b class="num">${man(t.likes)}</b></span><span>${t.site === 'YouTube' ? '登録者比' : 'フォロワー比'}<b class="num">${t.ratio ? t.ratio + '倍' : '—'}</b></span></div>` : ''}
-        <div class="tags">${[].concat(t.genre || []).map(g => `<span class="tag stage">${esc(g)}</span>`).join('')}${t.kind ? `<span class="tag">${esc(t.kind)}</span>` : ''}</div>
-        ${t.memo ? `<div class="memo">${esc(t.memo)}</div>` : ''}
-        <div class="ft"><span>${t.username ? (t.site === 'YouTube' ? 'YouTube ' : '@') + esc(t.username) + (t.followers ? '（' + man(t.followers) + '人）' : '') : esc(e.site)}</span><span>${esc(String(t.postedAt || '').slice(0, 10))}</span>${t.addedBy ? `<span>${esc(t.addedBy)}</span>` : ''}<a href="${esc(t.url)}" target="_blank" rel="noopener">元を開く ↗</a></div></div></div>`; }).join('')}</div>${list.length > 30 ? `<div class="tr-empty" style="margin-top:14px;padding:14px">上位30件を表示しています（全${list.length}件）。絞り込むと下位も見られます。</div>` : ''}` : '<div class="tr-empty">この条件に合うものはありません。</div>');
+    <div class="adlib-n">他社の広告費は、Metaが公開していないので見られません。代わりに「長く配信が続いている広告」で絞ります。成果の出ない広告は止められるので、60日・90日と続いている広告は、当たっている可能性が高い広告です。会社を選ぶと、その会社が今出している広告を、表示が多い順（＝伸びている順）に開きます。広告を開くと、飛び先のLPも見られます。</div></div>`;
+  const all = RIV.items || [];
+  const tabs = `<div class="toolbar"><div class="seg"><button data-rk="tab" data-rv="ads" class="${R.tab === 'ads' ? 'on' : ''}">広告</button><button data-rk="tab" data-rv="lp" class="${R.tab === 'lp' ? 'on' : ''}">飛び先のLP</button></div>
+    <span class="spacer"></span><span class="lbl">${all.length}本 ・ ${esc(RIV.updatedAt || '')} 時点 ・ ${esc(RIV.source || '')}</span></div>`;
+  if (!all.length) return tabs + `<div class="tr-empty"><b>まだ1件も入っていません。</b><br>見たい会社を伝えると、その会社が今出している広告を、伸びている順に入れます。</div>` + lib;
+  if (R.tab === 'lp') {
+    const lps = [...new Set(all.map(t => t.link))].map(u => ({ u, ads: all.filter(t => t.link === u).sort((x, y) => x.rank - y.rank) })).sort((x, y) => y.ads.length - x.ads.length);
+    const cur = lps.find(l => l.u === R.lp) || lps[0];
+    return tabs + `<div class="lpgrid">
+    <div class="lpside">
+      <div class="card"><div class="card-h"><h2>飛び先のLP</h2><span class="sub">${lps.length}本 ・ 広告が多い順</span></div>
+        ${lps.map(l => `<button class="lpi ${l.u === cur.u ? 'on' : ''}" data-rk="lp" data-rv="${esc(l.u)}">${rvThumb(l.ads[0], 's')}
+          <span class="tx"><b class="nm">${esc(rvLpName(l.u))}</b><span class="url">${esc(l.u.replace(/^https?:\/\//, ''))}</span>
+          <span class="ms"><span>広告<b class="num">${l.ads.length}</b></span><span>最高順位<b class="num">${l.ads[0].rank}位</b></span><span>最長<b class="num">${Math.max(...l.ads.map(rvDays))}日</b></span></span></span></button>`).join('')}</div>
+      <div class="card"><div class="card-h"><h2>このLPに流している広告</h2><span class="sub">${cur.ads.length}本</span></div>
+        <div class="toplist">${cur.ads.map(t => `
+          <button class="toprow" data-rvad="${esc(t.id)}"><span class="rk">${t.rank}</span>${rvThumb(t, 's')}
+            <span><div class="nm">${esc(rvName(t))}</div><div class="mt">${esc(t.page)} ・ ${esc(t.start)}から</div></span><span></span>
+            <span class="big num">${rvDays(t)}<small>日 配信中</small></span></button>`).join('')}</div></div>
+    </div>
+    <div class="win">
+      <div class="win-ttl"><b>${esc(rvLpName(cur.u))}</b><span class="sub">${esc(cur.ads[0].page)} ・ 広告 ${cur.ads.length}本</span></div>
+      <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="win-url">${esc(cur.u)}</span>
+        <div class="seg"><button data-dev="pc" class="${S.dev === 'pc' ? 'on' : ''}">PC</button><button data-dev="sp" class="${S.dev === 'sp' ? 'on' : ''}">スマホ</button></div>
+        <a class="btn" href="${esc(cur.u)}" target="_blank" rel="noopener noreferrer">別タブで開く ↗</a></div>
+      <div class="win-body ${S.dev}"><div class="lpframe"><iframe src="${esc(cur.u)}" title="${esc(rvLpName(cur.u))}" loading="lazy" referrerpolicy="no-referrer"></iframe></div></div>
+    </div>
+  </div>`;
+  }
+  const list = rvList();
+  const advs = [...new Set(all.map(t => t.page))];
+  const chip = (v, l, n) => `<button class="chip ${R.adv === v ? 'on' : ''}" data-rk="adv" data-rv="${esc(v)}">${esc(l)}<small>${n}</small></button>`;
+  const sorts = [['rank', '伸びている順'], ['days', '長く続いている'], ['copies', '同じ広告が多い']];
+  const bar = `<div class="toolbar"><span class="lbl">並び順</span>
+    <div class="seg">${sorts.map(([k, l]) => `<button data-rk="sort" data-rv="${k}" class="${R.sort === k ? 'on' : ''}">${l}</button>`).join('')}</div>
+    <input id="rvq" type="search" class="rvq" placeholder="見出し・本文で探す" value="${esc(R.q)}">
+    <span class="spacer"></span><span class="lbl">${list.length} / ${all.length}本</span></div>
+    <div class="tr-bar">${chip('', 'すべての会社', all.length)}${advs.map(v => chip(v, v, all.filter(t => t.page === v).length)).join('')}
+      ${R.only ? `<button class="chip on" data-rk="only" data-rv="">LP：${esc(rvLpName(R.only))} ✕</button>` : ''}</div>
+    <div class="tr-rule">「伸びている順」は、Metaの広告ライブラリで表示が多い順です（会社ごとの順位）。広告費は公開されていないので、順位・配信が続いている日数・同じ広告を何本出しているかで見ます。成果の出ない広告は止められるので、長く続いている広告ほど当たっている可能性が高いです。</div>`;
+  return tabs + bar + (list.length ? `<div class="rank">${list.map(t => `
+    <button class="card rc" data-rvad="${esc(t.id)}">
+      <div style="position:relative">${rvThumb(t)}<span class="rkbadge ${t.rank <= 3 ? 'g' : ''}">${t.rank}位</span></div>
+      <div class="pad">
+        <div class="nm"><span>${esc(rvName(t))}</span></div><div class="adset">${esc(t.page)}</div>
+        <div class="hero"><b class="num">${rvDays(t)}</b><span>日 配信中 ・ ${esc(t.start.slice(5).replace('-', '/'))}から</span></div>
+        <div class="ms"><div>同じ広告<b class="num">${int(t.copies)}本</b></div><div>配信面<b class="num">${(t.platforms || []).map(x => ({ FACEBOOK: 'FB', INSTAGRAM: 'IG', MESSENGER: 'MSG', AUDIENCE_NETWORK: 'AN', THREADS: 'TH' }[x] || x)).join('・') || '—'}</b></div><div>ボタン<b class="num" style="font-size:11.5px">${esc(t.cta || '—')}</b></div></div>
+        <div class="lp">→ LP ${esc(rvLpName(t.link))}</div>
+      </div>
+    </button>`).join('')}</div>` : `<div class="tr-empty">条件に合う広告がありません。</div>`) + lib;
+}
+function openRival(id) {
+  const t = (RIV.items || []).find(x => x.id === id); if (!t) return;
+  const same = (RIV.items || []).filter(x => x.link === t.link).length;
+  $('#drawer').innerHTML = `
+    <div class="dr-h"><h2>${esc(rvName(t))}</h2><button class="btn" data-close>閉じる</button></div>
+    <div class="dr-b">
+      <a href="${esc(rvLib(t))}" target="_blank" rel="noopener noreferrer" style="display:block;max-width:300px;margin:0 auto 12px">${rvThumb(t)}</a>
+      <div class="act" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:14px">
+        <a class="btn primary" href="${esc(rvLib(t))}" target="_blank" rel="noopener noreferrer">${t.format === '動画' ? '動画を再生する' : '広告を見る'}（広告ライブラリ）↗</a>
+        <button class="btn" data-rk="lp" data-rv="${esc(t.link)}" data-rtab="lp">飛び先のLPを見る</button>
+        <button class="btn" data-rk="only" data-rv="${esc(t.link)}" data-rtab="ads">同じLPの広告 ${same}本</button>
+      </div>
+      <div class="mgrid"><div>順位（${esc(t.page)}の中）<b class="num">${t.rank}位</b></div><div>配信が続いている<b class="num">${rvDays(t)}日</b></div><div>配信開始<b class="num">${esc(t.start)}</b></div><div>同じ広告の本数<b class="num">${int(t.copies)}本</b></div></div>
+      ${t.title ? `<div class="sub" style="margin-top:14px">見出し</div><div style="font-weight:700;margin-top:2px">${esc(t.title)}</div>` : ''}
+      ${t.body ? `<div class="sub" style="margin-top:12px">本文</div><div style="white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.7;margin-top:2px">${esc(t.body)}</div>` : ''}
+      <div class="sub" style="margin-top:12px">飛び先</div><div style="font-size:12.5px;word-break:break-all;margin-top:2px">${esc(t.link)}</div>
+    </div>`;
+  $('#drawer').classList.add('open'); $('#shade').classList.add('open');
 }
 
 /* ---------- 導線まとめ ---------- */
@@ -1154,10 +1205,11 @@ function render() {
 document.addEventListener('click', e => {
   if (S.calOpen && !e.target.closest('#cal,#calBtn')) { S.calOpen = false; S.pick = null; $('#cal').hidden = true; }
   if (NT.open && !e.target.closest('#ntPanel,#ntBtn')) { NT.open = false; $('#ntPanel').hidden = true; }
-  const t = e.target.closest('[data-nt],[data-ntcr],[data-ntgo],[data-deal],[data-al],[data-fx],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-tk],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
+  const t = e.target.closest('[data-rvad],[data-rk],[data-nt],[data-ntcr],[data-ntgo],[data-deal],[data-al],[data-fx],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
   if (e.target.id === 'shade') return closeDrawer();
   if (!t) return;
   const d = t.dataset;
+  if (d.rvad) return openRival(d.rvad);
   if (d.nt) { NT.open = !NT.open; ntRender(); return; }
   if (d.ntcr) { NT.open = false; if (d.ntp) enter(d.ntp); if (d.ntk) { B.kind = d.ntk; B.fix = d.ntf ? d.ntf.split(',') : []; } render(); openDrawer(d.ntcr); return; }
   if (d.ntgo) { NT.open = false; if (d.ntp) enter(d.ntp); S.view = d.ntgo; render(); scrollTo(0, 0); return; }
@@ -1181,7 +1233,7 @@ document.addEventListener('click', e => {
   if ('close' in d) return closeDrawer();
   if (d.cr) return openDrawer(d.cr);
   if (d.trend) { S.proj = null; S.view = 'trend'; closeDrawer(); }
-  if (d.tk) T[d.tk] = d.tk === 'sort' ? d.tv : T[d.tk] === d.tv ? '' : d.tv;
+  if (d.rk) { R[d.rk] = d.rv; if (d.rtab) R.tab = d.rtab; if (d.rk === 'lp' || d.rk === 'only') closeDrawer(); }
   if (d.home) { S.proj = null; S.view = 'home'; closeDrawer(); }
   if (d.proj) { enter(d.proj); closeDrawer(); }
   if (d.go) S.view = d.go;
@@ -1201,12 +1253,10 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
 document.addEventListener('change', e => { if (e.target.id === 'alw') { AL.w = e.target.value; render(); } if (e.target.id === 'ala') { AL.adv = e.target.value; if (AL.adv) { AL.media = 'all'; AL.days = 0; } render(); } });
-document.addEventListener('input', e => { if (e.target.id !== 'trq') return; T.q = e.target.value; render(); const i = $('#trq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
+document.addEventListener('input', e => { if (e.target.id !== 'rvq') return; R.q = e.target.value; render(); const i = $('#rvq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
 fetch('deals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (Array.isArray(a)) { DEALS = a; if (S.view !== 'home' && S.view !== 'trend') render(); } }).catch(() => {});
+fetch('rivals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { RIV = a; if (S.view === 'trend') render(); } }).catch(() => {});
 fetch('marketing.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { MKT = a; if (S.view === 'dash') render(); } }).catch(() => {});
-fetch('trends_youtube.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { YT = a; if (S.view === 'trend') render(); } }).catch(() => {});
-fetch('trends_auto.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { AUTO = a; if (S.view === 'trend') render(); } }).catch(() => {});
-fetch('trends.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : []).then(a => { TRENDS = Array.isArray(a) ? a : []; if (S.view === 'trend') render(); }).catch(() => {});
 addEventListener('resize', () => S.view === 'dash' && drawChart());
 function boot() {
   ensureProjects(AD_DATA);
