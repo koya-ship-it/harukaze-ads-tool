@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04 15:04",
+ "updatedAt": "2026-12-04 15:15",
  "source": "Metaの広告ライブラリ（日本・配信中・表示が多い順）",
  "advertisers": [
   {
@@ -11,6 +11,11 @@
    "id": "134322769758304",
    "name": "アドネス株式会社",
    "active": 3
+  },
+  {
+   "id": "997724830079866",
+   "name": "SHIFT AI",
+   "active": 13
   }
  ],
  "lps": [
@@ -33,6 +38,22 @@
   {
    "url": "https://school.addness.co.jp/p/YuJmv4HSC2JM",
    "title": "【無料】 本質のAI活用4STEPテンプレ（YuJmv4）"
+  },
+  {
+   "url": "https://l.shift-ai.co.jp/lp/lpsbm01a/",
+   "title": "特典あり｜無料セミナー開催中（lpsbm01a）"
+  },
+  {
+   "url": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "title": "国内最先端のAI無料セミナー開催中！（lpsbm11a）"
+  },
+  {
+   "url": "https://l.shift-ai.co.jp/lp/lpsbm12a/",
+   "title": "副業セミナー参加者25万人突破！（lpsbm12a）"
+  },
+  {
+   "url": "https://l.shift-ai.co.jp/lp/lpenm01a/",
+   "title": "副業セミナー参加者25万人突破！（lpenm01a）"
   }
  ],
  "items": [
@@ -525,6 +546,255 @@
     "INSTAGRAM"
    ],
    "thumb": "rivals/1698268568400112.jpg"
+  },
+  {
+   "id": "1769587524296005",
+   "page": "SHIFT AI",
+   "rank": 1,
+   "start": "2026-10-28",
+   "copies": 1,
+   "format": "画像",
+   "title": "特典あり｜無料セミナー開催中",
+   "body": "自由を手にするまでの全ステップを公開\n案件獲得まで導くSHIFT AIのAI導入セミナー",
+   "cta": "詳しくはこちら",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm01a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "WHATSAPP",
+    "THREADS"
+   ],
+   "thumb": "rivals/1769587524296005.jpg",
+   "by": "AI人材になるならSHIFT AI"
+  },
+  {
+   "id": "1100339412413749",
+   "page": "SHIFT AI",
+   "rank": 2,
+   "start": "2026-09-20",
+   "copies": 1,
+   "format": "動画",
+   "title": "国内最先端のAI無料セミナー開催中！",
+   "body": "【今年こそ、AIを学びませんか？】\nSHIFT AIの無料セミナーでは\n・いま需要が高まっているAIスキルの活用事例\n・未経験からのAIスキルの身につけ方\n・AIスキルを仕事に活かすステップ…など\n\nAIを活用した新しい働き方に関するHow toを学べるのに加え、\nAI人材として一歩リードするために、知っておくべき\n「",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "WHATSAPP",
+    "THREADS"
+   ],
+   "thumb": "",
+   "by": "時短ai女子あおい"
+  },
+  {
+   "id": "1435383771988597",
+   "page": "SHIFT AI",
+   "rank": 3,
+   "start": "2026-09-28",
+   "copies": 2,
+   "format": "動画",
+   "title": "【AI副業セミナー】参加者35万人突破！",
+   "body": "🏢今の仕事辞めず、AIで新たな収入源📈\n【国内最大級AIスクール】SHIFT AI｜受講者35万人超✨\n\n完全無料・オンライン2時間🉐未経験OK＆豪華特典つき\nAI副収入を目指して、自分のやりたいことを実現\n\nまずは初回無料の2時間無料セミナーへ",
+   "cta": "詳しくはこちら",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm01a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+   ],
+   "thumb": "rivals/1435383771988597.jpg",
+   "by": "たなかai活用"
+  },
+  {
+   "id": "1066250659732703",
+   "page": "SHIFT AI",
+   "rank": 4,
+   "start": "2026-09-24",
+   "copies": 2,
+   "format": "動画",
+   "title": "国内最先端のAI無料セミナー開催中！",
+   "body": "【今年こそ、AIを学びませんか？】\nSHIFT AIの無料セミナーでは\n・いま需要が高まっているAIスキルの活用事例\n・未経験からのAIスキルの身につけ方\n・AIスキルを仕事に活かすステップ…など\n\nAIを活用した新しい働き方に関するHow toを学べるのに加え、\nAI人材として一歩リードするために、知っておくべき\n「",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "WHATSAPP",
+    "THREADS"
+   ],
+   "thumb": "rivals/1066250659732703.jpg",
+   "by": "時短ai女子あおい"
+  },
+  {
+   "id": "4649564028659741",
+   "page": "SHIFT AI",
+   "rank": 5,
+   "start": "2026-10-15",
+   "copies": 1,
+   "format": "動画",
+   "title": "国内最先端のAI無料セミナー開催中！",
+   "body": "【今年こそ、AIを学びませんか？】\nSHIFT AIの無料セミナーでは\n・いま需要が高まっているAIスキルの活用事例\n・未経験からのAIスキルの身につけ方\n・AIスキルを仕事に活かすステップ…など\n\nAIを活用した新しい働き方に関するHow toを学べるのに加え、\nAI人材として一歩リードするために、知っておくべき\n「",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "WHATSAPP",
+    "THREADS"
+   ],
+   "thumb": "rivals/4649564028659741.jpg",
+   "by": "時短ai女子あおい"
+  },
+  {
+   "id": "38589507194028259",
+   "page": "SHIFT AI",
+   "rank": 6,
+   "start": "2026-09-24",
+   "copies": 2,
+   "format": "動画",
+   "title": "国内最先端のAI無料セミナー開催中！",
+   "body": "【今年こそ、AIを学びませんか？】\nSHIFT AIの無料セミナーでは\n・いま需要が高まっているAIスキルの活用事例\n・未経験からのAIスキルの身につけ方\n・AIスキルを仕事に活かすステップ…など\n\nAIを活用した新しい働き方に関するHow toを学べるのに加え、\nAI人材として一歩リードするために、知っておくべき\n「",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "WHATSAPP",
+    "THREADS"
+   ],
+   "thumb": "rivals/38589507194028259.jpg",
+   "by": "時短ai女子あおい"
+  },
+  {
+   "id": "1178895811236799",
+   "page": "SHIFT AI",
+   "rank": 7,
+   "start": "2026-11-18",
+   "copies": 1,
+   "format": "画像",
+   "title": "副業セミナー参加者25万人突破！",
+   "body": "🚀収入を上げる手段として、AIを学ぶ人が増えています\n【国内最大級AIスクール】SHIFT AI｜受講者25万人超✨\n完全無料・オンライン2時間🉐未経験OK＆豪華特典つき\nClaude Codeで学んだスキルを収入につなげる、具体的な手順を解説",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+   ],
+   "thumb": "rivals/1178895811236799.jpg",
+   "by": "SHIFT AI"
+  },
+  {
+   "id": "1424257019471634",
+   "page": "SHIFT AI",
+   "rank": 8,
+   "start": "2026-11-29",
+   "copies": 1,
+   "format": "画像",
+   "title": "AIセミナー参加者25万人突破！",
+   "body": "🔰初心者向け！話題のClaudeまで一気に分かる2時間AIセミナー開催。\n【国内最大級AIスクール】SHIFT AI｜受講者25万人超✨\n完全無料・オンライン2時間🉐未経験OK＆豪華特典つき\n主要AIの“使い分け”と全体像を、2時間でまるっと理解できる",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+   ],
+   "thumb": "rivals/1424257019471634.jpg",
+   "by": "SHIFT AI"
+  },
+  {
+   "id": "1874622093676709",
+   "page": "SHIFT AI",
+   "rank": 9,
+   "start": "2026-11-18",
+   "copies": 1,
+   "format": "画像",
+   "title": "副業セミナー参加者25万人突破！",
+   "body": "✨新しいAIが出るたびに、副業の選択肢は増えています\n【国内最大級AIスクール】SHIFT AI｜受講者25万人超✨\n完全無料・オンライン2時間🉐未経験OK＆豪華特典つき\n最新AIを収入につなげる、副業の始め方を2時間で解説",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+   ],
+   "thumb": "rivals/1874622093676709.jpg",
+   "by": "SHIFT AI"
+  },
+  {
+   "id": "2214685019929530",
+   "page": "SHIFT AI",
+   "rank": 10,
+   "start": "2026-11-26",
+   "copies": 1,
+   "format": "画像",
+   "title": "副業セミナー参加者25万人突破！",
+   "body": "💡ムリな副業は続かない。まずは“月5万”から\n【国内最大級AIスクール】SHIFT AI｜受講者25万人超✨\n完全無料・オンライン2時間🉐未経験OK＆豪華特典つき\nAIで無理なく続く、等身大の副業術を解説",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm12a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+   ],
+   "thumb": "rivals/2214685019929530.jpg",
+   "by": "SHIFT AI"
+  },
+  {
+   "id": "4120005901639048",
+   "page": "SHIFT AI",
+   "rank": 11,
+   "start": "2026-11-09",
+   "copies": 1,
+   "format": "画像",
+   "title": "副業セミナー参加者25万人突破！",
+   "body": "💡会社に頼らない“もう一つの財布”を、AIでつくる\n【国内最大級AIスクール】SHIFT AI｜受講者25万人超✨\n完全無料・オンライン2時間🉐未経験OK＆豪華特典つき\nClaude Codeなどを活かし、副業から事業へ育てる道筋を解説",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpenm01a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM"
+   ],
+   "thumb": "rivals/4120005901639048.jpg",
+   "by": "SHIFT AI"
+  },
+  {
+   "id": "1069842275853747",
+   "page": "SHIFT AI",
+   "rank": 12,
+   "start": "2026-09-20",
+   "copies": 1,
+   "format": "動画",
+   "title": "国内最先端のAI無料セミナー開催中！",
+   "body": "【今年こそ、AIを学びませんか？】\nSHIFT AIの無料セミナーでは\n・いま需要が高まっているAIスキルの活用事例\n・未経験からのAIスキルの身につけ方\n・AIスキルを仕事に活かすステップ…など\n\nAIを活用した新しい働き方に関するHow toを学べるのに加え、\nAI人材として一歩リードするために、知っておくべき\n「",
+   "cta": "詳細を表示",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "WHATSAPP",
+    "THREADS"
+   ],
+   "thumb": "rivals/1069842275853747.jpg",
+   "by": "時短ai女子あおい"
+  },
+  {
+   "id": "1591946066068548",
+   "page": "SHIFT AI",
+   "rank": 13,
+   "start": "2026-11-28",
+   "copies": 3,
+   "format": "画像",
+   "title": "席数残りわずか",
+   "body": "参加者限定11大特典プレゼント🎁\n国内最大級AIスクール\"SHIFT AI\"が開催する無料オンラインセミナー！",
+   "cta": "詳しくはこちら",
+   "link": "https://l.shift-ai.co.jp/lp/lpsbm11a/",
+   "platforms": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "THREADS"
+   ],
+   "thumb": "rivals/1591946066068548.jpg",
+   "by": "AI活用ナビ"
   }
  ]
 }

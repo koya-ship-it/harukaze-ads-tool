@@ -642,7 +642,7 @@ function viewTrend() {
       <div class="card"><div class="card-h"><h2>このLPに流している広告</h2><span class="sub">${cur.ads.length}本</span></div>
         <div class="toplist">${cur.ads.map(t => `
           <button class="toprow" data-rvad="${esc(t.id)}"><span class="rk">${t.rank}</span>${rvThumb(t, 's')}
-            <span><div class="nm">${esc(rvName(t))}</div><div class="mt">${esc(t.page)} ・ ${esc(t.start)}から</div></span><span></span>
+            <span><div class="nm">${esc(rvName(t))}</div><div class="mt">${esc(t.by || t.page)} ・ ${esc(t.start)}から</div></span><span></span>
             <span class="big num">${rvDays(t)}<small>日 配信中</small></span></button>`).join('')}</div></div>
     </div>
     <div class="win">
@@ -669,7 +669,7 @@ function viewTrend() {
     <button class="card rc" data-rvad="${esc(t.id)}">
       <div style="position:relative">${rvThumb(t)}<span class="rkbadge ${t.rank <= 3 ? 'g' : ''}">${t.rank}位</span></div>
       <div class="pad">
-        <div class="nm"><span>${esc(rvName(t))}</span></div><div class="adset">${esc(t.page)}</div>
+        <div class="nm"><span>${esc(rvName(t))}</span></div><div class="adset">${esc(t.page)}${t.by && t.by !== t.page ? ' ・ 名義：' + esc(t.by) : ''}</div>
         <div class="hero"><b class="num">${rvDays(t)}</b><span>日 配信中 ・ ${esc(t.start.slice(5).replace('-', '/'))}から</span></div>
         <div class="ms"><div>同じ広告<b class="num">${int(t.copies)}本</b></div><div>配信面<b class="num">${(t.platforms || []).map(x => ({ FACEBOOK: 'FB', INSTAGRAM: 'IG', MESSENGER: 'MSG', AUDIENCE_NETWORK: 'AN', THREADS: 'TH' }[x] || x)).join('・') || '—'}</b></div><div>ボタン<b class="num" style="font-size:11.5px">${esc(t.cta || '—')}</b></div></div>
         <div class="lp">→ LP ${esc(rvLpName(t.link))}</div>
@@ -691,6 +691,7 @@ function openRival(id) {
       <div class="mgrid"><div>順位（${esc(t.page)}の中）<b class="num">${t.rank}位</b></div><div>配信が続いている<b class="num">${rvDays(t)}日</b></div><div>配信開始<b class="num">${esc(t.start)}</b></div><div>同じ広告の本数<b class="num">${int(t.copies)}本</b></div></div>
       ${t.title ? `<div class="sub" style="margin-top:14px">見出し</div><div style="font-weight:700;margin-top:2px">${esc(t.title)}</div>` : ''}
       ${t.body ? `<div class="sub" style="margin-top:12px">本文</div><div style="white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.7;margin-top:2px">${esc(t.body)}</div>` : ''}
+      ${t.by && t.by !== t.page ? `<div class="sub" style="margin-top:12px">広告を出している名義</div><div style="font-size:13px;margin-top:2px">${esc(t.by)}</div>` : ''}
       <div class="sub" style="margin-top:12px">飛び先</div><div style="font-size:12.5px;word-break:break-all;margin-top:2px">${esc(t.link)}</div>
     </div>`;
   $('#drawer').classList.add('open'); $('#shade').classList.add('open');
