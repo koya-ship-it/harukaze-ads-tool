@@ -599,6 +599,7 @@ function adlib() {
   p.set('sort_data[mode]', 'total_impressions'); p.set('sort_data[direction]', 'desc');
   return 'https://www.facebook.com/ads/library/?' + p.toString();
 }
+const REPO = 'https://github.com/koya-ship-it/harukaze-ads-tool';
 let RIV = { items: [], lps: [], advertisers: [] };
 const R = { tab: 'ads', adv: '', sort: 'rank', lp: '', q: '', only: '' };
 const rvDays = t => Math.max(1, Math.round((Date.now() - new Date(t.start + 'T00:00:00+09:00')) / 864e5));
