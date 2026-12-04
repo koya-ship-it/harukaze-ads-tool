@@ -747,12 +747,16 @@ function viewDash() {
   const pj = S.proj ? P() : null, mk = (MKT.items || []).filter(i => !pj || pj.campaignIds.includes(i.campaignId));
   const wset = new Set(AD_DATA.creatives[0].daily.slice(...win()).map(d => +d.date)), dayN = v => { const [y, m, x] = String(v).split('-').map(Number); return +new Date(y, m - 1, x); };
   const rsv = mk.length ? mk.reduce((t, i) => t + (i.daily || []).reduce((a, r) => a + (wset.has(dayN(r.date)) ? +r.ad || 0 : 0), 0), 0) : null;
+  const ls = (LST.items || []).filter(i => !pj || pj.campaignIds.includes(i.campaignId));
+  const lsN = ls.length ? ls.reduce((t, i) => t + (i.daily || []).reduce((x, r) => x + (wset.has(dayN(r.date)) ? +r.n || 0 : 0), 0), 0) : null;
+  const lsAt = LST.updatedAt ? (d => `${d.getMonth() + 1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`)(new Date(LST.updatedAt)) : '';
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
   <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
     <div class="card kpi hero"><div class="l">リストイン数（${perLbl()}）</div><div class="v">${int(now.listin)}<small>件</small></div>
       <div class="s">${delta(now.listin, prev.listin)}<span>${prevLbl()}</span></div>
-      <div class="s"><span>${un ? 'Metaで登録をほぼ計測できていません（参考値）' : `${last.getMonth() + 1}月の合計 <b class="num">${int(month)}</b>${hasG ? ` / 目標 ${int(AD_DATA.monthlyGoal)}件` : '件'}`}</span></div></div>
+      <div class="s"><span>${un ? 'Metaで登録をほぼ計測できていません（参考値）' : `${last.getMonth() + 1}月の合計 <b class="num">${int(month)}</b>${hasG ? ` / 目標 ${int(AD_DATA.monthlyGoal)}件` : '件'}`}</span></div>
+      ${lsN === null ? '' : `<div class="s"><span>LINEの実際の登録（Lステップ） <b class="num">${int(lsN)}</b>件 ・ ${esc(lsAt)} に確認</span></div>`}</div>
     <div class="card kpi hero"><div class="l">予約数（${perLbl()}・広告から）</div><div class="v">${rsv === null ? '—' : int(rsv)}<small>${rsv === null ? '' : '人'}</small></div>
       <div class="s"><span>${rsv === null ? 'マーケツールの数字がまだ入っていません' : `${esc(MKT.source || 'マーケツール')} ・ ${esc(MKT.asOf || '')}時点`}</span></div></div>
     ${k('使った広告費', yen(now.spend), delta(now.spend, prev.spend), `<span>クリック率 ${pct(now.ctr)}</span>`)}
@@ -896,6 +900,7 @@ function dealGrid(t, m, id, note) {
   return `<div class="mgrid"><div>成約<b class="num">${int(t.n)}</b></div><div>売上<b class="num">${t.amt ? yen(t.amt) : '—'}</b></div><div>成約率（成約÷リストイン）<b class="num">${t.n > 0 && m.listin ? (t.n / m.listin * 100).toFixed(1) + '%' : '—'}</b></div><div>成約1件の費用<b class="num">${t.n > 0 && m.spend ? yen(m.spend / t.n) : '—'}</b></div><div>ROAS（売上÷広告費）<b class="num">${t.amt > 0 && m.spend ? (t.amt / m.spend * 100).toFixed(0) + '%' : '—'}</b></div></div>
     <div class="deal-a"><a class="btn" data-deal="${esc(id)}" href="${REPO}/actions/workflows/add-deal.yml" target="_blank" rel="noopener">成約を記入する</a><span class="deal-n" id="dealOk">${note}</span></div>`;
 }
+let LST = { items: [] };  /* Lステップで確かめた実際のLINE登録（lstep.json）。人数の集計だけ。名前は入れない */
 let MKT = { items: [] };  /* マーケツールから持ってきた予約数（marketing.json） */
 const B = { fix: [], kind: 'banner' };  /* fix：固定する要素（空＝AIが決める。2つまで選べる）。kind：banner＝改善5案、motion＝動画にする */
 function briefFor(c) {
@@ -1257,6 +1262,7 @@ document.addEventListener('change', e => { if (e.target.id === 'alw') { AL.w = e
 document.addEventListener('input', e => { if (e.target.id !== 'rvq') return; R.q = e.target.value; render(); const i = $('#rvq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
 fetch('deals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (Array.isArray(a)) { DEALS = a; if (S.view !== 'home' && S.view !== 'trend') render(); } }).catch(() => {});
 fetch('rivals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { RIV = a; if (S.view === 'trend') render(); } }).catch(() => {});
+fetch('lstep.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { LST = a; if (S.view === 'dash') render(); } }).catch(() => {});
 fetch('marketing.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { MKT = a; if (S.view === 'dash') render(); } }).catch(() => {});
 addEventListener('resize', () => S.view === 'dash' && drawChart());
 function boot() {
