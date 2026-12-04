@@ -631,7 +631,7 @@ function viewTrend() {
     <span class="spacer"></span><span class="lbl">${all.length}本 ・ ${esc(RIV.updatedAt || '')} 時点 ・ ${esc(RIV.source || '')}</span></div>`;
   if (!all.length) return tabs + `<div class="tr-empty"><b>まだ1件も入っていません。</b><br>見たい会社を伝えると、その会社が今出している広告を、伸びている順に入れます。</div>` + lib;
   if (R.tab === 'lp') {
-    const lps = [...new Set(all.map(t => t.link))].map(u => ({ u, ads: all.filter(t => t.link === u).sort((x, y) => x.rank - y.rank) })).sort((x, y) => y.ads.length - x.ads.length);
+    const lps = [...new Set(all.map(t => t.link).filter(Boolean))].map(u => ({ u, ads: all.filter(t => t.link === u).sort((x, y) => x.rank - y.rank) })).sort((x, y) => y.ads.length - x.ads.length);
     const cur = lps.find(l => l.u === R.lp) || lps[0];
     return tabs + `<div class="lpgrid">
     <div class="lpside">
@@ -672,7 +672,7 @@ function viewTrend() {
         <div class="nm"><span>${esc(rvName(t))}</span></div><div class="adset">${esc(t.page)}${t.by && t.by !== t.page ? ' ・ 名義：' + esc(t.by) : ''}</div>
         <div class="hero"><b class="num">${rvDays(t)}</b><span>日 配信中 ・ ${esc(t.start.slice(5).replace('-', '/'))}から</span></div>
         <div class="ms"><div>同じ広告<b class="num">${int(t.copies)}本</b></div><div>配信面<b class="num">${(t.platforms || []).map(x => ({ FACEBOOK: 'FB', INSTAGRAM: 'IG', MESSENGER: 'MSG', AUDIENCE_NETWORK: 'AN', THREADS: 'TH' }[x] || x)).join('・') || '—'}</b></div><div>ボタン<b class="num" style="font-size:11.5px">${esc(t.cta || '—')}</b></div></div>
-        <div class="lp">→ LP ${esc(rvLpName(t.link))}</div>
+        <div class="lp">${t.link ? '→ LP ' + esc(rvLpName(t.link)) : '→ 広告の中のフォーム（LPなし）'}</div>
       </div>
     </button>`).join('')}</div>` : `<div class="tr-empty">条件に合う広告がありません。</div>`) + lib;
 }
@@ -685,14 +685,14 @@ function openRival(id) {
       <a href="${esc(rvLib(t))}" target="_blank" rel="noopener noreferrer" style="display:block;max-width:300px;margin:0 auto 12px">${rvThumb(t)}</a>
       <div class="act" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:14px">
         <a class="btn primary" href="${esc(rvLib(t))}" target="_blank" rel="noopener noreferrer">${t.format === '動画' ? '動画を再生する' : '広告を見る'}（広告ライブラリ）↗</a>
-        <button class="btn" data-rk="lp" data-rv="${esc(t.link)}" data-rtab="lp">飛び先のLPを見る</button>
-        <button class="btn" data-rk="only" data-rv="${esc(t.link)}" data-rtab="ads">同じLPの広告 ${same}本</button>
+        ${t.link ? `<button class="btn" data-rk="lp" data-rv="${esc(t.link)}" data-rtab="lp">飛び先のLPを見る</button>
+        <button class="btn" data-rk="only" data-rv="${esc(t.link)}" data-rtab="ads">同じLPの広告 ${same}本</button>` : ''}
       </div>
       <div class="mgrid"><div>順位（${esc(t.page)}の中）<b class="num">${t.rank}位</b></div><div>配信が続いている<b class="num">${rvDays(t)}日</b></div><div>配信開始<b class="num">${esc(t.start)}</b></div><div>同じ広告の本数<b class="num">${int(t.copies)}本</b></div></div>
       ${t.title ? `<div class="sub" style="margin-top:14px">見出し</div><div style="font-weight:700;margin-top:2px">${esc(t.title)}</div>` : ''}
       ${t.body ? `<div class="sub" style="margin-top:12px">本文</div><div style="white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.7;margin-top:2px">${esc(t.body)}</div>` : ''}
       ${t.by && t.by !== t.page ? `<div class="sub" style="margin-top:12px">広告を出している名義</div><div style="font-size:13px;margin-top:2px">${esc(t.by)}</div>` : ''}
-      <div class="sub" style="margin-top:12px">飛び先</div><div style="font-size:12.5px;word-break:break-all;margin-top:2px">${esc(t.link)}</div>
+      <div class="sub" style="margin-top:12px">飛び先</div><div style="font-size:12.5px;word-break:break-all;margin-top:2px">${t.link ? esc(t.link) : 'LPには飛ばず、広告の中のフォームで登録を受けています。'}</div>
     </div>`;
   $('#drawer').classList.add('open'); $('#shade').classList.add('open');
 }
