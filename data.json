@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T00:15:59+09:00",
+ "updatedAt": "2026-12-05T02:59:29+09:00",
  "listinSource": "Meta: offsite_conversion.fb_pixel_complete_registration / offsite_conversion.fb_pixel_lead",
  "targetCpa": null,
  "monthlyGoal": null,
@@ -224,7 +224,7 @@
    "tag": true,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_120252087869100333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOtzinoQ7SLFk6ATJ7aXkp6yFW6p-6LW5YQm8y6F9wqrd-cmSR2EDWj0scCFmOJrUgb33rktDpNsw2IcQxssB_aXCs42IETzauwVUzYyPedrA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=ykn5-rExrzcQ7kNvwEid0HY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NTY5MzIyMDExOTY5NjMsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=36a560b3d9c0c2e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NDREM0MyRTY2MTI2NzcxQkNDREE2RTEyQzM1RjQ4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlFNEQzMkU3NkRENEU2OUJENkI3NTVDMjM5NDZGREFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGtvHRrqCYEBUCKAJDMywXQE87ItDlYEIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=Am8WqkDwnoyOJKu8rEcRHQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKMvbVBif8aeFeq6yX59nujL6nxamvpXQ3FTgP9vbD6MQ7p9cEW8jWPsloHso6DG3jOx8haN_WpIQ&_nc_enc=U3yzbN7ZUnKxj7o23dDEI4s7PKEkQ9cw4Rq1kwy6s2YcMTKIOW_ozrn1MN2wqsE8_ra8kUowUc93tJo0uB_7nNd9y4N8iFZT-7VMCSYtgULle02ji3L5R69xvQ5RmNn8en5DR7MZZU7wUTcZ&oh=00_AQUjJxWoZSd-SuM0LQCjJ9f49A6AMG0DmykmookkyOVbRQ&oe=6B18B7F8&bitrate=1187616&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOtzinoQ7SLFk6ATJ7aXkp6yFW6p-6LW5YQm8y6F9wqrd-cmSR2EDWj0scCFmOJrUgb33rktDpNsw2IcQxssB_aXCs42IETzauwVUzYyPedrA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=ykn5-rExrzcQ7kNvwFU1Juj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NTY5MzIyMDExOTY5NjMsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=36a560b3d9c0c2e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NDREM0MyRTY2MTI2NzcxQkNDREE2RTEyQzM1RjQ4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlFNEQzMkU3NkRENEU2OUJENkI3NTVDMjM5NDZGREFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGtvHRrqCYEBUCKAJDMywXQE87ItDlYEIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=EeZV3k_fi8QE4jAk49PaPw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJq93cc0-XEz7CCyMuGsQiT3roQr3vRgaE59_NNpuxrtE0M71uDLI0H3pTTGmx1yGDQZIIr96Ambw&_nc_enc=U3dS0Ne35pkkD-W3ZeA5UKIwzS55-1EqLVM1kYQdxDujoa0trT04MCB9nDid8rfrx-97YX9dPATGTs3UsT2T70gSjgmVqqqwUWSt70iNJ6WWcBDXKNJ7Stwduh59EQObJwMrYnEHHHcSCiYr&oh=00_AQWUg0taAUMcDC8yLeVfE342vg4mCUXxXbtZsfkV-2epvA&oe=6B18B7F8&bitrate=1187616&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -586,6 +586,14 @@
      "click": 6,
      "lpview": 2,
      "listin": 1
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 426,
+     "imp": 38,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ],
    "videoSec": 62.5
@@ -601,7 +609,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_120252087925720333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOtzinoQ7SLFk6ATJ7aXkp6yFW6p-6LW5YQm8y6F9wqrd-cmSR2EDWj0scCFmOJrUgb33rktDpNsw2IcQxssB_aXCs42IETzauwVUzYyPedrA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=ykn5-rExrzcQ7kNvwEid0HY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NTY5MzIyMDExOTY5NjMsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=36a560b3d9c0c2e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NDREM0MyRTY2MTI2NzcxQkNDREE2RTEyQzM1RjQ4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlFNEQzMkU3NkRENEU2OUJENkI3NTVDMjM5NDZGREFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGtvHRrqCYEBUCKAJDMywXQE87ItDlYEIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=Am8WqkDwnoyOJKu8rEcRHQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKMvbVBif8aeFeq6yX59nujL6nxamvpXQ3FTgP9vbD6MQ7p9cEW8jWPsloHso6DG3jOx8haN_WpIQ&_nc_enc=U3yzbN7ZUnKxj7o23dDEI4s7PKEkQ9cw4Rq1kwy6s2YcMTKIOW_ozrn1MN2wqsE8_ra8kUowUc93tJo0uB_7nNd9y4N8iFZT-7VMCSYtgULle02ji3L5R69xvQ5RmNn8en5DR7MZZU7wUTcZ&oh=00_AQUjJxWoZSd-SuM0LQCjJ9f49A6AMG0DmykmookkyOVbRQ&oe=6B18B7F8&bitrate=1187616&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOtzinoQ7SLFk6ATJ7aXkp6yFW6p-6LW5YQm8y6F9wqrd-cmSR2EDWj0scCFmOJrUgb33rktDpNsw2IcQxssB_aXCs42IETzauwVUzYyPedrA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=ykn5-rExrzcQ7kNvwFU1Juj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NTY5MzIyMDExOTY5NjMsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=36a560b3d9c0c2e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NDREM0MyRTY2MTI2NzcxQkNDREE2RTEyQzM1RjQ4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlFNEQzMkU3NkRENEU2OUJENkI3NTVDMjM5NDZGREFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGtvHRrqCYEBUCKAJDMywXQE87ItDlYEIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=EeZV3k_fi8QE4jAk49PaPw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJq93cc0-XEz7CCyMuGsQiT3roQr3vRgaE59_NNpuxrtE0M71uDLI0H3pTTGmx1yGDQZIIr96Ambw&_nc_enc=U3dS0Ne35pkkD-W3ZeA5UKIwzS55-1EqLVM1kYQdxDujoa0trT04MCB9nDid8rfrx-97YX9dPATGTs3UsT2T70gSjgmVqqqwUWSt70iNJ6WWcBDXKNJ7Stwduh59EQObJwMrYnEHHHcSCiYr&oh=00_AQWUg0taAUMcDC8yLeVfE342vg4mCUXxXbtZsfkV-2epvA&oe=6B18B7F8&bitrate=1187616&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -930,7 +938,7 @@
    "tag": true,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_120252087714930333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMPoAMnNqlFXqXD0I7xtwgBnn9rWM39BrBRgaOX8BMTJ0IgVZE_jfu9LEeqqUMvI49x0xpxD3HocdkxA_9iyLL9F7bPOKOdg5QuMrstUvN21Q.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=a6O8WPshdW4Q7kNvwHiiXCk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTM2NTkwNDY5NTk3NzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo3MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=8faaeaac3093dca6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85ODREODhEREYwRDg1QjY1M0FDRjc5N0I2ODFCNjlCQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwNEUzOTBEM0JEQkFGNTE4MDY4ODRENkI2OUUwNjhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC6vza5c-MBBUCKAJDMywXQFGml41P3zsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=BTm3zEgdK-BnGtOosPIxSw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJ8evYY6J_BM5ptKpbBA2uaqcxVvTMHjp33mOqdW3wt--p4L8_3ProXFesoRPdBLDK3ZaMIt6ubQg&_nc_enc=U84thVQXlXtunc5K9eXouzVAMmqvWRxeVKNRLOksh3II8M5IJ6cNIWM79rU4i0UOiphTYbZkCnhw2GnODIX9l74qcd8esEAR71L-T_Lymio9u6DTZDPVdJFlBtDVXgIlbIIkIwsAkZ_XZnta&oh=00_AQWzNKuSkmW13jjknN9cipCBmvESgKIdPk0p8e4QuGm6Cw&oe=6B18AC7E&bitrate=1392613&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMPoAMnNqlFXqXD0I7xtwgBnn9rWM39BrBRgaOX8BMTJ0IgVZE_jfu9LEeqqUMvI49x0xpxD3HocdkxA_9iyLL9F7bPOKOdg5QuMrstUvN21Q.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=a6O8WPshdW4Q7kNvwGBWoqD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTM2NTkwNDY5NTk3NzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo3MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=8faaeaac3093dca6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85ODREODhEREYwRDg1QjY1M0FDRjc5N0I2ODFCNjlCQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwNEUzOTBEM0JEQkFGNTE4MDY4ODRENkI2OUUwNjhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC6vza5c-MBBUCKAJDMywXQFGml41P3zsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=lZ_KKRyI5adcPBIJLgMA0Q&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQK03t6j2k5ytNydHAPYUH97w5V5FqhIG4GAdhxwzPIIawoGcNqv59mhrSphYdadYsOmvJ7Kgpo3RA&_nc_enc=U8hU6mgqamL7FH8kp-paHCabEF8jtr0DBwusuRSRccj_LJ7KkhRuQ8t6l126Sy_9z9xL7r9ZjumHNkEcVXuw_oAD-oIheKRaqV_h6GW1RWHeWupaHUBR8YuYmvHUCIy0nrf8DwdAp6IHOWTg&oh=00_AQXM7pCXwMtBcKhtC-eVkaMeBCKkxBib_VzW4cL-grLs8g&oe=6B18E4BE&bitrate=1392613&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -1303,10 +1311,10 @@
     },
     {
      "date": "2026-12-05",
-     "spend": 20,
-     "imp": 4,
-     "click": 0,
-     "lpview": 0,
+     "spend": 240,
+     "imp": 34,
+     "click": 1,
+     "lpview": 1,
      "listin": 0
     }
    ],
@@ -1323,7 +1331,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_120252087925750333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMPoAMnNqlFXqXD0I7xtwgBnn9rWM39BrBRgaOX8BMTJ0IgVZE_jfu9LEeqqUMvI49x0xpxD3HocdkxA_9iyLL9F7bPOKOdg5QuMrstUvN21Q.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=a6O8WPshdW4Q7kNvwHiiXCk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTM2NTkwNDY5NTk3NzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo3MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=8faaeaac3093dca6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85ODREODhEREYwRDg1QjY1M0FDRjc5N0I2ODFCNjlCQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwNEUzOTBEM0JEQkFGNTE4MDY4ODRENkI2OUUwNjhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC6vza5c-MBBUCKAJDMywXQFGml41P3zsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=BTm3zEgdK-BnGtOosPIxSw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJ8evYY6J_BM5ptKpbBA2uaqcxVvTMHjp33mOqdW3wt--p4L8_3ProXFesoRPdBLDK3ZaMIt6ubQg&_nc_enc=U84thVQXlXtunc5K9eXouzVAMmqvWRxeVKNRLOksh3II8M5IJ6cNIWM79rU4i0UOiphTYbZkCnhw2GnODIX9l74qcd8esEAR71L-T_Lymio9u6DTZDPVdJFlBtDVXgIlbIIkIwsAkZ_XZnta&oh=00_AQWzNKuSkmW13jjknN9cipCBmvESgKIdPk0p8e4QuGm6Cw&oe=6B18AC7E&bitrate=1392613&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMPoAMnNqlFXqXD0I7xtwgBnn9rWM39BrBRgaOX8BMTJ0IgVZE_jfu9LEeqqUMvI49x0xpxD3HocdkxA_9iyLL9F7bPOKOdg5QuMrstUvN21Q.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=a6O8WPshdW4Q7kNvwGBWoqD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTM2NTkwNDY5NTk3NzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo3MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=8faaeaac3093dca6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85ODREODhEREYwRDg1QjY1M0FDRjc5N0I2ODFCNjlCQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwNEUzOTBEM0JEQkFGNTE4MDY4ODRENkI2OUUwNjhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC6vza5c-MBBUCKAJDMywXQFGml41P3zsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=lZ_KKRyI5adcPBIJLgMA0Q&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQK03t6j2k5ytNydHAPYUH97w5V5FqhIG4GAdhxwzPIIawoGcNqv59mhrSphYdadYsOmvJ7Kgpo3RA&_nc_enc=U8hU6mgqamL7FH8kp-paHCabEF8jtr0DBwusuRSRccj_LJ7KkhRuQ8t6l126Sy_9z9xL7r9ZjumHNkEcVXuw_oAD-oIheKRaqV_h6GW1RWHeWupaHUBR8YuYmvHUCIy0nrf8DwdAp6IHOWTg&oh=00_AQXM7pCXwMtBcKhtC-eVkaMeBCKkxBib_VzW4cL-grLs8g&oe=6B18E4BE&bitrate=1392613&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -1572,7 +1580,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_120252087747750333.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNidYRY_CnJcfXjdeuOcTQ6lUZVO0XHj6kE6kdHUYHy_ZoePinTNm-jYKnwk0gNh1HmOdMz5M3bWot16rwVksgVjpNoItdD9Xmg4270yuUnPQ.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=ykSRuS7DB2IQ7kNvwE9ZtSN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxNDMzMjMyMDk1NjM5NTksImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=99b37acedaf21ae8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDRGMTRFMUQ2RjczNjc4NTI3QUZBNjlBMTkyNkE5Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VFNDM3MDg4NzQ1Q0IzQzY0MTBDNDJFNDRENDhFQTg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu_Nuo6tXOBxUCKAJDMywXQFebU_fO2RcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=FdoNXH69VFM8oZs0JbjGAQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIwNUXipMVO9PKc1UdT9SDtYOI2mWm8eePGyUqBtb_t0Knem6It-vua7CVt8cW4GGzIdrEMf9SzRg&_nc_enc=Uwvk7Lx5p7dpfM58ou_BwMbZ9XCcpUbxxF0NGbDBOY24vI0wKuMIJ7oERBrosM6rGSAc1eVDj4H7mE07ot9-DRAbj3ohWY51SjuF69c8fhwKHjRwpXU9i2-2Eax88zOgLLOKWMbEj3QiN4vV&oh=00_AQWXVBcqfQhW7MXfglaPOhboeCIL2-Db9RDDa0wTjsEEuQ&oe=6B18C0C6&bitrate=1119720&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNidYRY_CnJcfXjdeuOcTQ6lUZVO0XHj6kE6kdHUYHy_ZoePinTNm-jYKnwk0gNh1HmOdMz5M3bWot16rwVksgVjpNoItdD9Xmg4270yuUnPQ.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=ykSRuS7DB2IQ7kNvwE6BCk7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxNDMzMjMyMDk1NjM5NTksImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=99b37acedaf21ae8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDRGMTRFMUQ2RjczNjc4NTI3QUZBNjlBMTkyNkE5Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VFNDM3MDg4NzQ1Q0IzQzY0MTBDNDJFNDRENDhFQTg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu_Nuo6tXOBxUCKAJDMywXQFebU_fO2RcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=_oLgh5jx5KnRO4CNs3u3Rw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKKpqalYedNlRdaLwehTt1Z_ORIII3phToEesZkGSBthP68VZQg5G26kmWjVGcRhWUdsQ7cNGK4gg&_nc_enc=UxEqJcmMmW6-OQmlzRyouqskOcejrzcE7BKUsa_Euv-1_M-mO_A7RoKyEqFr6DG2667tpjb0h4QdA0_HbOMra3ui5mmM6b4sZA4U4gHJkW-AdH2K0fm1J_RBhhGayYdEWOYgCsDIsJNvCOmO&oh=00_AQU9g_M7eOZEYidk1YjQ4mE6w1-_YBo4GuF9-kXixHb55A&oe=6B18C0C6&bitrate=1119720&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -1821,7 +1829,7 @@
    "tag": true,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_120252087925740333.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNidYRY_CnJcfXjdeuOcTQ6lUZVO0XHj6kE6kdHUYHy_ZoePinTNm-jYKnwk0gNh1HmOdMz5M3bWot16rwVksgVjpNoItdD9Xmg4270yuUnPQ.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=ykSRuS7DB2IQ7kNvwE9ZtSN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxNDMzMjMyMDk1NjM5NTksImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=99b37acedaf21ae8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDRGMTRFMUQ2RjczNjc4NTI3QUZBNjlBMTkyNkE5Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VFNDM3MDg4NzQ1Q0IzQzY0MTBDNDJFNDRENDhFQTg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu_Nuo6tXOBxUCKAJDMywXQFebU_fO2RcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=FdoNXH69VFM8oZs0JbjGAQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIwNUXipMVO9PKc1UdT9SDtYOI2mWm8eePGyUqBtb_t0Knem6It-vua7CVt8cW4GGzIdrEMf9SzRg&_nc_enc=Uwvk7Lx5p7dpfM58ou_BwMbZ9XCcpUbxxF0NGbDBOY24vI0wKuMIJ7oERBrosM6rGSAc1eVDj4H7mE07ot9-DRAbj3ohWY51SjuF69c8fhwKHjRwpXU9i2-2Eax88zOgLLOKWMbEj3QiN4vV&oh=00_AQWXVBcqfQhW7MXfglaPOhboeCIL2-Db9RDDa0wTjsEEuQ&oe=6B18C0C6&bitrate=1119720&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNidYRY_CnJcfXjdeuOcTQ6lUZVO0XHj6kE6kdHUYHy_ZoePinTNm-jYKnwk0gNh1HmOdMz5M3bWot16rwVksgVjpNoItdD9Xmg4270yuUnPQ.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=ykSRuS7DB2IQ7kNvwE6BCk7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxNDMzMjMyMDk1NjM5NTksImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=99b37acedaf21ae8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDRGMTRFMUQ2RjczNjc4NTI3QUZBNjlBMTkyNkE5Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VFNDM3MDg4NzQ1Q0IzQzY0MTBDNDJFNDRENDhFQTg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu_Nuo6tXOBxUCKAJDMywXQFebU_fO2RcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=_oLgh5jx5KnRO4CNs3u3Rw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKKpqalYedNlRdaLwehTt1Z_ORIII3phToEesZkGSBthP68VZQg5G26kmWjVGcRhWUdsQ7cNGK4gg&_nc_enc=UxEqJcmMmW6-OQmlzRyouqskOcejrzcE7BKUsa_Euv-1_M-mO_A7RoKyEqFr6DG2667tpjb0h4QdA0_HbOMra3ui5mmM6b4sZA4U4gHJkW-AdH2K0fm1J_RBhhGayYdEWOYgCsDIsJNvCOmO&oh=00_AQU9g_M7eOZEYidk1YjQ4mE6w1-_YBo4GuF9-kXixHb55A&oe=6B18C0C6&bitrate=1119720&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -2290,11 +2298,19 @@
     },
     {
      "date": "2026-12-04",
-     "spend": 21536,
-     "imp": 609,
+     "spend": 21540,
+     "imp": 610,
      "click": 17,
      "lpview": 12,
      "listin": 3
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 2415,
+     "imp": 63,
+     "click": 2,
+     "lpview": 1,
+     "listin": 0
     }
    ],
    "videoSec": 94.4
@@ -2310,7 +2326,7 @@
    "tag": true,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_120252087648990333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNTpJDlxFYVR4GXuRP-szwnB5f7JpnXtgObP0GEPgaCb_L1_qa1qdozSAsTbki2GDTO0BO-6RZUR-wvg1brRiX_YiIXqrwOpKkMfY-Xb8VJFw.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=cqHQtTnYsAIQ7kNvwGXT99j&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NTgwNTI3NjkyNzQwMzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4f367ce4ada57ba6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNDQ5QTVDQjg4N0MwQzYxRUU2NjQwRkEzQzg3RkI4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDNEFFMEQ2NzAxQTRCODEwNzY2NkIwRTlBNTZFODg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq4tTdzcLEBRUCKAJDMywXQEPAxJul41QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=NWR7V3pfAfgZBEyxSGDn5A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQI3vTlTZOsgE63kL6Glpc4WO-I9e63zwDdk72qP2khGMWSK6aPm2cf20pO-8YswZ4jX5BqHH3L2gg&_nc_enc=U53vHfA4d9g-KR7eNe8LwyjKQrYgrjbWsgoAVSNWev3HUZZ4R-4cVCzqbJ1McCyx2SgPaflRbicLRyPqEzjp8selWMWIWYirZWRI61_gDujxH2xMa_ulJL46D_ybzn60demMjTnuG1gKUFZw&oh=00_AQXn8l22ROrAN6BiFycVhZqSGNkQ_JplmQY63--SkuLRjg&oe=6B1892A1&bitrate=1722384&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNTpJDlxFYVR4GXuRP-szwnB5f7JpnXtgObP0GEPgaCb_L1_qa1qdozSAsTbki2GDTO0BO-6RZUR-wvg1brRiX_YiIXqrwOpKkMfY-Xb8VJFw.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=cqHQtTnYsAIQ7kNvwFXB6eJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NTgwNTI3NjkyNzQwMzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4f367ce4ada57ba6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNDQ5QTVDQjg4N0MwQzYxRUU2NjQwRkEzQzg3RkI4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDNEFFMEQ2NzAxQTRCODEwNzY2NkIwRTlBNTZFODg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq4tTdzcLEBRUCKAJDMywXQEPAxJul41QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=jVI530bn2mh3r7cFveTE7Q&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJB_V68D-Nhi04cVJznp9WIeZUxJuByoTcoCnqSL9imBjqeu0Y9hh7aub7lAPxMEPqWOJHqN_2a7w&_nc_enc=UzMH8GjlL0Z6_iMCDxNtaCTfCc791Tz04tJ-BTIyra-UVzSUZSriARkNrAhx8dU-dKB546D0NbDC_FR-cb8OiKiEHvb5WH7P1shfnibLj1znOsLFcLk7OU-a7o7Zks4ABEY4gIDujVMVMZFK&oh=00_AQVTVMQAPfkzcwZ3rRHEYto2gyOns8R61j02tQXP6xFJcA&oe=6B18CAE1&bitrate=1722384&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -2787,10 +2803,10 @@
     },
     {
      "date": "2026-12-05",
-     "spend": 157,
-     "imp": 14,
-     "click": 1,
-     "lpview": 0,
+     "spend": 2097,
+     "imp": 150,
+     "click": 5,
+     "lpview": 4,
      "listin": 0
     }
    ],
@@ -2807,7 +2823,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_120252087925770333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNTpJDlxFYVR4GXuRP-szwnB5f7JpnXtgObP0GEPgaCb_L1_qa1qdozSAsTbki2GDTO0BO-6RZUR-wvg1brRiX_YiIXqrwOpKkMfY-Xb8VJFw.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=cqHQtTnYsAIQ7kNvwGXT99j&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NTgwNTI3NjkyNzQwMzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4f367ce4ada57ba6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNDQ5QTVDQjg4N0MwQzYxRUU2NjQwRkEzQzg3RkI4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDNEFFMEQ2NzAxQTRCODEwNzY2NkIwRTlBNTZFODg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq4tTdzcLEBRUCKAJDMywXQEPAxJul41QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=NWR7V3pfAfgZBEyxSGDn5A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQI3vTlTZOsgE63kL6Glpc4WO-I9e63zwDdk72qP2khGMWSK6aPm2cf20pO-8YswZ4jX5BqHH3L2gg&_nc_enc=U53vHfA4d9g-KR7eNe8LwyjKQrYgrjbWsgoAVSNWev3HUZZ4R-4cVCzqbJ1McCyx2SgPaflRbicLRyPqEzjp8selWMWIWYirZWRI61_gDujxH2xMa_ulJL46D_ybzn60demMjTnuG1gKUFZw&oh=00_AQXn8l22ROrAN6BiFycVhZqSGNkQ_JplmQY63--SkuLRjg&oe=6B1892A1&bitrate=1722384&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNTpJDlxFYVR4GXuRP-szwnB5f7JpnXtgObP0GEPgaCb_L1_qa1qdozSAsTbki2GDTO0BO-6RZUR-wvg1brRiX_YiIXqrwOpKkMfY-Xb8VJFw.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=cqHQtTnYsAIQ7kNvwFXB6eJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NTgwNTI3NjkyNzQwMzcsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4f367ce4ada57ba6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNDQ5QTVDQjg4N0MwQzYxRUU2NjQwRkEzQzg3RkI4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDNEFFMEQ2NzAxQTRCODEwNzY2NkIwRTlBNTZFODg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq4tTdzcLEBRUCKAJDMywXQEPAxJul41QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=jVI530bn2mh3r7cFveTE7Q&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJB_V68D-Nhi04cVJznp9WIeZUxJuByoTcoCnqSL9imBjqeu0Y9hh7aub7lAPxMEPqWOJHqN_2a7w&_nc_enc=UzMH8GjlL0Z6_iMCDxNtaCTfCc791Tz04tJ-BTIyra-UVzSUZSriARkNrAhx8dU-dKB546D0NbDC_FR-cb8OiKiEHvb5WH7P1shfnibLj1znOsLFcLk7OU-a7o7Zks4ABEY4gIDujVMVMZFK&oh=00_AQVTVMQAPfkzcwZ3rRHEYto2gyOns8R61j02tQXP6xFJcA&oe=6B18CAE1&bitrate=1722384&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -3056,7 +3072,7 @@
    "tag": true,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_120252087802480333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGQ64Tetc6MSytT8d1k4UJBiHLG5d_dB2ngXGpa_Kqa3aRPC9vJ0dN1FTHIkmvDpAAT781Q7m73Y5tfJyjOr126JpWt_dcRoI3V-mVUHQ9GQ.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=E8_RHmbVAiUQ7kNvwEreS3g&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ0NTg2MDUyODEwNzMyOTUsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4f2bb85da8f44e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNzREN0U1QzI2N0VCRDA0NzJDOTA0RjZFNTYwNDA5Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UxNEUwQ0I1NEYxMUI4ODY1QURDMEY5QjBGNjNEREIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACae4sb__cTrDxUCKAJDMywXQGLzfO2RaHMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=wP6j9vVDs28A44E-vB_NbA&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIz-osGci6HxyPfKqJNMULrJ1bm3QQp5u5Pvk5wtoGERK4czHBzDrkXwuHXtzjyEWEQ3LyWPFyn6Q&_nc_enc=U6iFkk01hG-tn71LQ0jTRW-wU1bqoJaLfk9Q8KlqsbMorsoPsXTtoT5xiiDDaM_ISylU8nezUwQRdLDQdL16o4QG9Zguq6e9_hGEIFunvW7fKMGF-96DXXeoRhZRgTeivAzcyhR185tjg4q0&oh=00_AQUNKI8itoegP2HsNMSJGMEIJCsF-_1VRL5jnlin-ZowTA&oe=6B18C556&bitrate=1181999&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGQ64Tetc6MSytT8d1k4UJBiHLG5d_dB2ngXGpa_Kqa3aRPC9vJ0dN1FTHIkmvDpAAT781Q7m73Y5tfJyjOr126JpWt_dcRoI3V-mVUHQ9GQ.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=E8_RHmbVAiUQ7kNvwHqwjSn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ0NTg2MDUyODEwNzMyOTUsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4f2bb85da8f44e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNzREN0U1QzI2N0VCRDA0NzJDOTA0RjZFNTYwNDA5Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UxNEUwQ0I1NEYxMUI4ODY1QURDMEY5QjBGNjNEREIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACae4sb__cTrDxUCKAJDMywXQGLzfO2RaHMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=vx8MOZUxA7DKdQCCjngxrg&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLymXSfGN7TnJUR6IQoTcaXACyfTRo4OC32awuCuxpHQWp88M5U9mkyWnA69pTwcbeJ4NMtHnja7A&_nc_enc=UzKkfCVMVDte_Da9lrv-ik28I5Gng7DYTMekp3QA6DEMSpk4u-iVg9M_Zr58_F9vtKV9WQgW5oEDfu46jwnpEE43AcnYFJJWzKeYoQ80fFISUxn1vPdfOLMS0KzmusDqPRM_zjXVCEKvUoSm&oh=00_AQVn0NwUzVXVrey2ibjEXz3VAjzq4XC3fajv4CqxEPizNA&oe=6B18C556&bitrate=1181999&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -3530,6 +3546,14 @@
      "click": 21,
      "lpview": 20,
      "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 1040,
+     "imp": 60,
+     "click": 1,
+     "lpview": 1,
+     "listin": 0
     }
    ],
    "videoSec": 151.6
@@ -3545,7 +3569,7 @@
    "tag": true,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_120252087925730333.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGQ64Tetc6MSytT8d1k4UJBiHLG5d_dB2ngXGpa_Kqa3aRPC9vJ0dN1FTHIkmvDpAAT781Q7m73Y5tfJyjOr126JpWt_dcRoI3V-mVUHQ9GQ.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=E8_RHmbVAiUQ7kNvwEreS3g&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ0NTg2MDUyODEwNzMyOTUsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4f2bb85da8f44e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNzREN0U1QzI2N0VCRDA0NzJDOTA0RjZFNTYwNDA5Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UxNEUwQ0I1NEYxMUI4ODY1QURDMEY5QjBGNjNEREIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACae4sb__cTrDxUCKAJDMywXQGLzfO2RaHMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=GKdTsiajk0CfbL0dvFcKOA&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIxTI6WMvVTq3pMiQ1f1pXLEyaqT9pgxngcO1VhsF2IyWLQBUnWgB_et2c04gKf-foVw4LvAwfRSg&_nc_enc=U3rGC6lGClRPMEQgNPo35fOTcOZ9daXLWLw1xR9rEQK-adsv_qUVIHIk45F-PLHcj4er59QtulGwrVp4o3LngLK0D4wz7UWVkF066rUIJ2uH6jd9N3JT-sx9iuEdZnVOdbQj75yEt52Nr3ZN&oh=00_AQUpT1TaorpTu3NNi9guBskZzXbtQxX1i3Azy38Ag89L2w&oe=6B18C556&bitrate=1181999&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGQ64Tetc6MSytT8d1k4UJBiHLG5d_dB2ngXGpa_Kqa3aRPC9vJ0dN1FTHIkmvDpAAT781Q7m73Y5tfJyjOr126JpWt_dcRoI3V-mVUHQ9GQ.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=E8_RHmbVAiUQ7kNvwHqwjSn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ0NTg2MDUyODEwNzMyOTUsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4f2bb85da8f44e7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNzREN0U1QzI2N0VCRDA0NzJDOTA0RjZFNTYwNDA5Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UxNEUwQ0I1NEYxMUI4ODY1QURDMEY5QjBGNjNEREIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACae4sb__cTrDxUCKAJDMywXQGLzfO2RaHMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZd6oAQA&_nc_gid=KC3Jd1tDHoS649Keak5n3g&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLRDsOXqDytnWkzD4CRkPVJ5unP6ue5YBMtMsRGdD_AgFCJteQOpx3m4uiSp7JajSfRqcsWfC2k0A&_nc_enc=UxTwQrDSdcGP-9KXsh3HuL1ie2621UIsYjr1-lbQ06UYLP4orwNnrkmjCy2Xzt3Zcwc6kkYS6llaO65Qdl0CsKzLhIRJdm5ej3IpUzGM_QikLafyk8ipPUqfbL3NnKG4_WOMrvkVtci23hC8&oh=00_AQVgh3mT_okcH3eV0FhHK0ATVqy86yDZlWyjm1fB3hRVvQ&oe=6B18C556&bitrate=1181999&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -3915,6 +3939,14 @@
      "click": 23,
      "lpview": 16,
      "listin": 2
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 1339,
+     "imp": 53,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ],
    "videoSec": 151.6
@@ -4218,7 +4250,7 @@
    "tag": false,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52549978676374.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNnP2x7IbJZXgdNbeTSPwYQ1OYhvOoGaSFwuzTC6kkGm3i70ec4Ljd-9OI1rdCyKH1l_SAcMw-phRNFiYJXmS4S3rrHrFDromJVlTtj4T8LvQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=CH3JknDsGrcQ7kNvwE1cm5a&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzc3NzAzNTg2MjE0MTQsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1d1bf6e2f7dfe6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DOTA1NTQ2MjUxMkY0MzA0QkQwMkY4NzcxOTFBRURCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3QUYxRDk0RDA2RjRBNjlBNDY5RTAyOUI4QkFFNTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMk_7g-bKFBBUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=n_AYt3xxab9hPRV29-HnIQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJMA9jMVWJSpSSrGcTd4oCKS4pLuONWE0S2MbPIjYddJ7en_-QAR6HL9xrZyNELAHCXoXnewxeLng&_nc_enc=U98B_fZeFfvjWDTd5Fxyaqxpwv1eipdFOR8OVXpdxTYNJm5gGl_O3uk6rOUKitIxvg5kONmS5_Ctr5ZDheCjuqZXzej924cgHfvJ4JLYQFjR4cpRiJfMzoHZxdcWiqwQwFejYnI9G3lfkW6_&oh=00_AQUuZWWUCGJEbhiMfcJP95XgFu42mF1X28-58dmXkjzGAA&oe=6B18C778&bitrate=942554&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNnP2x7IbJZXgdNbeTSPwYQ1OYhvOoGaSFwuzTC6kkGm3i70ec4Ljd-9OI1rdCyKH1l_SAcMw-phRNFiYJXmS4S3rrHrFDromJVlTtj4T8LvQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=CH3JknDsGrcQ7kNvwHIgZPf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzc3NzAzNTg2MjE0MTQsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1d1bf6e2f7dfe6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DOTA1NTQ2MjUxMkY0MzA0QkQwMkY4NzcxOTFBRURCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3QUYxRDk0RDA2RjRBNjlBNDY5RTAyOUI4QkFFNTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMk_7g-bKFBBUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=R3DnOJfZ5jfdvDNilrpoIg&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKtVvsUJfHvGRLm7abxUOksz_eCT-ATTT-Q-X3kfQ3CTUyJG7ihdUo9S7AULbRqie6y1n72jN5ODg&_nc_enc=U_JGHVhxDtE4s5DhFWWPb4uxjdcNPsOjTIxxqngBCGfP51LzkuqRw5_XQXCt2r_1ZYsWjc-Px-BqoTZeAp3uGHXwKz9H-fO4ne5b8hZ0pPpaBA8oyZqmMm51qWBCIq3J2RFds05tqsb0qtcg&oh=00_AQWg4ABLE-fV2-xZAycpljHVL-yPIDUzy_eu5wn1f2PihA&oe=6B18C778&bitrate=942554&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4299,7 +4331,7 @@
    "tag": false,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52549981357574.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNnP2x7IbJZXgdNbeTSPwYQ1OYhvOoGaSFwuzTC6kkGm3i70ec4Ljd-9OI1rdCyKH1l_SAcMw-phRNFiYJXmS4S3rrHrFDromJVlTtj4T8LvQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=CH3JknDsGrcQ7kNvwE1cm5a&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzc3NzAzNTg2MjE0MTQsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1d1bf6e2f7dfe6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DOTA1NTQ2MjUxMkY0MzA0QkQwMkY4NzcxOTFBRURCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3QUYxRDk0RDA2RjRBNjlBNDY5RTAyOUI4QkFFNTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMk_7g-bKFBBUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=n_AYt3xxab9hPRV29-HnIQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJMA9jMVWJSpSSrGcTd4oCKS4pLuONWE0S2MbPIjYddJ7en_-QAR6HL9xrZyNELAHCXoXnewxeLng&_nc_enc=U98B_fZeFfvjWDTd5Fxyaqxpwv1eipdFOR8OVXpdxTYNJm5gGl_O3uk6rOUKitIxvg5kONmS5_Ctr5ZDheCjuqZXzej924cgHfvJ4JLYQFjR4cpRiJfMzoHZxdcWiqwQwFejYnI9G3lfkW6_&oh=00_AQUuZWWUCGJEbhiMfcJP95XgFu42mF1X28-58dmXkjzGAA&oe=6B18C778&bitrate=942554&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNnP2x7IbJZXgdNbeTSPwYQ1OYhvOoGaSFwuzTC6kkGm3i70ec4Ljd-9OI1rdCyKH1l_SAcMw-phRNFiYJXmS4S3rrHrFDromJVlTtj4T8LvQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=CH3JknDsGrcQ7kNvwHIgZPf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzc3NzAzNTg2MjE0MTQsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1d1bf6e2f7dfe6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DOTA1NTQ2MjUxMkY0MzA0QkQwMkY4NzcxOTFBRURCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3QUYxRDk0RDA2RjRBNjlBNDY5RTAyOUI4QkFFNTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMk_7g-bKFBBUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=R3DnOJfZ5jfdvDNilrpoIg&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKtVvsUJfHvGRLm7abxUOksz_eCT-ATTT-Q-X3kfQ3CTUyJG7ihdUo9S7AULbRqie6y1n72jN5ODg&_nc_enc=U_JGHVhxDtE4s5DhFWWPb4uxjdcNPsOjTIxxqngBCGfP51LzkuqRw5_XQXCt2r_1ZYsWjc-Px-BqoTZeAp3uGHXwKz9H-fO4ne5b8hZ0pPpaBA8oyZqmMm51qWBCIq3J2RFds05tqsb0qtcg&oh=00_AQWg4ABLE-fV2-xZAycpljHVL-yPIDUzy_eu5wn1f2PihA&oe=6B18C778&bitrate=942554&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4380,7 +4412,7 @@
    "tag": false,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52549981554574.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNnP2x7IbJZXgdNbeTSPwYQ1OYhvOoGaSFwuzTC6kkGm3i70ec4Ljd-9OI1rdCyKH1l_SAcMw-phRNFiYJXmS4S3rrHrFDromJVlTtj4T8LvQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=CH3JknDsGrcQ7kNvwE1cm5a&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzc3NzAzNTg2MjE0MTQsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1d1bf6e2f7dfe6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DOTA1NTQ2MjUxMkY0MzA0QkQwMkY4NzcxOTFBRURCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3QUYxRDk0RDA2RjRBNjlBNDY5RTAyOUI4QkFFNTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMk_7g-bKFBBUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=n_AYt3xxab9hPRV29-HnIQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJMA9jMVWJSpSSrGcTd4oCKS4pLuONWE0S2MbPIjYddJ7en_-QAR6HL9xrZyNELAHCXoXnewxeLng&_nc_enc=U98B_fZeFfvjWDTd5Fxyaqxpwv1eipdFOR8OVXpdxTYNJm5gGl_O3uk6rOUKitIxvg5kONmS5_Ctr5ZDheCjuqZXzej924cgHfvJ4JLYQFjR4cpRiJfMzoHZxdcWiqwQwFejYnI9G3lfkW6_&oh=00_AQUuZWWUCGJEbhiMfcJP95XgFu42mF1X28-58dmXkjzGAA&oe=6B18C778&bitrate=942554&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNnP2x7IbJZXgdNbeTSPwYQ1OYhvOoGaSFwuzTC6kkGm3i70ec4Ljd-9OI1rdCyKH1l_SAcMw-phRNFiYJXmS4S3rrHrFDromJVlTtj4T8LvQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=CH3JknDsGrcQ7kNvwHIgZPf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzc3NzAzNTg2MjE0MTQsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1d1bf6e2f7dfe6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DOTA1NTQ2MjUxMkY0MzA0QkQwMkY4NzcxOTFBRURCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3QUYxRDk0RDA2RjRBNjlBNDY5RTAyOUI4QkFFNTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMk_7g-bKFBBUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=R3DnOJfZ5jfdvDNilrpoIg&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKtVvsUJfHvGRLm7abxUOksz_eCT-ATTT-Q-X3kfQ3CTUyJG7ihdUo9S7AULbRqie6y1n72jN5ODg&_nc_enc=U_JGHVhxDtE4s5DhFWWPb4uxjdcNPsOjTIxxqngBCGfP51LzkuqRw5_XQXCt2r_1ZYsWjc-Px-BqoTZeAp3uGHXwKz9H-fO4ne5b8hZ0pPpaBA8oyZqmMm51qWBCIq3J2RFds05tqsb0qtcg&oh=00_AQWg4ABLE-fV2-xZAycpljHVL-yPIDUzy_eu5wn1f2PihA&oe=6B18C778&bitrate=942554&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4461,7 +4493,7 @@
    "tag": false,
    "status": "CAMPAIGN_PAUSED",
    "imageUrl": "creatives/meta_52549980436574.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNeRbKUVM6oTiiBCgl8kCOvkKWwkDP-OnPQ1A79L5L-Jr0eyabB_k0QpKavhuNFsUkOJ8PJjAUSQZLI13YVkW0rb_JxbLscCvo9M8hyuWa5Q.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=1v7MZWhwXrUQ7kNvwECcokV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODM3MzE1MTMxMTM4NjYsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5e6add50ba9d6e59&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84M0ZGMzM0NzcyQzk0RUQ3QkRGMEQwNEJCNDlEN0UwRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QwQjlBQ0JFRUFFQzQxQzFCMTA3OTRBNEFCRkRBMkZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaU9OOridb9BRUCKAJDMywXQE2PXCj1wo8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=PleMBHIiGOqmvut_1Sc_QQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJXMgyIaU8Zg-L0vfuTMK7npS4rQZavs8wGni6PTOqdq3dqmIcpLIrMuR_vyifn3TtnSrIdHRXreg&_nc_enc=U1E3MsTERBKp07ma86vQoaaKqKoKjDaeYlfAj2m6W1UNwfazz4vG94xdhe72cUBgXVUjlWxHY95mQQlkMbHo1qtFodh-HY5VXtLk8q3tkJycPQHG_idpOtzlZUN9KwXzWRc0qZiMCgpyHYNL&oh=00_AQWTQbLxGepCQzT4fU4CJJa8JkkCSFvv1GkSIETiFPArpA&oe=6B18A964&bitrate=1052144&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNeRbKUVM6oTiiBCgl8kCOvkKWwkDP-OnPQ1A79L5L-Jr0eyabB_k0QpKavhuNFsUkOJ8PJjAUSQZLI13YVkW0rb_JxbLscCvo9M8hyuWa5Q.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=1v7MZWhwXrUQ7kNvwHqp3Od&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODM3MzE1MTMxMTM4NjYsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5e6add50ba9d6e59&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84M0ZGMzM0NzcyQzk0RUQ3QkRGMEQwNEJCNDlEN0UwRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QwQjlBQ0JFRUFFQzQxQzFCMTA3OTRBNEFCRkRBMkZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaU9OOridb9BRUCKAJDMywXQE2PXCj1wo8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=dhwB60kRB1owXmsZmveUQw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJtySSKSP4QR3KFclnPvThRrdU9Zq0ZaDyRDMoyemVJ5rozLMmd12FPMzGvHOdhnzdQeUlsMasN6Q&_nc_enc=U7BdHYw9G-1bvEfMshLAcbNCt8oP1MMrVBWpPnHaAgETGM6ZAm5pI5OS86LRStwARPwb4cniib6LbEzaXUCBP0xhmKhWAVVpPd8AtEUpuxUPT9tyMqXvRJSnsuNYMCim3pL2bCpdFLaztCQq&oh=00_AQVf9hnLm-IPWF2b00DyAB5CHwdVirJZUWJK5X_5Tm4TQw&oe=6B18E1A4&bitrate=1052144&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4566,7 +4598,7 @@
    "tag": false,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52549981357774.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNeRbKUVM6oTiiBCgl8kCOvkKWwkDP-OnPQ1A79L5L-Jr0eyabB_k0QpKavhuNFsUkOJ8PJjAUSQZLI13YVkW0rb_JxbLscCvo9M8hyuWa5Q.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=1v7MZWhwXrUQ7kNvwECcokV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODM3MzE1MTMxMTM4NjYsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5e6add50ba9d6e59&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84M0ZGMzM0NzcyQzk0RUQ3QkRGMEQwNEJCNDlEN0UwRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QwQjlBQ0JFRUFFQzQxQzFCMTA3OTRBNEFCRkRBMkZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaU9OOridb9BRUCKAJDMywXQE2PXCj1wo8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=PleMBHIiGOqmvut_1Sc_QQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJXMgyIaU8Zg-L0vfuTMK7npS4rQZavs8wGni6PTOqdq3dqmIcpLIrMuR_vyifn3TtnSrIdHRXreg&_nc_enc=U1E3MsTERBKp07ma86vQoaaKqKoKjDaeYlfAj2m6W1UNwfazz4vG94xdhe72cUBgXVUjlWxHY95mQQlkMbHo1qtFodh-HY5VXtLk8q3tkJycPQHG_idpOtzlZUN9KwXzWRc0qZiMCgpyHYNL&oh=00_AQWTQbLxGepCQzT4fU4CJJa8JkkCSFvv1GkSIETiFPArpA&oe=6B18A964&bitrate=1052144&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNeRbKUVM6oTiiBCgl8kCOvkKWwkDP-OnPQ1A79L5L-Jr0eyabB_k0QpKavhuNFsUkOJ8PJjAUSQZLI13YVkW0rb_JxbLscCvo9M8hyuWa5Q.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=1v7MZWhwXrUQ7kNvwHqp3Od&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODM3MzE1MTMxMTM4NjYsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5e6add50ba9d6e59&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84M0ZGMzM0NzcyQzk0RUQ3QkRGMEQwNEJCNDlEN0UwRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QwQjlBQ0JFRUFFQzQxQzFCMTA3OTRBNEFCRkRBMkZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaU9OOridb9BRUCKAJDMywXQE2PXCj1wo8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=dhwB60kRB1owXmsZmveUQw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJtySSKSP4QR3KFclnPvThRrdU9Zq0ZaDyRDMoyemVJ5rozLMmd12FPMzGvHOdhnzdQeUlsMasN6Q&_nc_enc=U7BdHYw9G-1bvEfMshLAcbNCt8oP1MMrVBWpPnHaAgETGM6ZAm5pI5OS86LRStwARPwb4cniib6LbEzaXUCBP0xhmKhWAVVpPd8AtEUpuxUPT9tyMqXvRJSnsuNYMCim3pL2bCpdFLaztCQq&oh=00_AQVf9hnLm-IPWF2b00DyAB5CHwdVirJZUWJK5X_5Tm4TQw&oe=6B18E1A4&bitrate=1052144&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4647,7 +4679,7 @@
    "tag": false,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52549981554774.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNeRbKUVM6oTiiBCgl8kCOvkKWwkDP-OnPQ1A79L5L-Jr0eyabB_k0QpKavhuNFsUkOJ8PJjAUSQZLI13YVkW0rb_JxbLscCvo9M8hyuWa5Q.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=1v7MZWhwXrUQ7kNvwECcokV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODM3MzE1MTMxMTM4NjYsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5e6add50ba9d6e59&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84M0ZGMzM0NzcyQzk0RUQ3QkRGMEQwNEJCNDlEN0UwRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QwQjlBQ0JFRUFFQzQxQzFCMTA3OTRBNEFCRkRBMkZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaU9OOridb9BRUCKAJDMywXQE2PXCj1wo8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=PleMBHIiGOqmvut_1Sc_QQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJXMgyIaU8Zg-L0vfuTMK7npS4rQZavs8wGni6PTOqdq3dqmIcpLIrMuR_vyifn3TtnSrIdHRXreg&_nc_enc=U1E3MsTERBKp07ma86vQoaaKqKoKjDaeYlfAj2m6W1UNwfazz4vG94xdhe72cUBgXVUjlWxHY95mQQlkMbHo1qtFodh-HY5VXtLk8q3tkJycPQHG_idpOtzlZUN9KwXzWRc0qZiMCgpyHYNL&oh=00_AQWTQbLxGepCQzT4fU4CJJa8JkkCSFvv1GkSIETiFPArpA&oe=6B18A964&bitrate=1052144&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNeRbKUVM6oTiiBCgl8kCOvkKWwkDP-OnPQ1A79L5L-Jr0eyabB_k0QpKavhuNFsUkOJ8PJjAUSQZLI13YVkW0rb_JxbLscCvo9M8hyuWa5Q.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=1v7MZWhwXrUQ7kNvwHqp3Od&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODM3MzE1MTMxMTM4NjYsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5e6add50ba9d6e59&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84M0ZGMzM0NzcyQzk0RUQ3QkRGMEQwNEJCNDlEN0UwRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QwQjlBQ0JFRUFFQzQxQzFCMTA3OTRBNEFCRkRBMkZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaU9OOridb9BRUCKAJDMywXQE2PXCj1wo8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=dhwB60kRB1owXmsZmveUQw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJtySSKSP4QR3KFclnPvThRrdU9Zq0ZaDyRDMoyemVJ5rozLMmd12FPMzGvHOdhnzdQeUlsMasN6Q&_nc_enc=U7BdHYw9G-1bvEfMshLAcbNCt8oP1MMrVBWpPnHaAgETGM6ZAm5pI5OS86LRStwARPwb4cniib6LbEzaXUCBP0xhmKhWAVVpPd8AtEUpuxUPT9tyMqXvRJSnsuNYMCim3pL2bCpdFLaztCQq&oh=00_AQVf9hnLm-IPWF2b00DyAB5CHwdVirJZUWJK5X_5Tm4TQw&oe=6B18E1A4&bitrate=1052144&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4728,7 +4760,7 @@
    "tag": false,
    "status": "CAMPAIGN_PAUSED",
    "imageUrl": "creatives/meta_52549980712374.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQML8ql7dN5JX-NVvhkD_GstnIzdgg8gprYULtjIEZJNtSMdQrlBWqrBeS9lcUS4z07IS4dPaYHSFmSDc0rcEHUQoLZdiOm2bJaleOPPIbQ1Ow.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=wbwKQwfrK-8Q7kNvwEkeXMd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDA4NTE1NTQ5OTcyOTUsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=380344e202d70de3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTYzRkQ3MzIxMEM0MzUyQUU2Q0IzNEY0QzAyMkFDNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCQTg0MDM5QUU5MDRBNzdBNkIzREJCODNDNURENDk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe0ILMy7qFBhUCKAJDMywXQE2QAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=Hf42j6Cox6cLYJTc_nY_2A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL5Fv5eLA3Ody-_mNIa-zHe2hNqvIAss12KyDZ50rahli33mlSHWAnXnE734m51oMSRsmG_EmjJnQ&_nc_enc=U7gufcJlcyOx0uNeCKHn_Et0O_5rWWK7lsIiovzc3n7pOmy7nF54-CGwPBfZ9QI2VvBnddeZWY2J8vfiPQZjnPd7L3iuvjBMCBpzJUjwuwKdikll6QFcy4i2qXU8MWQalCnKmLekwCJemSKt&oh=00_AQW0PsclBBwDkmxABiBaB6o8kH3DIfHfpRkuEE6FyhIwkA&oe=6B18ACAC&bitrate=1059608&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQML8ql7dN5JX-NVvhkD_GstnIzdgg8gprYULtjIEZJNtSMdQrlBWqrBeS9lcUS4z07IS4dPaYHSFmSDc0rcEHUQoLZdiOm2bJaleOPPIbQ1Ow.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=wbwKQwfrK-8Q7kNvwEbq0pQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDA4NTE1NTQ5OTcyOTUsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=380344e202d70de3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTYzRkQ3MzIxMEM0MzUyQUU2Q0IzNEY0QzAyMkFDNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCQTg0MDM5QUU5MDRBNzdBNkIzREJCODNDNURENDk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe0ILMy7qFBhUCKAJDMywXQE2QAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=aOP0nv6bZgoOzkuj9aRRqw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL5sJvDJ_Dty8MdOxGHSFDYoL4dJoGRF8oPYxBmf5q5W8uf_SDrDFhFDvM1t57TKGz8wI92CdulBQ&_nc_enc=U9vwlgtV30pCyO2jdNjRgxB5E-ZKlrdgl3Tt5qsCpGBL2wAcuI5B5EgB_Q4tgueB-fy2abrtMEobLhFVzOCIwX40s3c54sShGhGLqYNBgddJGmDI__7AK_Kq2ZkiZm_4pI-FlinMcr6PGwYi&oh=00_AQWq8ib-7UBjGB6P1bs7SPtQqzBacUGGzxYzM4Lmo_0kBA&oe=6B18E4EC&bitrate=1059608&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4833,7 +4865,7 @@
    "tag": false,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52549981357974.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQML8ql7dN5JX-NVvhkD_GstnIzdgg8gprYULtjIEZJNtSMdQrlBWqrBeS9lcUS4z07IS4dPaYHSFmSDc0rcEHUQoLZdiOm2bJaleOPPIbQ1Ow.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=wbwKQwfrK-8Q7kNvwEkeXMd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDA4NTE1NTQ5OTcyOTUsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=380344e202d70de3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTYzRkQ3MzIxMEM0MzUyQUU2Q0IzNEY0QzAyMkFDNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCQTg0MDM5QUU5MDRBNzdBNkIzREJCODNDNURENDk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe0ILMy7qFBhUCKAJDMywXQE2QAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=Hf42j6Cox6cLYJTc_nY_2A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL5Fv5eLA3Ody-_mNIa-zHe2hNqvIAss12KyDZ50rahli33mlSHWAnXnE734m51oMSRsmG_EmjJnQ&_nc_enc=U7gufcJlcyOx0uNeCKHn_Et0O_5rWWK7lsIiovzc3n7pOmy7nF54-CGwPBfZ9QI2VvBnddeZWY2J8vfiPQZjnPd7L3iuvjBMCBpzJUjwuwKdikll6QFcy4i2qXU8MWQalCnKmLekwCJemSKt&oh=00_AQW0PsclBBwDkmxABiBaB6o8kH3DIfHfpRkuEE6FyhIwkA&oe=6B18ACAC&bitrate=1059608&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQML8ql7dN5JX-NVvhkD_GstnIzdgg8gprYULtjIEZJNtSMdQrlBWqrBeS9lcUS4z07IS4dPaYHSFmSDc0rcEHUQoLZdiOm2bJaleOPPIbQ1Ow.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=wbwKQwfrK-8Q7kNvwEbq0pQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDA4NTE1NTQ5OTcyOTUsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=380344e202d70de3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTYzRkQ3MzIxMEM0MzUyQUU2Q0IzNEY0QzAyMkFDNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCQTg0MDM5QUU5MDRBNzdBNkIzREJCODNDNURENDk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe0ILMy7qFBhUCKAJDMywXQE2QAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=aOP0nv6bZgoOzkuj9aRRqw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL5sJvDJ_Dty8MdOxGHSFDYoL4dJoGRF8oPYxBmf5q5W8uf_SDrDFhFDvM1t57TKGz8wI92CdulBQ&_nc_enc=U9vwlgtV30pCyO2jdNjRgxB5E-ZKlrdgl3Tt5qsCpGBL2wAcuI5B5EgB_Q4tgueB-fy2abrtMEobLhFVzOCIwX40s3c54sShGhGLqYNBgddJGmDI__7AK_Kq2ZkiZm_4pI-FlinMcr6PGwYi&oh=00_AQWq8ib-7UBjGB6P1bs7SPtQqzBacUGGzxYzM4Lmo_0kBA&oe=6B18E4EC&bitrate=1059608&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -4914,7 +4946,7 @@
    "tag": false,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52549981554974.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQML8ql7dN5JX-NVvhkD_GstnIzdgg8gprYULtjIEZJNtSMdQrlBWqrBeS9lcUS4z07IS4dPaYHSFmSDc0rcEHUQoLZdiOm2bJaleOPPIbQ1Ow.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=wbwKQwfrK-8Q7kNvwEkeXMd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDA4NTE1NTQ5OTcyOTUsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=380344e202d70de3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTYzRkQ3MzIxMEM0MzUyQUU2Q0IzNEY0QzAyMkFDNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCQTg0MDM5QUU5MDRBNzdBNkIzREJCODNDNURENDk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe0ILMy7qFBhUCKAJDMywXQE2QAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=Hf42j6Cox6cLYJTc_nY_2A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL5Fv5eLA3Ody-_mNIa-zHe2hNqvIAss12KyDZ50rahli33mlSHWAnXnE734m51oMSRsmG_EmjJnQ&_nc_enc=U7gufcJlcyOx0uNeCKHn_Et0O_5rWWK7lsIiovzc3n7pOmy7nF54-CGwPBfZ9QI2VvBnddeZWY2J8vfiPQZjnPd7L3iuvjBMCBpzJUjwuwKdikll6QFcy4i2qXU8MWQalCnKmLekwCJemSKt&oh=00_AQW0PsclBBwDkmxABiBaB6o8kH3DIfHfpRkuEE6FyhIwkA&oe=6B18ACAC&bitrate=1059608&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQML8ql7dN5JX-NVvhkD_GstnIzdgg8gprYULtjIEZJNtSMdQrlBWqrBeS9lcUS4z07IS4dPaYHSFmSDc0rcEHUQoLZdiOm2bJaleOPPIbQ1Ow.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=wbwKQwfrK-8Q7kNvwEbq0pQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDA4NTE1NTQ5OTcyOTUsImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=380344e202d70de3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTYzRkQ3MzIxMEM0MzUyQUU2Q0IzNEY0QzAyMkFDNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCQTg0MDM5QUU5MDRBNzdBNkIzREJCODNDNURENDk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe0ILMy7qFBhUCKAJDMywXQE2QAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=aOP0nv6bZgoOzkuj9aRRqw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL5sJvDJ_Dty8MdOxGHSFDYoL4dJoGRF8oPYxBmf5q5W8uf_SDrDFhFDvM1t57TKGz8wI92CdulBQ&_nc_enc=U9vwlgtV30pCyO2jdNjRgxB5E-ZKlrdgl3Tt5qsCpGBL2wAcuI5B5EgB_Q4tgueB-fy2abrtMEobLhFVzOCIwX40s3c54sShGhGLqYNBgddJGmDI__7AK_Kq2ZkiZm_4pI-FlinMcr6PGwYi&oh=00_AQWq8ib-7UBjGB6P1bs7SPtQqzBacUGGzxYzM4Lmo_0kBA&oe=6B18E4EC&bitrate=1059608&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5163,7 +5195,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52554739511174.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPUw8Wxc5BpsMWVfkS5cTHyMYHbSNuY_qngMuVwL8Ph76anOsFT8MXlp65TdibZHbrE3thEV-BBPHcQroV06glJLZRvTTOJLH1jgj-4Ns0EdA.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=KrdX1htvcAsQ7kNvwHLFwOJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4OTM2ODU4OTI1OTg2Mjc1LCJhc3NldF9hZ2VfZGF5cyI6NiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d1e3ab24db1aa0b5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81N0MzRjU1NTU1MUM0QTY4QkQ3RjlEMjlFOTI5Q0M4QV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M2MjUzNDIyRTFCNzQxNEQ4RjRBMzg4QTlCNDU0RDg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGx5fT7_rmZhUCKAJDMywXQD1VP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=7HC__MRivHieHyCohi2ODA&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIRtIOBsIob6866tkLBY1QOBBOv9pgt_pQdBt-uINXj4BRzCAlSjhV_bvVWLPVgy9AfJKs2mWO-Iw&_nc_enc=U6WUF77V6aSFCICizF6TcQc-vAn0FCLyibo695YcFdwE-LRF5fEMOPwZbnIJM4QMUiQaUExtBC9vUBH96kxWpRuTjpWdY3-ZuA0z4cEACKEgo02CgwuMqERxdsN2AExGf0YzcBTw0XViLhr-&oh=00_AQUTj7zU7nrXm7unZR4FZ-gXqneu40oJ9vTSz4RA3E5Vlw&oe=6B189D96&bitrate=257587&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPUw8Wxc5BpsMWVfkS5cTHyMYHbSNuY_qngMuVwL8Ph76anOsFT8MXlp65TdibZHbrE3thEV-BBPHcQroV06glJLZRvTTOJLH1jgj-4Ns0EdA.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=KrdX1htvcAsQ7kNvwHsOxE0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4OTM2ODU4OTI1OTg2Mjc1LCJhc3NldF9hZ2VfZGF5cyI6NiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d1e3ab24db1aa0b5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81N0MzRjU1NTU1MUM0QTY4QkQ3RjlEMjlFOTI5Q0M4QV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M2MjUzNDIyRTFCNzQxNEQ4RjRBMzg4QTlCNDU0RDg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGx5fT7_rmZhUCKAJDMywXQD1VP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=OleJiVD4usNjHp4M-ss06A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJqnYSFF7jCY9b2BI7q5j9rheGBdSdi1v-QI0YwuFg-bmCE2MJ5LHkq-dlLYKbRp_c7Qztymt231Q&_nc_enc=U5juKYrBxza2y0L4MJAixfi7-iDLCDmLmk3lQTY41Lg7L-CCf_1-XR_uZCTUbLtmdTplxENr2BVH7DSj2uytSgU6HpJzBJmMV_BY3hff6n4UPHdo35kn1NkUIDZto96Hr4FU6xf0DzVfXLtQ&oh=00_AQWyqqiM9FA2gqYDTvxkuxkvC9J32aPhdmofJrT7zmNWHA&oe=6B18D5D6&bitrate=257587&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5324,16 +5356,24 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556375130374.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOLlIEYryWWYGeJFQHP_foayEb9G8e1KVIVG8XM4R2KA7gra5-Mz_qrxo-4R1T7NG54mozPYzvNqMAxhLoguzOgLd5yTC2rstex9fWYcMO3EA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=G2dhZjSFDA8Q7kNvwGRBj1F&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDczNjU3MTgzODkwOTIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=611d0ca8a4fb6f16&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQ0I0MjkxMDYwMjg0QTcyOTBDNzVCRDQ3RDM4RjM3Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGQzUyMkEzMDNFOTQxMEQ5Rjc5NTk5REZEQkI5REY0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIxcHZ2qTcAxUCKAJDMywXQExR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=MGhyarD-5XfVCy29QfXtaQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKD0eSOCtTPb7Pe35aB7-Q1-psUwMXok4BzAzKUOscXIQEEL1akTANT9c_GRnyeHkifJ1i9LLM79A&_nc_enc=Uybz8LLRHb_miIqSLOueKFX31OszDJgLwjRvZscWu41m5VxtrYhIuyfZKAmVZLeCyLIFcW2WoQ1jI_1jtJfJ71O1SM9JU_d1lMNqTBI7dVcq5JFAHDZNr7xflKXGC9I8v1ZUFCIWbu3YngcF&oh=00_AQUl5-BQmR8F4nTzx1u02TgMZ75ISdiqSJ9S0cqQSqB3tw&oe=6B189B98&bitrate=943540&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOLlIEYryWWYGeJFQHP_foayEb9G8e1KVIVG8XM4R2KA7gra5-Mz_qrxo-4R1T7NG54mozPYzvNqMAxhLoguzOgLd5yTC2rstex9fWYcMO3EA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=G2dhZjSFDA8Q7kNvwF8M64B&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDczNjU3MTgzODkwOTIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=611d0ca8a4fb6f16&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQ0I0MjkxMDYwMjg0QTcyOTBDNzVCRDQ3RDM4RjM3Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGQzUyMkEzMDNFOTQxMEQ5Rjc5NTk5REZEQkI5REY0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIxcHZ2qTcAxUCKAJDMywXQExR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=0Z_vnUkkDQPOtmcOPDYd4Q&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIeKO9ylscx907iva6WkzanH7Tknx_OaBcunfVRvVARrgXo0w-6CG07ZFHDp-SbR9iQPk5LilulAg&_nc_enc=U_4p3vxJ0JG2vY4lreYSpivA0_QdMseoEr85-iolOlJX4dScozuDmc1f9amWZpTlk58A5O0H_pAIP3uZRFGgJueP7bOatiqOeVkNypGY1o4bevv9LdHxsZZBC6yxApLAvkECCD8ydq0ve2QQ&oh=00_AQWJNZ194HbZ433FWT8GpBVn4MlCMqyObrZDj675V0PbxA&oe=6B18D3D8&bitrate=943540&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
      "date": "2026-12-04",
-     "spend": 2982,
-     "imp": 319,
+     "spend": 2991,
+     "imp": 322,
      "click": 1,
      "lpview": 1,
      "listin": 2
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 311,
+     "imp": 28,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ],
    "videoSec": 56.6
@@ -5349,7 +5389,7 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556375870574.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOLlIEYryWWYGeJFQHP_foayEb9G8e1KVIVG8XM4R2KA7gra5-Mz_qrxo-4R1T7NG54mozPYzvNqMAxhLoguzOgLd5yTC2rstex9fWYcMO3EA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=G2dhZjSFDA8Q7kNvwGRBj1F&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDczNjU3MTgzODkwOTIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=611d0ca8a4fb6f16&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQ0I0MjkxMDYwMjg0QTcyOTBDNzVCRDQ3RDM4RjM3Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGQzUyMkEzMDNFOTQxMEQ5Rjc5NTk5REZEQkI5REY0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIxcHZ2qTcAxUCKAJDMywXQExR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=YHC4SFGpp_SHPyVI8EIIYQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL7uiNX9tGNVXbsCMgCXHeK7xxAnG3EF8kADJwt3Ia6p3Skz16rzhuRO7J7gJ9Qo0s4ZhUv04kRcA&_nc_enc=U_hAaREOtwSnRysRgAQotql9dmCEUrehghBN5Q0O6dVOLw5J_KUg92_0bv8I7_6sDMf8FxzlnNcd8AuHrjoacSK5FhW-qlflQ_yCxb7wSyXYHHHvuT-N62cyhGr_ugruwHFXE31cmJ8ga6S4&oh=00_AQUFR4ZnUXYDfPEimTZfOmJYbePnmwsoiZXyBHBHRvu6WA&oe=6B189B98&bitrate=943540&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOLlIEYryWWYGeJFQHP_foayEb9G8e1KVIVG8XM4R2KA7gra5-Mz_qrxo-4R1T7NG54mozPYzvNqMAxhLoguzOgLd5yTC2rstex9fWYcMO3EA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=G2dhZjSFDA8Q7kNvwF8M64B&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDczNjU3MTgzODkwOTIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=611d0ca8a4fb6f16&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQ0I0MjkxMDYwMjg0QTcyOTBDNzVCRDQ3RDM4RjM3Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGQzUyMkEzMDNFOTQxMEQ5Rjc5NTk5REZEQkI5REY0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIxcHZ2qTcAxUCKAJDMywXQExR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=l4WGdcMPwqLgLHqRAg6gmw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLI9rPN59Oj9HNSSPTHDjaxNI5TuQG5nffaM7EHESjjFJyibBgZSvqSnrdlmMjiXb3zxXcdLmty3Q&_nc_enc=U7GQNLwcHlYaNFJXxT6BftPGNDu46Hd8IoYswJRGLdK_Esm46T68qHwP7K_35-dN7czrB0T2oFH4l3diRYvpNk0jAVAadHaHXy-rikbgspWMCaVi1pC1A6GRPPHWhcX_qAKUcUjj6d7gBeBV&oh=00_AQXcCWWcAIUy9CtOZQ9MDPV6kzBtf4cpHXxTsWjZu7MW0g&oe=6B18D3D8&bitrate=943540&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5359,6 +5399,14 @@
      "click": 2,
      "lpview": 2,
      "listin": 1
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 4,
+     "imp": 1,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ],
    "videoSec": 56.6
@@ -5374,13 +5422,21 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556375991974.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOLlIEYryWWYGeJFQHP_foayEb9G8e1KVIVG8XM4R2KA7gra5-Mz_qrxo-4R1T7NG54mozPYzvNqMAxhLoguzOgLd5yTC2rstex9fWYcMO3EA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=G2dhZjSFDA8Q7kNvwGRBj1F&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDczNjU3MTgzODkwOTIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=611d0ca8a4fb6f16&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQ0I0MjkxMDYwMjg0QTcyOTBDNzVCRDQ3RDM4RjM3Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGQzUyMkEzMDNFOTQxMEQ5Rjc5NTk5REZEQkI5REY0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIxcHZ2qTcAxUCKAJDMywXQExR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=mZIYhmS0uymEuy89N2IczQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQI72Mh3laLT3Cz6fwXwZwIS474oxReDfnqCbJ53DWix5MJnuUE5RmZXWpL2kx3JGEks5vEU-QLfuA&_nc_enc=U4Uk6BzYIzhRYHU_3SV9h4wkL16pQHPdtMW_9me7FjVuoA90eXx4S5k5qtjBbxCn5gTGnUZ0UrfYRvnH9lmij9o7lWnjw4OBc-l0K_oS_3gIUIZT-Xk0uCt9lGjvwiG_p9IoRzxhjkjUj3-4&oh=00_AQXOdSoI8IzbazEK6Qvs4kzmfLU9Kj042YFBTDWiiACezQ&oe=6B189B98&bitrate=943540&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOLlIEYryWWYGeJFQHP_foayEb9G8e1KVIVG8XM4R2KA7gra5-Mz_qrxo-4R1T7NG54mozPYzvNqMAxhLoguzOgLd5yTC2rstex9fWYcMO3EA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=G2dhZjSFDA8Q7kNvwF8M64B&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDczNjU3MTgzODkwOTIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=611d0ca8a4fb6f16&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQ0I0MjkxMDYwMjg0QTcyOTBDNzVCRDQ3RDM4RjM3Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGQzUyMkEzMDNFOTQxMEQ5Rjc5NTk5REZEQkI5REY0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIxcHZ2qTcAxUCKAJDMywXQExR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=oWfkf4LjYmekUyZ6VeWkog&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIGpxe3vC5ZoQ5HdcxvoQWQOWGfz-WFJbjEGjIOoqdlPRCHNkE6xc3e1dr4JuGzvT3R2ufqsMfGYg&_nc_enc=U3ftzFMHAiojuRR_N8aJ2GC0uugsw48qBwm2WuRxG4ggPnG-QL5dh907mv_S3dRyAdM6rT2GnDLpRrN0vk6h1zgXN_t7H3OJAzaX4mFW2FTHwPFKuG6N70x5MObn0D0Y3HBbBk71vY0x_Wop&oh=00_AQVqlfb5VykEhsPLYQseAWnfNJ82d1mxIxuXnf8syTc12Q&oe=6B18D3D8&bitrate=943540&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
      "date": "2026-12-04",
-     "spend": 262,
-     "imp": 32,
+     "spend": 282,
+     "imp": 34,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 108,
+     "imp": 14,
      "click": 0,
      "lpview": 0,
      "listin": 0
@@ -5399,7 +5455,7 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556374400774.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNsgnt_vRWS4v3XpO3Ng_BLUqsgSzkuk9HA4L72hFd02oACRRnYylWvHxhAMj2RVDI0viB4r8PuS4fCWhw4NoS--pnE_stwoPzy3gWZ6uZ85w.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=yHGlrrDzN0sQ7kNvwFjd1zZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjU0MDg3ODg0MTczMjksImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODgsIndhdGNoX3RpbWVfcyI6MTI1OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7f33c54cd5cb4cd7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENjU3QUJEMjk3QUY0MjVCQjE0NThCMEM5ODg3MDg2Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVDOTZCQ0YwMUNBNzRDNTg4MzI1MUZENTg3QzMzM0MzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbirMakgrKaBRUCKAJDMywXQFYUeuFHrhQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=_DuoA3I4ptHS1E4yM7wP4A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIr1-R9f8M4-C-krfJ22r7T22IryGIgkpBuN9ySBTwYIls9f8OkuwCL_ea99CvY5Ln_EyVm1uZVYg&_nc_enc=U5S3a0eNAZc6fuN-z3xtcGOCbs-XAIXfvYithU64-RoeBJA8ptuvzPbPv5YpfdrMkg5HixTc-VkmFAxSv9NZrIHRsLSVbq6dB6nXPZ-mGNTMfWhr2LjaI4BhNwewgtwM4OPrOq-sbLajz0og&oh=00_AQUgfQKY89eo2TY_BYT-hYWjnm_mgRJqi6czzwC31E_3Zw&oe=6B189D27&bitrate=483245&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNsgnt_vRWS4v3XpO3Ng_BLUqsgSzkuk9HA4L72hFd02oACRRnYylWvHxhAMj2RVDI0viB4r8PuS4fCWhw4NoS--pnE_stwoPzy3gWZ6uZ85w.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=yHGlrrDzN0sQ7kNvwH_kmc8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjU0MDg3ODg0MTczMjksImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7f33c54cd5cb4cd7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENjU3QUJEMjk3QUY0MjVCQjE0NThCMEM5ODg3MDg2Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVDOTZCQ0YwMUNBNzRDNTg4MzI1MUZENTg3QzMzM0MzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbirMakgrKaBRUCKAJDMywXQFYUeuFHrhQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=AhfvVrNPpxZuC8WuVLpstQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKPNT3AxpvQv13-aZuMtxhyTFcfCpBH_-vrHY4WM8IXzZDz0HXpgxOPOfrDcUgOiErsnwCtZjgXpQ&_nc_enc=U0qNtMvXGzB1cw2-iRXjKRQ-ax1GMLT_FteQV_iQ0FA1nLkmLwMGHFmA7OZJwpV9uyHmPSYa0-nbtxaDTnKJTQzcok7zjYiSg6BNoWdlXBoWPOJTqdGvfg8WLBFEwpIsqDZ475oFtspmrG_v&oh=00_AQUJofF9DTrSRwlsJO7drIm8N4Tf7SzwpwSjS6Ivzmnyaw&oe=6B18D567&bitrate=483245&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5409,6 +5465,14 @@
      "click": 3,
      "lpview": 2,
      "listin": 1
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 29,
+     "imp": 11,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ],
    "videoSec": 88.4
@@ -5424,7 +5488,7 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556375991574.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNsgnt_vRWS4v3XpO3Ng_BLUqsgSzkuk9HA4L72hFd02oACRRnYylWvHxhAMj2RVDI0viB4r8PuS4fCWhw4NoS--pnE_stwoPzy3gWZ6uZ85w.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=yHGlrrDzN0sQ7kNvwFjd1zZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjU0MDg3ODg0MTczMjksImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7f33c54cd5cb4cd7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENjU3QUJEMjk3QUY0MjVCQjE0NThCMEM5ODg3MDg2Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVDOTZCQ0YwMUNBNzRDNTg4MzI1MUZENTg3QzMzM0MzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbirMakgrKaBRUCKAJDMywXQFYUeuFHrhQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=FgwMXYbyNQ_OPhd4Xd8UBw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL-XwmulQ3qf--M1xHpzxFJSlm6Bvtf3t93tiBpD1fb7ldvXIFA0bVslaNFKn4etmHzSE4RlXNcAw&_nc_enc=UxMmF74xAcfqMqiKXgMKr4xcmmxKzou3b-9KVx_FDSXlsvxgRH4c_07vkxp0i7IFKIrJnmtBNgtJC1EcviQNo5UiO9fnRGK0amu1FLfy1aSqoS6QD3RUJmPYlt8PqRnHYhP8Lacanw6SEaA0&oh=00_AQUvTE20FqxxqO0D6XWWC8jqMrF0hKGGc6qV-zjPglqjfg&oe=6B189D27&bitrate=483245&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNsgnt_vRWS4v3XpO3Ng_BLUqsgSzkuk9HA4L72hFd02oACRRnYylWvHxhAMj2RVDI0viB4r8PuS4fCWhw4NoS--pnE_stwoPzy3gWZ6uZ85w.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=yHGlrrDzN0sQ7kNvwH_kmc8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjU0MDg3ODg0MTczMjksImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7f33c54cd5cb4cd7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENjU3QUJEMjk3QUY0MjVCQjE0NThCMEM5ODg3MDg2Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVDOTZCQ0YwMUNBNzRDNTg4MzI1MUZENTg3QzMzM0MzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbirMakgrKaBRUCKAJDMywXQFYUeuFHrhQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=tKPfABoNZadlTg6NPzy49A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQI0Bn3F36ulqUtfh8u3FMhOgczjyiTyiWma7M3-yjqIuJ47IBcuFm9gwZghjuUv1v4RgooriAnJ4Q&_nc_enc=U5cbb63rJek0Eu-x-zW4x3rK7-zctugV5G-u5FwxLM364nZjunyLLchro5FD1vQH41K66XS94oE1fpOjQw_i0VRjvWo-1W_urtq8UJ3ONatRKr-tw0DMKVMvdfIGojHCT0GbQ14so7ShsxWh&oh=00_AQX_ZosNumo5Dn3im6XpXbjCty0aXXgQed7MdVQbIqrJzg&oe=6B18D567&bitrate=483245&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5433,6 +5497,39 @@
      "imp": 80,
      "click": 2,
      "lpview": 2,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 47,
+     "imp": 5,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
+    }
+   ],
+   "videoSec": 88.4
+  },
+  {
+   "id": "52556375870174",
+   "name": "20261203_実績者インタビュー動画広告_デザイナー版_v3_採用",
+   "adset": "デザジュク生類似_20261204",
+   "account": "Harukaze_デザジュク_005",
+   "format": "動画",
+   "campaignId": "52556374072174",
+   "lpId": "kAg1IpA2jVEc",
+   "tag": false,
+   "status": "ACTIVE",
+   "imageUrl": "creatives/meta_52556375870174.jpg",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNsgnt_vRWS4v3XpO3Ng_BLUqsgSzkuk9HA4L72hFd02oACRRnYylWvHxhAMj2RVDI0viB4r8PuS4fCWhw4NoS--pnE_stwoPzy3gWZ6uZ85w.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=yHGlrrDzN0sQ7kNvwH_kmc8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjU0MDg3ODg0MTczMjksImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7f33c54cd5cb4cd7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENjU3QUJEMjk3QUY0MjVCQjE0NThCMEM5ODg3MDg2Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVDOTZCQ0YwMUNBNzRDNTg4MzI1MUZENTg3QzMzM0MzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbirMakgrKaBRUCKAJDMywXQFYUeuFHrhQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=4pL-VmHwQpsWK0OBrkul2Q&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQIlcki4Hmgf2GEyp-Jx9IHqVGN-mmOkYVZBNoEKJMcapOP8FDvfZ5O78pdQgJA4PWo-oZRIfI-NCQ&_nc_enc=U9pDtSm37FD5V99m_EZf1vK0WfBX8urgn0QhSbOvZIMExSAE0lfEBTqB6BaJG_RDrqA2qMXvtyLRcw6jTHp7Ein87TvS-gJVe94nQOBpRHmdlXDsWj5xE7MAEIP5i0kMyusCxli57YtZWcYj&oh=00_AQX41Aj0M_nRdV7pCOKulSCUql7fwm3MH5Pkp6nvsawkyw&oe=6B18D567&bitrate=483245&tag=dash_h264-basic-gen2_720p",
+   "copy": "",
+   "daily": [
+    {
+     "date": "2026-12-05",
+     "spend": 360,
+     "imp": 34,
+     "click": 1,
+     "lpview": 1,
      "listin": 0
     }
    ],
@@ -5449,7 +5546,7 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556374594174.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOCERd9lnxo0i9QP5mLAESNV59OTbAy2iS-r_9VPkFqZf5MXU8IL0_9VwPqmt5xGPsCcQQKcaTvHM0If2GnBv_xxPBHvNHsdc8_VogO4kg2oA.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=6zAGbZmLSRsQ7kNvwH64LgY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzOTU0OTY2MTExOTMwMTMsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=afdf226b9500dd53&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTg1NTA0MkYyRTc0MjcyOEZCMkM4M0E4REVFOEU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0EyMTU5MzM3QjlBNDRBMEZBNDIxMTc3MDc0MkNCNkQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqgpHJoKzBCBUCKAJDMywXQFVeuFHrhR8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=nUjAqzbRiDDYTawdeyFhyg&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKf2xqQnCWdxRw8ZXQxRUrvDYva1iwSfG2YvzGwuwjm3hXa7Up5u_j9uRPAsAFMLcQjLmO_dLIZHg&_nc_enc=U2TcTHV2L7Th-ySutqmuwFgphRvGdi63FZW7Od9dq85GBRZZa50NjiqjmKxTUHzv2cmQLoU7avtfscL3McIlNU8x6c0l_Ys0rmONsdm-G2Esg2dxl-1bLo_JF8YG5AVHigPzQsO2EsJdcwQm&oh=00_AQUqN89SJoJFC-ZyP2V2PEN_zZVR6SePG46pjMmM_KuIBg&oe=6B1894FE&bitrate=568733&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOCERd9lnxo0i9QP5mLAESNV59OTbAy2iS-r_9VPkFqZf5MXU8IL0_9VwPqmt5xGPsCcQQKcaTvHM0If2GnBv_xxPBHvNHsdc8_VogO4kg2oA.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=6zAGbZmLSRsQ7kNvwGnXOYU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzOTU0OTY2MTExOTMwMTMsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=afdf226b9500dd53&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTg1NTA0MkYyRTc0MjcyOEZCMkM4M0E4REVFOEU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0EyMTU5MzM3QjlBNDRBMEZBNDIxMTc3MDc0MkNCNkQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqgpHJoKzBCBUCKAJDMywXQFVeuFHrhR8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=OQwIqe2VWEAF8vMnX500kQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJSUe3lpOQmmwlGO0BJrchkhFmj_VRnt5SiOEro5dmvRpDEx2TsyiolgBy2WS39U9I9IyMhXMlYWg&_nc_enc=UzVMFg-GShcAyqbcEO8RU7VcCQ57DzxGiKJKZ1wvzA7ars4s9pXiAm0c95Q6jj9mwDyMO-IBLq1rmsB2ySnuFwX_V4rNOw7FGhqJtxxeVjeSpfrSdb2UWsErTYvpgNiRGb4VW3mh0o7BX0Y3&oh=00_AQWzaBYX_-5z4nQVQrI7RHfIUm9GeoR-ZkAT8DmMuHoOkg&oe=6B18CD3E&bitrate=568733&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5457,7 +5554,15 @@
      "spend": 2209,
      "imp": 169,
      "click": 3,
-     "lpview": 2,
+     "lpview": 3,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 11,
+     "imp": 3,
+     "click": 0,
+     "lpview": 0,
      "listin": 0
     }
    ],
@@ -5474,7 +5579,7 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556375870374.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOCERd9lnxo0i9QP5mLAESNV59OTbAy2iS-r_9VPkFqZf5MXU8IL0_9VwPqmt5xGPsCcQQKcaTvHM0If2GnBv_xxPBHvNHsdc8_VogO4kg2oA.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=6zAGbZmLSRsQ7kNvwH64LgY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzOTU0OTY2MTExOTMwMTMsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=afdf226b9500dd53&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTg1NTA0MkYyRTc0MjcyOEZCMkM4M0E4REVFOEU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0EyMTU5MzM3QjlBNDRBMEZBNDIxMTc3MDc0MkNCNkQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqgpHJoKzBCBUCKAJDMywXQFVeuFHrhR8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=XS8FhMCCTrDPYBdUJmn5OQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJoZJhnwlwmNATMKnbpfaeQoyMyfcrMVAGVXXw9-bAg6G87htnrg2C8GgDKIqNrIjpPxnlEl9vrKg&_nc_enc=U61xOCAQjdHAc8IPwZW_-5t0enWEmQdCihrUqENo18TqJR0ODKg-pWRLrYs9NhA2Xi6sGzbcfdaDGjX9__RZrPneImyzMSrc3mpSByuj8G_yOu9EdI_jY-Cmo445M6o4kBHfa6Pg3ojrXubc&oh=00_AQUrYNn-p6E72BQzo_5t8iaYJVCXVEhkteS5TsBnU3idfw&oe=6B1894FE&bitrate=568733&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOCERd9lnxo0i9QP5mLAESNV59OTbAy2iS-r_9VPkFqZf5MXU8IL0_9VwPqmt5xGPsCcQQKcaTvHM0If2GnBv_xxPBHvNHsdc8_VogO4kg2oA.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=6zAGbZmLSRsQ7kNvwGnXOYU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzOTU0OTY2MTExOTMwMTMsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=afdf226b9500dd53&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTg1NTA0MkYyRTc0MjcyOEZCMkM4M0E4REVFOEU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0EyMTU5MzM3QjlBNDRBMEZBNDIxMTc3MDc0MkNCNkQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqgpHJoKzBCBUCKAJDMywXQFVeuFHrhR8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=EoBQJQlYF3uNcZ2aF3Fb7g&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQK2uzC3I_Wq_obcR71-dBZ7Wqn8WTq48_3xzJpubvhW9hfH5uFI1rEeuZhM9SfVe1u9weRlLLSmaw&_nc_enc=U4v6OSSYVwYJGS8pizU4KYYTilYMEAbc2oUx7eDp-qjfZQAozKViiJHknWngH9mE5uvFSyZYCLgfNwpCKWfs5wx0ZNjUn_NwY4ItrVIrwPEG8JQTGtkuWpM5jq5jSv3TGURKAz6ByvuWhg_K&oh=00_AQVGuFRInRTQDoWbZ003PZExLBUtkfZ6LHVmdCyzc0bzpg&oe=6B18CD3E&bitrate=568733&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5483,6 +5588,14 @@
      "imp": 121,
      "click": 4,
      "lpview": 4,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 116,
+     "imp": 17,
+     "click": 0,
+     "lpview": 0,
      "listin": 0
     }
    ],
@@ -5499,7 +5612,7 @@
    "tag": false,
    "status": "ACTIVE",
    "imageUrl": "creatives/meta_52556375991774.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOCERd9lnxo0i9QP5mLAESNV59OTbAy2iS-r_9VPkFqZf5MXU8IL0_9VwPqmt5xGPsCcQQKcaTvHM0If2GnBv_xxPBHvNHsdc8_VogO4kg2oA.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=6zAGbZmLSRsQ7kNvwH64LgY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzOTU0OTY2MTExOTMwMTMsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=afdf226b9500dd53&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTg1NTA0MkYyRTc0MjcyOEZCMkM4M0E4REVFOEU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0EyMTU5MzM3QjlBNDRBMEZBNDIxMTc3MDc0MkNCNkQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqgpHJoKzBCBUCKAJDMywXQFVeuFHrhR8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=9lNP1e9_b5nQ7TKvTZeegg&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQI_p1WyDNkGOQlx01k0O-A2YPFT2emHl0cN_pLseJBLGWLGKbqVZGzbXRGTJVFoP0urO5oNdHqTZQ&_nc_enc=U8jKcGjgEI_uPBaOXbOdyblIJ4y9PXqAFG9ixcJptRGiQEeVWp8QxTyDoosqG3nAv0zzmfKhtocAJUhvxRSUNehTUujOWSn0c8B1XlXKidPPb2DbXvg1coJyDN4WU8-m2octtTL6Q6c2k2Pa&oh=00_AQV6xx7ckpomyrW4DVReGowi7gjgE11whvI_bUe8R1fvgg&oe=6B1894FE&bitrate=568733&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOCERd9lnxo0i9QP5mLAESNV59OTbAy2iS-r_9VPkFqZf5MXU8IL0_9VwPqmt5xGPsCcQQKcaTvHM0If2GnBv_xxPBHvNHsdc8_VogO4kg2oA.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=6zAGbZmLSRsQ7kNvwGnXOYU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzOTU0OTY2MTExOTMwMTMsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=afdf226b9500dd53&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTg1NTA0MkYyRTc0MjcyOEZCMkM4M0E4REVFOEU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0EyMTU5MzM3QjlBNDRBMEZBNDIxMTc3MDc0MkNCNkQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqgpHJoKzBCBUCKAJDMywXQFVeuFHrhR8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=uiw1AWAdczdzIht-GzxwCA&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJGrGhkFwk3p_BBeOFTVTmg3d3S23xlvm4l5h9Pq4li2vuUZYyVbWtSuv2UWzsARjxyimqUQPWocA&_nc_enc=UyERkkEVWg-5KmKDensAh4K7x17sBmnlXC8H2Cf9ibSZXTYfAMvGYWWv32z4ruzFr1pRU1zwYrw4TkQdtdiHdxS5uyNR8L0YphtrZEIHjeXeiZXaOF09_Il8VDHrOEm2mGzWclc8Q8nNy6Cc&oh=00_AQUvX7voo6Z1NP9DCe7TzKNa33-fJvkQXl6x4SRg7ApVgw&oe=6B18CD3E&bitrate=568733&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -5507,6 +5620,14 @@
      "spend": 310,
      "imp": 45,
      "click": 0,
+     "lpview": 0,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 38,
+     "imp": 4,
+     "click": 1,
      "lpview": 0,
      "listin": 0
     }
@@ -5582,6 +5703,14 @@
      "click": 12,
      "lpview": 9,
      "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 669,
+     "imp": 83,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ]
   },
@@ -5601,16 +5730,16 @@
    "daily": [
     {
      "date": "2026-12-04",
-     "spend": 3759,
-     "imp": 479,
+     "spend": 3762,
+     "imp": 480,
      "click": 10,
-     "lpview": 8,
-     "listin": 0
+     "lpview": 9,
+     "listin": 1
     },
     {
      "date": "2026-12-05",
-     "spend": 51,
-     "imp": 10,
+     "spend": 654,
+     "imp": 102,
      "click": 0,
      "lpview": 0,
      "listin": 0
@@ -5633,18 +5762,18 @@
    "daily": [
     {
      "date": "2026-12-04",
-     "spend": 4231,
-     "imp": 605,
+     "spend": 4260,
+     "imp": 609,
      "click": 15,
-     "lpview": 11,
+     "lpview": 13,
      "listin": 1
     },
     {
      "date": "2026-12-05",
-     "spend": 79,
-     "imp": 14,
-     "click": 0,
-     "lpview": 0,
+     "spend": 1601,
+     "imp": 241,
+     "click": 12,
+     "lpview": 8,
      "listin": 0
     }
    ]
@@ -5670,6 +5799,14 @@
      "click": 3,
      "lpview": 3,
      "listin": 1
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 30,
+     "imp": 5,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ]
   },
@@ -5694,6 +5831,14 @@
      "click": 2,
      "lpview": 2,
      "listin": 1
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 93,
+     "imp": 2,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ]
   },
@@ -5713,10 +5858,18 @@
    "daily": [
     {
      "date": "2026-12-04",
-     "spend": 2836,
-     "imp": 278,
+     "spend": 2852,
+     "imp": 280,
      "click": 1,
      "lpview": 1,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 28,
+     "imp": 4,
+     "click": 0,
+     "lpview": 0,
      "listin": 0
     }
    ]
@@ -6452,7 +6605,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52554739621974.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOvguIjgg4PrKcrn_PAK6R0SukvIx0xp2v0p982LSJUqXLCfgqPw5XGL_GS4h95UH4yIIeNEljRXQlnbwHDJmhSWehs3MJPsFkBpC8IMmD2tQ.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=gwTpnuwPp5AQ7kNvwHnfg1y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTQ3MDY2MzAyNzQwMTgsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7548437cab54919d&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC9BMkRDOTk5NTREMjc0MjIzQkI4OTU2MjYyOTEwQzZGOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEr6Po4oyNBBUCKAJDMywXQCgAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=Y8_249uekhgZyi-GSp9SEg&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLju03jc1POcP_g3jC5Zb7p0R3ThSCiUQ0-YcWBxKAYsT6RowDsGEjYhp0TZyVlCZ3GPYd2W-g5ig&_nc_enc=UwuSdUJFmqEHtmTIJEYzpU3E9e4mf-CyjwtzZn3eDRiRCsBcgn0BFAohPB3JeC8oLkXVKyBypHVw8UXq7DlEDto2qTaR23uw42RKgeqyeyVsWqFfmdp9akQsKCCm7EgDzr8LiuNyXSX-upW1&oh=00_AQV4NPNSwC86ZavfE6FNTVPZhs8OXx13IzRHD1sIIjrmkQ&oe=6B18C781&bitrate=0&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOvguIjgg4PrKcrn_PAK6R0SukvIx0xp2v0p982LSJUqXLCfgqPw5XGL_GS4h95UH4yIIeNEljRXQlnbwHDJmhSWehs3MJPsFkBpC8IMmD2tQ.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=gwTpnuwPp5AQ7kNvwFkXMVZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTQ3MDY2MzAyNzQwMTgsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7548437cab54919d&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC9BMkRDOTk5NTREMjc0MjIzQkI4OTU2MjYyOTEwQzZGOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEr6Po4oyNBBUCKAJDMywXQCgAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=cCVHoBqWsWV5_7EgPOySBQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQK1Nx63mpLJDq-p_jon97_89ddX8SErfHrqSgL9E_stKaDEfwU7yL6S9ARAO1v3G4JaAcX3g2ssNw&_nc_enc=UxfUwEQvOffV4RszHMSFBs2XmxbP01xAzxpK7NuNHSBApupN_w_Bl_ooN0OcumTGvMtb9dlzCydfXRYlbiEB9SZBIpdREJqIZn3VQBIt3H-GjQvmljYJ_t8hBa0U7OClodEi92aXKAW8s8XR&oh=00_AQUJzOiAIijkcAx-gn8qrD8Y-tbI2exDP_CA4YMs3RpedQ&oe=6B18C781&bitrate=0&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -6493,7 +6646,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52554739680574.jpg",
-   "videoUrl": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPNOYvoFPMwKhSb3brTUJBp-PskzgmLmhk_3rmGzSyvMllgjC7Tk1El1waKXKbY0hO_knze89W5f3bttWpRKshwe2ycLmPl0sSUZo1GMuAGOQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=RgUfZk7dZGAQ7kNvwF4R5rN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5MTM5MTczMzI5Mjc1MDEsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=284a06f701437906&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC83NzY0MEJBM0MxNzk0N0Q3OThDNTI0QTdFMTgzMkQwNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa0JGs06zmBhUCKAJDMywXQCgAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=gHQ9072wwfErHwKXhG-0fw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKc6aY3V0zrdejSBXU8y2nbmsjPIQ6AjsLHP1f8FflF40AmqF0aHVA4Tv2RfBOHnlPWSmlbNRH-gw&_nc_enc=U5dfcIh7qeTd45T5MpVARPCQBj5r66vGYpJo5CuLnMqePCPPxG_QQVmyyekd_Vc7LOVGRPxaSfO6cLsdhxyB9LYXOZRKLR3grEB0kOd5rBAuOVO1NMUdjdzceYzqSnYYYPbbLQc5uu5de8By&oh=00_AQXOnRVhiE85YLC1PSxfVYTq1CKgC6gBgAkvxX2mD_O53Q&oe=6B189493&bitrate=0&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPNOYvoFPMwKhSb3brTUJBp-PskzgmLmhk_3rmGzSyvMllgjC7Tk1El1waKXKbY0hO_knze89W5f3bttWpRKshwe2ycLmPl0sSUZo1GMuAGOQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=RgUfZk7dZGAQ7kNvwEg7SHs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzIuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5MTM5MTczMzI5Mjc1MDEsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=284a06f701437906&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC83NzY0MEJBM0MxNzk0N0Q3OThDNTI0QTdFMTgzMkQwNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa0JGs06zmBhUCKAJDMiwXQCgAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=3DiLl50SasdKGYz8yt-H_A&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKc2g0fXULCSEd_e356OZzlxHKIoF5f2IZVoFlnMG3wfJdtUFsO3RHim5HaNl4s0fdLb0jMTSN6sQ&_nc_enc=U9roSGPRoqQb5Y7OHpJUKzbGsu9OqQUsYYgSeIlWMpKdNy9mFXhxJUOwIgP46s_BMJNZZzpOPyRsQhnt6rsGLhLBhcuOrO_3_Wp-4x4r0W_lBs_sQMB29KN0S7TNGk6pCgwfy9gtjiCQNHgk&oh=00_AQUnLHiL1DhcM5eGgyWeJBw8VhvTJAjqmt5VY7FvPBM-tA&oe=6B18CCD3&bitrate=0&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -6534,7 +6687,7 @@
    "tag": true,
    "status": "PAUSED",
    "imageUrl": "creatives/meta_52554739766174.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMJ9ZvCbJovVg5Mxnq9_d-IxfUxdXFWMZF-b6AU2gxDQoyPinGdj4DH7GYu81lwhAZEdShVAXeVnIeaB6gZsVpyuwUgcRmsWmq8IuxA6zQIIQ.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=GuqxDurr0qQQ7kNvwHVfICO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxODMzMjc3MDg5MjY1NjksImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d259a4f9b0b905a6&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC85MEI5MTI3RDg1M0Y0MDZEODVCODc2RkEwRjNGRkU0Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSyaaIs-7gBxUCKAJDMywXQCgAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=Pmq9LXnf6XxIBlAaC0T-YA&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLGbkt8tccOr2iDQ9JqtPyCrYkrgszF0S5osRMsSFe-5NFP9ifAWChLsWIsPkA1T99wPSmsTW_06w&_nc_enc=UxL_9k1RGWCuJc-P4Kmf8Ie-84oxXIja06Xcx6BtzWOZCN6kApQGP-rpEkgELnNEJt5xSXvfN47wzSLn1zFcjPoOTBFoz4ZMEElW4ylGTbuNa6Ya9QG25nbfWp7I20bjzP8cCCmZpjNLdAhI&oh=00_AQUxrc4x0h-CcBtKmENbdKyTVvDH_KSOmWfuxzEwfeSceg&oe=6B18BCB3&bitrate=0&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMJ9ZvCbJovVg5Mxnq9_d-IxfUxdXFWMZF-b6AU2gxDQoyPinGdj4DH7GYu81lwhAZEdShVAXeVnIeaB6gZsVpyuwUgcRmsWmq8IuxA6zQIIQ.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=GuqxDurr0qQQ7kNvwG-k4f0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxODMzMjc3MDg5MjY1NjksImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d259a4f9b0b905a6&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC85MEI5MTI3RDg1M0Y0MDZEODVCODc2RkEwRjNGRkU0Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSyaaIs-7gBxUCKAJDMywXQCgAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=LNScBj4YzVSLLmjYkRUfyw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJMvJMAyzyxEe0kl5idun64N8G6ui3xpU6oPgNi3P6DLyoBmwTFFuY5TXapHe3iDi4leaG-JH4x6w&_nc_enc=U1LFCFj-wHdltI8US7S4oHlYpFXgmFwSW5i97YUygpZzvMKEjvCyKzoJ9e8uS6enpea93fowxFK0xrqQHTi67K9jAOvZvG7hklw3IBkcBGhcRWBOD59cRQEXEFaU_CoPTV8Px77qlLMHYr5_&oh=00_AQWE1qA1_d22YAyJlt6OAYpSWC3Cb2bWItNv7AtaZa0Mnw&oe=6B18BCB3&bitrate=0&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -6575,7 +6728,7 @@
    "tag": false,
    "status": "CAMPAIGN_PAUSED",
    "imageUrl": "creatives/meta_52538370658374.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW2eX6az--zPUs6Ar7Ej33eeqOdxct1Azb4_58dSbhvPWIeKfRwYgFpsL24hwpdcFJ838pPMPSqyouwXHFNi0kxgRbYFguD-lTqwACt3c30Q.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=msFPL4q-5pMQ7kNvwGu6NQB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MzU4MDMxNjQ5MDY3NDksImFzc2V0X2FnZV9kYXlzIjo2OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b61477ab20e85cbc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNDQxMEQ5NzJCQjdENUJEMDc1N0RDNjQ2OTM5M0M5RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNEMkM5RTc2NTE5NDQ4QjBCNjM1QjFCQkU4N0MxNzA2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb604ipo_DnBRUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=Xfg0n1-EDlF897uZVCQ_rw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJxYOG9bnEBPllHVngHgbB4_WSlNzD_iSTZze3VO_Po5UXl95o3M2A79bZqGs5_q9C7VdmtffmjOQ&_nc_enc=Ux-DAPKwi2gXzhGQud9W6jEoEQhxlcxs6r2gB0aznDsbSAyFWaFGrqrgeAsziBGytOYS1yaePBLoBY6XyzebDyNy62qyveBhCaIacVXC1QhZbhp5ITfUz3vCwXO_TjfxfffU335coBYS2Vl2&oh=00_AQV1BQEnnDNMhAiPqZ_qwrl_n4sMhqsF2WcFQYGvYcDHNg&oe=6B18B5F1&bitrate=940647&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW2eX6az--zPUs6Ar7Ej33eeqOdxct1Azb4_58dSbhvPWIeKfRwYgFpsL24hwpdcFJ838pPMPSqyouwXHFNi0kxgRbYFguD-lTqwACt3c30Q.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=msFPL4q-5pMQ7kNvwGwbtle&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MzU4MDMxNjQ5MDY3NDksImFzc2V0X2FnZV9kYXlzIjo2OSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b61477ab20e85cbc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNDQxMEQ5NzJCQjdENUJEMDc1N0RDNjQ2OTM5M0M5RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNEMkM5RTc2NTE5NDQ4QjBCNjM1QjFCQkU4N0MxNzA2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb604ipo_DnBRUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=yplUCDsJgsxhOjbiTgI_Gw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKPuQaS_EtQBZVYPJ1CBRIyn6iV22CWwz-lis5mHkUmtPuu0COSLy-YeTJuZggrlhGDhYc4qCYdKg&_nc_enc=U-fSI0lzbm9j0CwCd6dVc3h8795aUfMkOshUhMlM7-R1YuSciDmyjiGbYMHYk1auphpX8__XaNDy7NUmWSfu5z8IQ4vB0exFYsXHniFAO0ewmd8YAdnE2ZKz0O_B8fKw6A7i1hIKxlvWrfmn&oh=00_AQVqpYP30bTRISpB4TXWZN2RFy-5tSdmbjvvfFiESLbdXg&oe=6B18EE31&bitrate=940647&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -6600,7 +6753,7 @@
    "tag": false,
    "status": "CAMPAIGN_PAUSED",
    "imageUrl": "creatives/meta_52538371128574.jpg",
-   "videoUrl": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW2eX6az--zPUs6Ar7Ej33eeqOdxct1Azb4_58dSbhvPWIeKfRwYgFpsL24hwpdcFJ838pPMPSqyouwXHFNi0kxgRbYFguD-lTqwACt3c30Q.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=msFPL4q-5pMQ7kNvwGu6NQB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MzU4MDMxNjQ5MDY3NDksImFzc2V0X2FnZV9kYXlzIjo2OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b61477ab20e85cbc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNDQxMEQ5NzJCQjdENUJEMDc1N0RDNjQ2OTM5M0M5RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNEMkM5RTc2NTE5NDQ4QjBCNjM1QjFCQkU4N0MxNzA2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb604ipo_DnBRUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=Xfg0n1-EDlF897uZVCQ_rw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQJxYOG9bnEBPllHVngHgbB4_WSlNzD_iSTZze3VO_Po5UXl95o3M2A79bZqGs5_q9C7VdmtffmjOQ&_nc_enc=Ux-DAPKwi2gXzhGQud9W6jEoEQhxlcxs6r2gB0aznDsbSAyFWaFGrqrgeAsziBGytOYS1yaePBLoBY6XyzebDyNy62qyveBhCaIacVXC1QhZbhp5ITfUz3vCwXO_TjfxfffU335coBYS2Vl2&oh=00_AQV1BQEnnDNMhAiPqZ_qwrl_n4sMhqsF2WcFQYGvYcDHNg&oe=6B18B5F1&bitrate=940647&tag=dash_h264-basic-gen2_720p",
+   "videoUrl": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW2eX6az--zPUs6Ar7Ej33eeqOdxct1Azb4_58dSbhvPWIeKfRwYgFpsL24hwpdcFJ838pPMPSqyouwXHFNi0kxgRbYFguD-lTqwACt3c30Q.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=msFPL4q-5pMQ7kNvwGwbtle&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MzU4MDMxNjQ5MDY3NDksImFzc2V0X2FnZV9kYXlzIjo2OSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b61477ab20e85cbc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNDQxMEQ5NzJCQjdENUJEMDc1N0RDNjQ2OTM5M0M5RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNEMkM5RTc2NTE5NDQ4QjBCNjM1QjFCQkU4N0MxNzA2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb604ipo_DnBRUCKAJDMywXQFBTEm6XjVAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZbaeAQA&_nc_gid=yplUCDsJgsxhOjbiTgI_Gw&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKPuQaS_EtQBZVYPJ1CBRIyn6iV22CWwz-lis5mHkUmtPuu0COSLy-YeTJuZggrlhGDhYc4qCYdKg&_nc_enc=U-fSI0lzbm9j0CwCd6dVc3h8795aUfMkOshUhMlM7-R1YuSciDmyjiGbYMHYk1auphpX8__XaNDy7NUmWSfu5z8IQ4vB0exFYsXHniFAO0ewmd8YAdnE2ZKz0O_B8fKw6A7i1hIKxlvWrfmn&oh=00_AQVqpYP30bTRISpB4TXWZN2RFy-5tSdmbjvvfFiESLbdXg&oe=6B18EE31&bitrate=940647&tag=dash_h264-basic-gen2_720p",
    "copy": "",
    "daily": [
     {
@@ -6654,19 +6807,19 @@
     },
     {
      "date": "2026-12-04",
-     "spend": 4999,
-     "imp": 4502,
+     "spend": 5009,
+     "imp": 4508,
      "click": 217,
      "lpview": 189,
      "listin": 1
     },
     {
      "date": "2026-12-05",
-     "spend": 86,
-     "imp": 78,
-     "click": 0,
-     "lpview": 0,
-     "listin": 0
+     "spend": 1075,
+     "imp": 950,
+     "click": 42,
+     "lpview": 37,
+     "listin": 1
     }
    ]
   },
@@ -6715,6 +6868,14 @@
      "click": 1,
      "lpview": 1,
      "listin": 1
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 0,
+     "imp": 1,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ]
   },
@@ -6763,6 +6924,14 @@
      "click": 2,
      "lpview": 1,
      "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 1,
+     "imp": 3,
+     "click": 0,
+     "lpview": 0,
+     "listin": 0
     }
    ]
   },
@@ -6806,18 +6975,18 @@
     },
     {
      "date": "2026-12-04",
-     "spend": 16989,
-     "imp": 12656,
-     "click": 586,
+     "spend": 16996,
+     "imp": 12663,
+     "click": 587,
      "lpview": 520,
-     "listin": 4
+     "listin": 5
     },
     {
      "date": "2026-12-05",
-     "spend": 202,
-     "imp": 125,
-     "click": 3,
-     "lpview": 6,
+     "spend": 1797,
+     "imp": 1234,
+     "click": 76,
+     "lpview": 75,
      "listin": 0
     }
    ]
@@ -6915,6 +7084,14 @@
      "click": 18,
      "lpview": 16,
      "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 26,
+     "imp": 19,
+     "click": 2,
+     "lpview": 1,
+     "listin": 0
     }
    ]
   },
@@ -6958,18 +7135,18 @@
     },
     {
      "date": "2026-12-04",
-     "spend": 2109,
-     "imp": 1891,
+     "spend": 2111,
+     "imp": 1894,
      "click": 85,
      "lpview": 80,
      "listin": 0
     },
     {
      "date": "2026-12-05",
-     "spend": 30,
-     "imp": 30,
-     "click": 1,
-     "lpview": 1,
+     "spend": 456,
+     "imp": 406,
+     "click": 19,
+     "lpview": 15,
      "listin": 0
     }
    ]
@@ -7017,6 +7194,14 @@
      "spend": 51,
      "imp": 224,
      "click": 1,
+     "lpview": 0,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 9,
+     "imp": 26,
+     "click": 0,
      "lpview": 0,
      "listin": 0
     }
@@ -7070,8 +7255,8 @@
     },
     {
      "date": "2026-12-05",
-     "spend": 0,
-     "imp": 5,
+     "spend": 9,
+     "imp": 33,
      "click": 0,
      "lpview": 0,
      "listin": 0
@@ -7118,10 +7303,18 @@
     },
     {
      "date": "2026-12-04",
-     "spend": 1818,
-     "imp": 2246,
+     "spend": 1819,
+     "imp": 2247,
      "click": 24,
-     "lpview": 21,
+     "lpview": 22,
+     "listin": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spend": 281,
+     "imp": 350,
+     "click": 7,
+     "lpview": 8,
      "listin": 0
     }
    ]
