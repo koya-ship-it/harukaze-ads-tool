@@ -746,10 +746,12 @@ function viewDash() {
   /* 予約数＝マーケツールから持ってきた「広告からの予約」（今見ている期間）。数字が無い導線は null */
   const pj = S.proj ? P() : null, mk = (MKT.items || []).filter(i => !pj || pj.campaignIds.includes(i.campaignId));
   const wset = new Set(AD_DATA.creatives[0].daily.slice(...win()).map(d => +d.date)), dayN = v => { const [y, m, x] = String(v).split('-').map(Number); return +new Date(y, m - 1, x); };
-  const rsv = mk.length ? mk.reduce((t, i) => t + (i.daily || []).reduce((a, r) => a + (wset.has(dayN(r.date)) ? +r.ad || 0 : 0), 0), 0) : null;
+  const rsvM = mk.length ? mk.reduce((t, i) => t + (i.daily || []).reduce((a, r) => a + (wset.has(dayN(r.date)) ? +r.ad || 0 : 0), 0), 0) : null;
   const ls = (LST.items || []).filter(i => !pj || pj.campaignIds.includes(i.campaignId));
   const lsN = ls.length ? ls.reduce((t, i) => t + (i.daily || []).reduce((x, r) => x + (wset.has(dayN(r.date)) ? +r.n || 0 : 0), 0), 0) : null;
   const lsTap = ls.some(i => i.reserveTap != null) ? ls.reduce((t, i) => t + (+i.reserveTap || 0), 0) : null;
+  /* マーケツールの予約数が無い導線は、Lステップで予約ボタンを押した人数（累計）を予約数として使う */
+  const viaL = rsvM === null && lsTap !== null, rsv = viaL ? lsTap : rsvM;
   const lsAt = LST.updatedAt ? (d => `${d.getMonth() + 1}/${d.getDate()} ${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`)(new Date(LST.updatedAt)) : '';
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
@@ -759,8 +761,8 @@ function viewDash() {
       <div class="s"><span>${un ? 'Metaで登録をほぼ計測できていません（参考値）' : `${last.getMonth() + 1}月の合計 <b class="num">${int(month)}</b>${hasG ? ` / 目標 ${int(AD_DATA.monthlyGoal)}件` : '件'}`}</span></div>
       ${lsN === null ? '' : `<div class="s"><span>LINEの実際の登録（Lステップ） <b class="num">${int(lsN)}</b>件 ・ ${esc(lsAt)} に確認</span></div>`}</div>
     <div class="card kpi hero"><div class="l">予約数（${perLbl()}・広告から）</div><div class="v">${rsv === null ? '—' : int(rsv)}<small>${rsv === null ? '' : '人'}</small></div>
-      <div class="s"><span>${rsv === null ? 'マーケツールの数字がまだ入っていません' : `${esc(MKT.source || 'マーケツール')} ・ ${esc(MKT.asOf || '')}時点`}</span></div>
-      ${lsTap === null ? '' : `<div class="s"><span>LINEで予約ボタンを押した人（Lステップ・累計） <b class="num">${int(lsTap)}</b>人 ・ ${esc(lsAt)} に確認</span></div>`}</div>
+      <div class="s"><span>${viaL ? `Lステップで予約ボタンを押した人（配信開始からの累計） ・ ${esc(lsAt)} に確認` : rsv === null ? 'マーケツールの数字がまだ入っていません' : `${esc(MKT.source || 'マーケツール')} ・ ${esc(MKT.asOf || '')}時点`}</span></div>
+      ${lsTap === null || viaL ? '' : `<div class="s"><span>LINEで予約ボタンを押した人（Lステップ・累計） <b class="num">${int(lsTap)}</b>人 ・ ${esc(lsAt)} に確認</span></div>`}</div>
     ${k('使った広告費', yen(now.spend), delta(now.spend, prev.spend), `<span>クリック率 ${pct(now.ctr)}</span>`)}
     ${k('リストインCPA（1件の費用）', cpaTxt(now), delta(now.cpa, prev.cpa, true), hasT() ? `<span>目標 ${yen(AD_DATA.targetCpa)}</span>` : '')}
     <div class="card kpi"><div class="l">予約CPA（予約1人の費用）</div><div class="v">${rsv && now.spend ? yen(now.spend / rsv) : '—'}</div><div class="s"><span>広告費 ÷ 広告からの予約</span></div></div>
