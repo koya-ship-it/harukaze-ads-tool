@@ -768,7 +768,7 @@ function viewDash() {
     <div class="card kpi"><div class="l">予約CPA（予約1人の費用）</div><div class="v">${rsv && now.spend ? yen(now.spend / rsv) : '—'}</div><div class="s"><span>広告費 ÷ 広告からの予約</span></div></div>
     <div class="card kpi"><div class="l">ROAS予測</div><div class="v">${rsv && now.spend ? (rsv * FC.rate / 100 * FC.price / now.spend * 100).toFixed(0) + '%' : '—'}</div>
       <div class="s fc"><label>予約→成約 <input type="number" data-fc="rate" value="${FC.rate}" min="0" max="100" step="0.1">%</label><label>単価 <input type="number" data-fc="price" value="${FC.price}" min="0" step="1000">円</label></div>
-      <div class="s"><span>${rsv ? `見込み 成約 ${(rsv * FC.rate / 100).toFixed(1)}件 ・ 売上 ${yen(rsv * FC.rate / 100 * FC.price)}` : '予約数が入ると出ます'}</span></div></div>
+      <div class="s"><span>${rsv ? `予約 ${num(rsv)}人 × ${FC.rate}% ＝ 成約 ${(rsv * FC.rate / 100).toFixed(2)}人<br>成約 ${(rsv * FC.rate / 100).toFixed(2)}人 × 単価 ${yen(FC.price)} ＝ 売上 ${yen(rsv * FC.rate / 100 * FC.price)}<br>売上 ÷ 広告費 ${yen(now.spend)} ＝ ROAS` : '予約数が入ると出ます'}</span></div></div>
     <div class="card kpi"><div class="l">実際のROAS</div><div class="v">${dl.amt > 0 && now.spend ? (dl.amt / now.spend * 100).toFixed(0) + '%' : '—'}</div>
       <div class="s"><span>${dl.n ? `成約 ${int(dl.n)}件 ・ 売上 ${yen(dl.amt)}` : '成約を記入すると出ます'}</span></div></div>
   </div>

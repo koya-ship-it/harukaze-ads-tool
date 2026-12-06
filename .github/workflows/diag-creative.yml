@@ -1,0 +1,27 @@
+name: 調査：鍵の権限と、広告の組み方
+
+on:
+  workflow_dispatch:
+    inputs:
+      campaign:
+        description: キャンペーンの番号
+        required: true
+        default: '52556374072174'
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Metaに聞いて、ログに出す（何も書き換えない）
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_API_VERSION: ${{ vars.META_API_VERSION }}
+          CAMPAIGN_ID: ${{ inputs.campaign }}
+        run: python scripts/diag_creative.py
