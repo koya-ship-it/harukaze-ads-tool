@@ -1029,17 +1029,15 @@ ${free.map(k => '・' + varyTxt[k]).join('\n')}`;
     : '変えるのは、変える要素の中の1点だけ。それ以外は元のバナーと同じにする。';
   if (B.kind === 'genre') {
     const all = GENRES.flatMap(g => g[1]), pick = all.filter(g => B.gen.includes(g[0]));
-    const genBlock = pick.length ? `■ ジャンル（本人の指定・${pick.length}つ）
-${pick.map(g => '・' + g[0] + ' ─ ' + g[1]).join('\n')}${pick.length < 5 ? `
-残りの${5 - pick.length}案は、下の一覧から、指定のジャンルとも互いにも遠いものを選ぶ。選んだ理由を1行ずつ書く。
-
-■ ジャンルの一覧
-${GENRES.map(g => '【' + g[0] + '】' + g[1].map(x => x[0]).join('／')).join('\n')}` : ''}`
+    const N = pick.length || 5;
+    const genBlock = pick.length ? `■ ジャンル（本人の指定・${N}つ。1ジャンルにつき1案）
+${pick.map(g => '・' + g[0] + ' ─ ' + g[1]).join('\n')}
+指定されたジャンルだけで作る。ジャンルを足したり、入れ替えたりしない。`
       : `■ ジャンル（5つ選ぶ）
 下の一覧から、互いに遠い5つを選ぶ。同じ【系統】から2つ選ばない。この広告の中身と、届けたい相手に合う理由を1行ずつ書く。
 一覧はデザインのジャンルのごく一部。一覧に無くても、もっと合うジャンルがあれば使ってよい（その時はジャンルの名前と、どんな作法かを1行で書く）。
 ${GENRES.map(g => '【' + g[0] + '】\n' + g[1].map(x => '・' + x[0] + ' ─ ' + x[1]).join('\n')).join('\n')}`;
-    return `DesignNOWのバナー機能で、次の広告バナーを、デザインのジャンルをガラッと変えた5案に作り替えてください。同じコピーのまま、どの見た目の方向が伸びるかを確かめるための案です。
+    return `DesignNOWのバナー機能で、次の広告バナーを、デザインのジャンルをガラッと変えた${N}案に作り替えてください。同じコピーのまま、どの見た目の方向が伸びるかを確かめるための案です。
 
 ${head}
 ■ 固定するもの
@@ -1055,7 +1053,7 @@ ${genBlock}
 
 ■ 作り方の決まり
 1. 微調整の案は要らない。色を少し変える、配置を少しずらす、背景だけ差し替える、という案は出さない。元のバナーと並べた時に、別のデザイナーが作った別の広告に見えること。
-2. 5案どうしも、並べて別のジャンルだと一目で分かること。似た案が2つあれば、片方を別のジャンルに入れ替える。
+2. ${N > 1 ? N + '案どうしも、並べて別のジャンルだと一目で分かること。' : '1案でも手を抜かない。'}似た案が2つあれば、片方を別のジャンルに入れ替える。
 3. ジャンルを飾りとして乗せない。元の絵にフィルターをかける、枠や柄を足す、だけの案は不可。そのジャンルの作法で、レイアウト・書体・絵・色・質感を一から組む。
 4. デザイン性の高さは前提。そのジャンルの一流の仕事の水準で作る。テンプレートに当てはめたような案、素人っぽい案は出さない。
 5. 元のバナーの画像は、コピーと事実を正確に読み取るために開く。見た目の手本にはしない。
@@ -1067,9 +1065,9 @@ ${genBlock}
 3. 絵が強すぎてコピーが負けるなら、絵を引く。ジャンルの面白さと読みやすさがぶつかったら、読みやすさを取る。
 
 ■ 出すもの
-- 作る前に、5案を「ジャンル／どんな絵になるか／このジャンルで狙うこと」の3点で1〜2行ずつ並べて見せる。
-- 完成したバナー5枚。ファイル名は「${c.name}_A_ジャンル名」〜「_E_ジャンル名」。
-- 元のバナーと5案を並べた比較の1枚。並べて、元に似すぎている案・互いに似ている案があれば、出さずに作り直す。
+- 作る前に、${N}案を「ジャンル／どんな絵になるか／このジャンルで狙うこと」の3点で1〜2行ずつ並べて見せる。
+- 完成したバナー${N}枚。ファイル名は「${c.name}_01_ジャンル名」のように、番号とジャンル名を付ける。
+- 元のバナーと${N}案を並べた比較の1枚。並べて、元に似すぎている案・互いに似ている案があれば、出さずに作り直す。
 - 各案に「ジャンル／確かめたい仮説」を1行ずつ。`;
   }
   if (B.kind === 'lp') return `DesignNOWのLP機能で、次の広告バナーと同じ世界観・同じコンセプトのLPを作ってください。バナーを押した人が、開いた瞬間に「さっきの広告の続きだ」と分かるLPにして、予約率を上げるのが目的です。
@@ -1145,10 +1143,10 @@ function aiRender() {
     <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで始める</button><button class="btn primary" data-brief="claude">Claudeで始める</button><button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
     <div class="ai-ok" id="aiOk"></div><textarea id="aiTxt" readonly ${open ? '' : 'hidden'}></textarea>
     <div class="ai-n">${imgOk(c.videoUrl) ? '「Codexで始める」「Claudeで始める」を押すと、依頼文と動画のURLが入った状態で、それぞれの新しい会話が開きます。AIが動画を自分で取ってきて読み取ります。' : '「Codexで始める」「Claudeで始める」を押すと、依頼文が入った状態で新しい会話が開きます。この広告は動画の実物が取れていないので、動画ファイルを一緒に添付してから送ってください。'}</div>` : `
-    <div class="ai-h"><b>DesignNOWでより良いクリエイティブにする</b><span>${B.kind === 'lp' ? 'このバナーと同じ世界観・コンセプトのLPを作ります。文章は今のLPをそのまま使います' : B.kind === 'motion' ? 'このバナーを動画広告にします' : B.kind === 'genre' ? 'コピーはそのまま、デザインのジャンルをガラッと変えた5案を作ります。ジャンルは5つまで選べます（選ばなければAIが選びます）' : '伸びているバナーに寄せたまま、1か所だけ違う5案を作ります。固定する要素は2つまで選べます'}</span></div>
-    <div class="ai-r"><span>作るもの</span>${seg('kind', [['genre', 'ジャンルを変えて5案'], ['banner', '1点だけ変えて5案'], ['motion', '動画にする'], ['lp', 'この世界観でLPを作る']])}</div>
+    <div class="ai-h"><b>DesignNOWでより良いクリエイティブにする</b><span>${B.kind === 'lp' ? 'このバナーと同じ世界観・コンセプトのLPを作ります。文章は今のLPをそのまま使います' : B.kind === 'motion' ? 'このバナーを動画広告にします' : B.kind === 'genre' ? 'コピーはそのまま、デザインのジャンルをガラッと変えた案を作ります。ジャンルは好きなだけ選べて、選んだ数だけ案ができます。おまかせならAIが5つ選びます' : '伸びているバナーに寄せたまま、1か所だけ違う5案を作ります。固定する要素は2つまで選べます'}</span></div>
+    <div class="ai-r"><span>作るもの</span>${seg('kind', [['genre', 'ジャンルを変える'], ['banner', '1点だけ変えて5案'], ['motion', '動画にする'], ['lp', 'この世界観でLPを作る']])}</div>
     ${B.kind === 'banner' ? `<div class="ai-r"><span>固定する要素</span><div class="seg">${[['auto', 'AIが分析して決める'], ['copy', 'コピー'], ['material', '素材'], ['world', '世界観']].map(([v, l]) => `<button data-fx="${v}" class="${(v === 'auto' ? !B.fix.length : B.fix.includes(v)) ? 'on' : ''}">${l}</button>`).join('')}</div><em class="ai-fx">2つまで選べます</em></div>` : ''}
-    ${B.kind === 'genre' ? `<div class="ai-r" style="align-items:flex-start"><span style="padding-top:5px">ジャンル</span><div class="gn"><button data-gn="auto" class="${B.gen.length ? '' : 'on'}">AIが5つ選ぶ</button>${GENRES.map(g => `<i>${g[0]}</i>${g[1].map(x => `<button data-gn="${esc(x[0])}" title="${esc(x[1])}" class="${B.gen.includes(x[0]) ? 'on' : ''}">${esc(x[0])}</button>`).join('')}`).join('')}</div></div>` : ''}
+    ${B.kind === 'genre' ? `<div class="ai-r" style="align-items:flex-start"><span style="padding-top:5px">ジャンル</span><div class="gn"><button data-gn="auto" class="${B.gen.length ? '' : 'on'}">AIにおまかせ（5案）</button>${B.gen.length ? `<em class="ai-fx">${B.gen.length}つ選択中 ＝ ${B.gen.length}案</em>` : ''}${GENRES.map(g => `<i>${g[0]}</i>${g[1].map(x => `<button data-gn="${esc(x[0])}" title="${esc(x[1])}" class="${B.gen.includes(x[0]) ? 'on' : ''}">${esc(x[0])}</button>`).join('')}`).join('')}</div></div>` : ''}
     <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで作る</button>${B.kind === 'motion' ? '<button class="btn primary" data-brief="claude">Claude Codeで作る</button>' : ''}<button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
     <div class="ai-ok" id="aiOk"></div><textarea id="aiTxt" readonly ${open ? '' : 'hidden'}></textarea>
     <div class="ai-n">${B.kind === 'motion' ? '「Codexで作る」「Claude Codeで作る」を押すと、依頼文が入った状態で、それぞれの新しい会話が開きます。' : '「Codexで作る」を押すと、依頼文が入った状態でCodexの新しいスレッドが開きます。'}DesignNOWがこの広告の画像と成績を読んで作り始めます。</div>`;
@@ -1304,7 +1302,7 @@ document.addEventListener('click', e => {
   if (d.gn) {
     if (d.gn === 'auto') B.gen = [];
     else if (B.gen.includes(d.gn)) B.gen = B.gen.filter(k => k !== d.gn);
-    else { B.gen.push(d.gn); if (B.gen.length > 5) B.gen.shift(); }
+    else B.gen.push(d.gn);
     aiRender(); return;
   }
   if (d.fx) {
