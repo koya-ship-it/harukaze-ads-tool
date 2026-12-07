@@ -25,3 +25,8 @@ print('PERMISSIONS', ', '.join(f"{x.get('permission')}={x.get('status')}" for x 
 ads = get(CAMP + '/ads', {'fields': 'name,status,effective_status,adset_id,account_id,tracking_specs,creative{name,object_type,object_story_spec,asset_feed_spec,url_tags,call_to_action_type,degrees_of_freedom_spec,contextual_multi_ads,instagram_user_id,image_hash,video_id,effective_object_story_id}', 'limit': 50})
 for a in ads.get('data', [])[:0]:
     print('AD', json.dumps(a, ensure_ascii=False)[:3000])
+
+st = get(CAMP + '/ads', {'fields': 'name,status,effective_status,created_time,ad_review_feedback,issues_info,adset{name,effective_status},insights.date_preset(today){spend,impressions,inline_link_clicks}', 'limit': 100})
+for a in st.get('data', []):
+    ins = ((a.get('insights') or {}).get('data') or [{}])[0]
+    print('ADSTATE', json.dumps({'name': a.get('name'), 'set': (a.get('adset') or {}).get('name'), 'status': a.get('status'), 'effective': a.get('effective_status'), 'created': a.get('created_time'), 'review': a.get('ad_review_feedback'), 'issues': a.get('issues_info'), 'today': ins and {k: ins.get(k) for k in ('spend', 'impressions', 'inline_link_clicks')}}, ensure_ascii=False))
