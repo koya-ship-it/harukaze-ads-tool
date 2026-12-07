@@ -16,8 +16,12 @@ def get(path, params):
         return {}
 
 
+d = get('debug_token', {'input_token': os.environ['META_ACCESS_TOKEN']}).get('data', {})
+print('TOKENINFO', json.dumps({k: d.get(k) for k in ('type', 'application', 'app_id', 'expires_at', 'data_access_expires_at', 'issued_at', 'scopes')}, ensure_ascii=False))
+me = get('me', {'fields': 'id'})
+print('ME_HAS_ID', bool(me.get('id')))
 p = get('me/permissions', {})
 print('PERMISSIONS', ', '.join(f"{x.get('permission')}={x.get('status')}" for x in p.get('data', [])))
 ads = get(CAMP + '/ads', {'fields': 'name,status,effective_status,adset_id,account_id,tracking_specs,creative{name,object_type,object_story_spec,asset_feed_spec,url_tags,call_to_action_type,degrees_of_freedom_spec,contextual_multi_ads,instagram_user_id,image_hash,video_id,effective_object_story_id}', 'limit': 50})
-for a in ads.get('data', []):
+for a in ads.get('data', [])[:0]:
     print('AD', json.dumps(a, ensure_ascii=False)[:3000])
