@@ -1324,17 +1324,23 @@ async function auCall(path, opt) {
   if (!r.ok) throw Object.assign(new Error(j.message || '通信に失敗しました'), { status: r.status });
   return j;
 }
-async function auLogin(tok) {
-  AU.tok = tok;
-  try { AU.me = await auCall('/me'); AU.roles = AU.me.roles || {}; AU.msg = ''; try { sessionStorage.setItem('hz-tok', tok); } catch (e) {} }
-  catch (e) { AU.me = null; AU.tok = null; AU.msg = e.status === 401 ? '' : e.message; try { sessionStorage.removeItem('hz-tok'); } catch (x) {} }
+const auKeep = t => { try { t ? localStorage.setItem('hz-ses', t) : localStorage.removeItem('hz-ses'); sessionStorage.removeItem('hz-tok'); } catch (e) {} };
+async function auEnter() {
+  try { AU.me = await auCall('/me'); AU.roles = AU.me.roles || {}; AU.msg = ''; }
+  catch (e) { AU.me = null; AU.msg = e.status === 401 ? '' : e.message; if (e.status === 401 || e.status === 403) { AU.tok = null; auKeep(null); } }
   auRail(); if (S.view === 'members' || S.proj) render();
 }
-function auOut() { AU.me = null; AU.tok = null; AU.members = null; try { sessionStorage.removeItem('hz-tok'); } catch (e) {} if (window.google && google.accounts) google.accounts.id.disableAutoSelect(); if (S.view === 'members') S.view = 'home'; auRail(); render(); }
+async function auLogin(tok) {
+  AU.tok = tok;
+  try { const s = await auCall('/session', { method: 'POST' }); AU.tok = s.token; auKeep(s.token); }
+  catch (e) { AU.me = null; AU.tok = null; AU.msg = e.status === 401 ? '' : e.message; auRail(); return; }
+  auEnter();
+}
+function auOut() { if (AU.tok) fetch(INTAKE + '/session', { method: 'DELETE', headers: { authorization: 'Bearer ' + AU.tok } }).catch(() => {}); AU.me = null; AU.tok = null; AU.members = null; auKeep(null); if (window.google && google.accounts) google.accounts.id.disableAutoSelect(); if (S.view === 'members') S.view = 'home'; auRail(); render(); }
 function auInit() {
   google.accounts.id.initialize({ client_id: GCID, callback: r => auLogin(r.credential) });
-  let t = null; try { t = sessionStorage.getItem('hz-tok'); } catch (e) {}
-  if (t) auLogin(t); else auRail();
+  let t = null; try { t = localStorage.getItem('hz-ses'); } catch (e) {}
+  if (t) { AU.tok = t; auEnter(); } else auRail();
 }
 async function auLoadMembers() { try { const j = await auCall('/members'); AU.members = j.members; AU.roles = j.roles; } catch (e) { AU.note = e.message; if (e.status === 401) return auOut(); } if (S.view === 'members') render(); }
 function viewMembers() {
