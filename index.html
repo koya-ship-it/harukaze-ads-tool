@@ -392,6 +392,7 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
         <button data-go="dash" class="on">ダッシュボード</button>
         <button data-go="rank">クリエイティブ</button>
         <button data-go="lp">LP</button>
+        <button data-go="post" id="tabPost" style="display:none">入稿</button>
       </div>
       <div class="spacer"></div>
       <span class="sample">サンプルデータ</span>
@@ -762,7 +763,6 @@ function viewDash() {
   if (rsv !== null) fn.push(['予約', rsv, viaL ? (lsAll ? lsTap / lsAll : null) : (now.listin ? rsv / now.listin : null)]);
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
-  ${typeof dzHtml === 'function' ? dzHtml() : ''}
   <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
     <div class="card kpi hero"><div class="l">リストイン数（${perLbl()}）</div><div class="v">${int(now.listin)}<small>件</small></div>
       <div class="s">${delta(now.listin, prev.listin)}<span>${prevLbl()}</span></div>
@@ -1191,12 +1191,14 @@ document.addEventListener('change', e => { const k = e.target.dataset && e.targe
 function render() {
   if (!S.proj && S.view !== 'trend' && S.view !== 'members') S.view = 'home';
   if (S.proj && S.view === 'members') S.view = 'dash';
-  $('#page').innerHTML = { trend: viewTrend, home: viewHome, dash: viewDash, rank: viewRank, lp: viewLp, members: () => viewMembers() }[S.view]();
+  if (S.view === 'post' && !(typeof dzCan === 'function' && dzCan())) S.view = 'dash';
+  $('#page').innerHTML = { trend: viewTrend, home: viewHome, dash: viewDash, rank: viewRank, lp: viewLp, members: () => viewMembers(), post: () => viewPost() }[S.view]();
+  { const tp = $('#tabPost'); if (tp) tp.style.display = typeof dzCan === 'function' && dzCan() ? '' : 'none'; }
   if (typeof auRail === 'function' && AU.me) auRail();
   document.querySelectorAll('[data-go]').forEach(b => { if (b.closest('.toptabs') || b.closest('.rail')) b.classList.toggle('on', b.dataset.go === S.view); });
   $('#ttl').textContent = S.view === 'members' ? 'メンバー' : S.view === 'trend' ? 'トレンド' : S.proj ? P().name : '導線まとめ';
   $('#tabs').style.display = S.proj ? '' : 'none';
-  $('#periodWrap').style.display = S.view === 'trend' || S.view === 'members' ? 'none' : 'flex';
+  $('#periodWrap').style.display = S.view === 'trend' || S.view === 'members' || S.view === 'post' ? 'none' : 'flex';
   $('#railHome').classList.toggle('on', !S.proj && S.view !== 'trend' && S.view !== 'members');
   $('#railTrend').classList.toggle('on', S.view === 'trend');
   document.querySelectorAll('#railProj [data-proj]').forEach(b => b.classList.toggle('on', b.dataset.proj === S.proj));
@@ -1325,7 +1327,7 @@ async function auLogin(tok) {
   AU.tok = tok;
   try { AU.me = await auCall('/me'); AU.roles = AU.me.roles || {}; AU.msg = ''; try { sessionStorage.setItem('hz-tok', tok); } catch (e) {} }
   catch (e) { AU.me = null; AU.tok = null; AU.msg = e.status === 401 ? '' : e.message; try { sessionStorage.removeItem('hz-tok'); } catch (x) {} }
-  auRail(); if (S.view === 'members' || S.view === 'dash') render();
+  auRail(); if (S.view === 'members' || S.proj) render();
 }
 function auOut() { AU.me = null; AU.tok = null; AU.members = null; try { sessionStorage.removeItem('hz-tok'); } catch (e) {} if (window.google && google.accounts) google.accounts.id.disableAutoSelect(); if (S.view === 'members') S.view = 'home'; auRail(); render(); }
 function auInit() {
@@ -1360,7 +1362,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => { const em = e.target.dataset && e.target.dataset.aurole; if (em) auSave('POST', { email: em, role: e.target.value }); });
 /* ---- 素材を落として、Metaに広告を作る ---- */
-const DZ = { items: [], busy: false, dry: true, camp: {}, over: false };
+const DZ = { all: {}, busy: false, dry: true, camp: {}, over: false, get items() { const k = S.proj || '_'; return this.all[k] || (this.all[k] = []); }, set items(v) { this.all[S.proj || '_'] = v; } };
 const dzCan = () => AU.me && (AU.me.role === 'admin' || AU.me.role === 'post');
 function dzHtml() {
   if (!S.proj || !dzCan()) return '';
@@ -1380,6 +1382,10 @@ function dzHtml() {
         <label style="font-size:12.5px;display:inline-flex;gap:6px;align-items:center"><input type="checkbox" data-dzdry="1" ${DZ.dry ? 'checked' : ''} ${DZ.busy ? 'disabled' : ''}>試しだけ（広告は作らず、作れるかだけ確かめる）</label>
         ${DZ.items.some(x => x.st === 'ok') && !DZ.busy ? '<button class="btn" data-dz="clear">済んだ物を消す</button>' : ''}</div>` : ''}
   </div></div>`;
+}
+function viewPost() {
+  const pj = P(), camps = AD_DATA.campaigns.filter(c => pj.campaignIds.includes(c.id));
+  return `<div class="card" style="margin:0 0 14px"><div class="card-b" style="font-size:13px;line-height:1.8">入れる先：<b>${esc(pj.name)}</b>（Metaのキャンペーン：${camps.map(c => esc(c.name)).join('、')}）<br><span style="color:var(--ink-3);font-size:12.5px">ここに入れた素材は、この導線の広告にだけなります。他の導線には入りません。</span></div></div>${dzHtml()}`;
 }
 function dzDraw() { const el = $('#dzCard'); if (el) el.outerHTML = dzHtml(); }
 function dzAdd(files) {
