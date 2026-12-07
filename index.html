@@ -1346,7 +1346,8 @@ function viewMembers() {
     ${AU.members.map(m => `<tr style="border-top:1px solid var(--line)"><td style="padding:9px 4px;word-break:break-all">${esc(m.email)}${m.owner ? ' <span style="font-size:11px;color:var(--ink-3)">（持ち主）</span>' : ''}</td><td style="padding:9px 4px">${m.owner ? '管理者' : `<select data-aurole="${esc(m.email)}" style="${inp}">${opts(m.role)}</select>`}</td><td style="padding:9px 4px;text-align:right">${m.owner ? '' : `<button class="btn" data-auth="del" data-email="${esc(m.email)}">外す</button>`}</td></tr>`).join('')}
     </tbody></table>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)"><input id="auNew" type="email" placeholder="追加する人のメールアドレス" style="${inp};flex:1;min-width:220px"><select id="auNewRole" style="${inp}">${opts('post')}</select><button class="btn" data-auth="add">追加する</button></div>
-    ${AU.note ? `<div style="margin-top:10px;font-size:12.5px;color:#b3261e">${esc(AU.note)}</div>` : ''}</div></div>`;
+    ${AU.note ? `<div style="margin-top:10px;font-size:12.5px;color:#b3261e">${esc(AU.note)}</div>` : ''}</div></div>
+  <div class="card" style="margin-top:14px"><div class="card-h"><h2>Metaの鍵</h2></div><div class="card-b" style="font-size:13px;line-height:1.8">${(k => !AU.me.metaSet ? 'まだ設定されていません。' : !k ? '確かめられませんでした。' : k.error ? 'Metaに確かめられませんでした：' + esc(k.error) : `状態：<b>${k.valid ? '有効' : '無効（出し直しが必要）'}</b><br>広告を作る権限（ads_management）：<b>${k.canCreate ? 'あり' : 'なし'}</b><br>期限：<b>${k.expiresAt ? new Date(k.expiresAt * 1000).toLocaleDateString('ja-JP') + ' まで' : '期限なし'}</b><br>種類：${esc(k.type)}`)(AU.me.metaKey)}</div></div>`;
 }
 async function auSave(method, body) { AU.note = ''; try { await auCall('/members', { method, body: JSON.stringify(body) }); } catch (e) { AU.note = e.message; if (e.status === 401) return auOut(); } AU.members = null; render(); }
 document.addEventListener('click', e => {
