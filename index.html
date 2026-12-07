@@ -762,6 +762,7 @@ function viewDash() {
   if (rsv !== null) fn.push(['予約', rsv, viaL ? (lsAll ? lsTap / lsAll : null) : (now.listin ? rsv / now.listin : null)]);
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
+  ${typeof dzHtml === 'function' ? dzHtml() : ''}
   <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
     <div class="card kpi hero"><div class="l">リストイン数（${perLbl()}）</div><div class="v">${int(now.listin)}<small>件</small></div>
       <div class="s">${delta(now.listin, prev.listin)}<span>${prevLbl()}</span></div>
@@ -1324,7 +1325,7 @@ async function auLogin(tok) {
   AU.tok = tok;
   try { AU.me = await auCall('/me'); AU.roles = AU.me.roles || {}; AU.msg = ''; try { sessionStorage.setItem('hz-tok', tok); } catch (e) {} }
   catch (e) { AU.me = null; AU.tok = null; AU.msg = e.status === 401 ? '' : e.message; try { sessionStorage.removeItem('hz-tok'); } catch (x) {} }
-  auRail(); if (S.view === 'members') render();
+  auRail(); if (S.view === 'members' || S.view === 'dash') render();
 }
 function auOut() { AU.me = null; AU.tok = null; AU.members = null; try { sessionStorage.removeItem('hz-tok'); } catch (e) {} if (window.google && google.accounts) google.accounts.id.disableAutoSelect(); if (S.view === 'members') S.view = 'home'; auRail(); render(); }
 function auInit() {
@@ -1357,6 +1358,84 @@ document.addEventListener('click', e => {
   if (a === 'del' && confirm(t.dataset.email + ' をメンバーから外しますか？')) auSave('DELETE', { email: t.dataset.email });
 });
 document.addEventListener('change', e => { const em = e.target.dataset && e.target.dataset.aurole; if (em) auSave('POST', { email: em, role: e.target.value }); });
+/* ---- 素材を落として、Metaに広告を作る ---- */
+const DZ = { items: [], busy: false, dry: true, camp: {}, over: false };
+const dzCan = () => AU.me && (AU.me.role === 'admin' || AU.me.role === 'post');
+function dzHtml() {
+  if (!S.proj || !dzCan()) return '';
+  const pj = P(), camps = AD_DATA.campaigns.filter(c => pj.campaignIds.includes(c.id)), cid = DZ.camp[pj.id] || pj.campaignIds[0];
+  const inp = 'padding:6px 8px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff';
+  const stTxt = { wait: '待機中', up: 'Metaへ送っています…', proc: 'Metaが動画を処理しています…', make: '広告を作っています…', ok: '', ng: '' };
+  return `<div class="card" id="dzCard" style="margin:0 0 14px"><div class="card-h"><h2>素材を入れて、Metaの広告にする</h2></div><div class="card-b">
+    <div id="dzDrop" style="border:2px dashed ${DZ.over ? 'var(--green)' : 'var(--line)'};border-radius:10px;padding:22px 14px;text-align:center;color:var(--ink-2);font-size:13px;background:${DZ.over ? 'rgba(52,168,83,.06)' : 'transparent'}">ここに画像・動画を落とす　または　<label style="color:var(--ink);text-decoration:underline;cursor:pointer">ファイルを選ぶ<input type="file" id="dzFile" accept="image/*,video/*" multiple hidden></label>
+      <div style="font-size:12px;color:var(--ink-3);margin-top:6px">文章・見出し・リンク・ボタンは、今動いている広告からそのまま写します。オンになっている広告セットすべてに1本ずつ作ります。動画は100MBまで。</div></div>
+    ${camps.length > 1 ? `<div style="margin-top:10px;font-size:12.5px">入れる先のキャンペーン <select data-dzcamp="1" style="${inp}">${camps.map(c => `<option value="${esc(c.id)}" ${c.id === cid ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>` : ''}
+    ${DZ.items.length ? `<div style="margin-top:12px;display:grid;gap:8px">${DZ.items.map((it, i) => `<div style="display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:8px">
+        <div style="width:64px;height:64px;border-radius:6px;background:#eee;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--ink-3)">${it.kind === 'image' ? `<img src="${it.url}" style="width:100%;height:100%;object-fit:cover" alt="">` : '動画'}</div>
+        <div><label style="font-size:11.5px;color:var(--ink-3)">広告の名前</label><br><input data-dzname="${i}" value="${esc(it.name)}" ${DZ.busy || it.st === 'ok' ? 'disabled' : ''} style="${inp};width:100%;max-width:420px">
+          <div style="font-size:12px;margin-top:4px;color:${it.st === 'ng' ? '#b3261e' : 'var(--ink-2)'}">${esc(stTxt[it.st] || '')}${it.msg ? esc(it.msg) : ''}${(it.res || []).map(r => `<br>${r.ok ? '✓' : '✕'} ${esc(r.adset)}：${r.ok ? (r.dry ? '作れることを確認（配信はしていません）' : '配信を始めました') : esc(r.error || '失敗')}`).join('')}${it.link ? `<br>リンク：${esc(it.link)}` : ''}</div></div>
+        ${DZ.busy || it.st === 'ok' ? '<span></span>' : `<button class="btn" data-dz="rm" data-i="${i}">外す</button>`}</div>`).join('')}</div>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:12px"><button class="btn" data-dz="go" ${DZ.busy || !DZ.items.some(x => x.st !== 'ok') ? 'disabled' : ''} style="background:var(--ink);color:#fff;border-color:var(--ink)">${DZ.dry ? '試す（配信しない）' : 'Metaに入れて配信する'}</button>
+        <label style="font-size:12.5px;display:inline-flex;gap:6px;align-items:center"><input type="checkbox" data-dzdry="1" ${DZ.dry ? 'checked' : ''} ${DZ.busy ? 'disabled' : ''}>試しだけ（広告は作らず、作れるかだけ確かめる）</label>
+        ${DZ.items.some(x => x.st === 'ok') && !DZ.busy ? '<button class="btn" data-dz="clear">済んだ物を消す</button>' : ''}</div>` : ''}
+  </div></div>`;
+}
+function dzDraw() { const el = $('#dzCard'); if (el) el.outerHTML = dzHtml(); }
+function dzAdd(files) {
+  for (const f of files) {
+    const kind = /^video\//.test(f.type) ? 'video' : /^image\//.test(f.type) ? 'image' : '';
+    if (!kind) continue;
+    const it = { file: f, kind, name: f.name.replace(/\.[^.]+$/, ''), st: 'wait', msg: '', url: kind === 'image' ? URL.createObjectURL(f) : '' };
+    if (f.size > 100 * 1024 * 1024) { it.st = 'ng'; it.msg = '100MBを超えているので送れません。Metaの画面から入れてください。'; }
+    DZ.items.push(it);
+  }
+  dzDraw();
+}
+async function dzRun() {
+  const pj = P(), cid = DZ.camp[pj.id] || pj.campaignIds[0], todo = DZ.items.filter(x => x.st === 'wait' || (x.st === 'ng' && x.file.size <= 100 * 1024 * 1024));
+  if (!todo.length) return;
+  if (!DZ.dry && !confirm(`${todo.length}本の素材を「${pj.name}」に入れて、すぐ配信します。よろしいですか？`)) return;
+  DZ.busy = true;
+  for (const it of todo) {
+    try {
+      it.msg = ''; it.res = null; it.st = 'up'; dzDraw();
+      if (!it.ref) {
+        const fd = new FormData(); fd.append('file', it.file, it.file.name);
+        const r = await fetch(INTAKE + '/upload?campaign=' + encodeURIComponent(cid), { method: 'POST', headers: { authorization: 'Bearer ' + AU.tok }, body: fd });
+        const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.message || '送れませんでした'), { status: r.status });
+        it.ref = j.ref;
+      }
+      if (it.kind === 'video' && !it.thumb) {
+        it.st = 'proc'; dzDraw();
+        for (let n = 0; n < 60; n++) { const v = await auCall('/video?id=' + it.ref); if (v.failed) throw new Error('Metaが動画を処理できませんでした。'); if (v.ready && v.thumb) { it.thumb = v.thumb; break; } await new Promise(r => setTimeout(r, 5000)); }
+        if (!it.thumb) throw new Error('動画の処理が5分で終わりませんでした。少し待って、もう一度押してください。');
+      }
+      it.st = 'make'; dzDraw();
+      const j = await auCall('/create', { method: 'POST', body: JSON.stringify({ campaign: cid, kind: it.kind, ref: it.ref, thumb: it.thumb || '', name: it.name, dry: DZ.dry }) });
+      it.res = j.results; it.link = (j.results.find(r => r.link) || {}).link || '';
+      const allOk = j.results.every(r => r.ok);
+      it.st = allOk && !j.dry ? 'ok' : allOk ? 'wait' : 'ng'; it.msg = allOk ? '' : '一部の広告セットで失敗しました。';
+    } catch (e) { it.st = 'ng'; it.msg = e.message; if (e.status === 401) { DZ.busy = false; auOut(); return; } }
+    dzDraw();
+  }
+  DZ.busy = false; dzDraw();
+}
+document.addEventListener('dragover', e => { if (e.target.closest && e.target.closest('#dzDrop')) { e.preventDefault(); if (!DZ.over) { DZ.over = true; dzDraw(); } } });
+document.addEventListener('dragleave', e => { if (DZ.over && e.target.closest && e.target.closest('#dzDrop') && !e.target.closest('#dzDrop').contains(e.relatedTarget)) { DZ.over = false; dzDraw(); } });
+document.addEventListener('drop', e => { if (e.target.closest && e.target.closest('#dzDrop')) { e.preventDefault(); DZ.over = false; if (!DZ.busy) dzAdd(e.dataTransfer.files); else dzDraw(); } });
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.id === 'dzFile') { dzAdd(t.files); return; }
+  if (t.dataset && t.dataset.dzname != null) { const it = DZ.items[+t.dataset.dzname]; if (it) it.name = t.value.trim() || it.name; }
+  if (t.dataset && t.dataset.dzdry) { DZ.dry = t.checked; dzDraw(); }
+  if (t.dataset && t.dataset.dzcamp) DZ.camp[S.proj] = t.value;
+});
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-dz]'); if (!t) return;
+  if (t.dataset.dz === 'rm') { DZ.items.splice(+t.dataset.i, 1); dzDraw(); }
+  if (t.dataset.dz === 'clear') { DZ.items = DZ.items.filter(x => x.st !== 'ok'); dzDraw(); }
+  if (t.dataset.dz === 'go') dzRun();
+});
 auRail();
 </script>
 <script src="https://accounts.google.com/gsi/client" async defer onload="auInit()"></script>
