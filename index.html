@@ -380,6 +380,7 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
     <button class="rail-item" data-trend="1" id="railTrend"><span class="rail-ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span>トレンド</button>
     <div class="rail-sec">導線</div>
     <div id="railProj"></div>
+    <div id="railAuth"></div>
     <div class="rail-foot">データ更新：<span id="src">Grok Bot</span><br><span id="updated"></span><div id="tok"></div></div>
   </nav>
 
@@ -1187,13 +1188,15 @@ function ntRender() {
 }
 document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.ntcpa; if (!k) return; const v = +e.target.value; if (v > 0) NT.cpa[k] = v; else delete NT.cpa[k]; try { localStorage.setItem('hz-nt', JSON.stringify(NT.cpa)); } catch (x) {} ntRender(); });
 function render() {
-  if (!S.proj && S.view !== 'trend') S.view = 'home';
-  $('#page').innerHTML = { trend: viewTrend, home: viewHome, dash: viewDash, rank: viewRank, lp: viewLp }[S.view]();
+  if (!S.proj && S.view !== 'trend' && S.view !== 'members') S.view = 'home';
+  if (S.proj && S.view === 'members') S.view = 'dash';
+  $('#page').innerHTML = { trend: viewTrend, home: viewHome, dash: viewDash, rank: viewRank, lp: viewLp, members: () => viewMembers() }[S.view]();
+  if (typeof auRail === 'function' && AU.me) auRail();
   document.querySelectorAll('[data-go]').forEach(b => { if (b.closest('.toptabs') || b.closest('.rail')) b.classList.toggle('on', b.dataset.go === S.view); });
-  $('#ttl').textContent = S.view === 'trend' ? 'トレンド' : S.proj ? P().name : '導線まとめ';
+  $('#ttl').textContent = S.view === 'members' ? 'メンバー' : S.view === 'trend' ? 'トレンド' : S.proj ? P().name : '導線まとめ';
   $('#tabs').style.display = S.proj ? '' : 'none';
-  $('#periodWrap').style.display = S.view === 'trend' ? 'none' : 'flex';
-  $('#railHome').classList.toggle('on', !S.proj && S.view !== 'trend');
+  $('#periodWrap').style.display = S.view === 'trend' || S.view === 'members' ? 'none' : 'flex';
+  $('#railHome').classList.toggle('on', !S.proj && S.view !== 'trend' && S.view !== 'members');
   $('#railTrend').classList.toggle('on', S.view === 'trend');
   document.querySelectorAll('#railProj [data-proj]').forEach(b => b.classList.toggle('on', b.dataset.proj === S.proj));
   document.querySelectorAll('#period button').forEach(b => b.classList.toggle('on', !S.custom && +b.dataset.d === S.days));
@@ -1296,5 +1299,66 @@ fetch('data.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.re
   AD_DATA = normalize(d); const chip = $('.sample'); if (chip && !d.sample) chip.remove();
 }).catch(() => {}).finally(boot);
 </script>
+
+<script>
+/* ログインとメンバー管理。受け口（Cloudflare）がGoogleのログインを確かめ、メンバー表にいる人だけを通す */
+const INTAKE = 'https://harukaze-ads-intake.harukaze-ads-intake.workers.dev';
+const GCID = '331581649548-gml4dmpb9rn8bab8uidn5v0m4sbs1ot2.apps.googleusercontent.com';
+const AU = { tok: null, me: null, members: null, roles: {}, msg: '', note: '' };
+function auRail() {
+  const el = $('#railAuth'); if (!el) return;
+  if (AU.me) {
+    el.innerHTML = `<div class="rail-sec">アカウント</div><div style="padding:2px 8px 6px;font-size:11.5px;color:var(--side-ink);line-height:1.5;word-break:break-all">${esc(AU.me.email)}<br>権限：${esc(AU.me.roleName)}</div>${AU.me.role === 'admin' ? `<button class="rail-item ${S.view === 'members' ? 'on' : ''}" data-auth="members">メンバー</button>` : ''}<button class="rail-item" data-auth="out">ログアウト</button>`;
+  } else {
+    el.innerHTML = `<div class="rail-sec">アカウント</div><div id="gbtn" style="padding:4px 8px"></div>${AU.msg ? `<div style="padding:2px 8px;font-size:11.5px;color:#f0b4b4;line-height:1.5">${esc(AU.msg)}</div>` : ''}`;
+    if (window.google && google.accounts) google.accounts.id.renderButton($('#gbtn'), { theme: 'filled_black', size: 'medium', text: 'signin_with', locale: 'ja', width: 176 });
+  }
+}
+async function auCall(path, opt) {
+  const r = await fetch(INTAKE + path, { ...(opt || {}), headers: { authorization: 'Bearer ' + AU.tok, 'content-type': 'application/json' } });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(j.message || '通信に失敗しました'), { status: r.status });
+  return j;
+}
+async function auLogin(tok) {
+  AU.tok = tok;
+  try { AU.me = await auCall('/me'); AU.roles = AU.me.roles || {}; AU.msg = ''; try { sessionStorage.setItem('hz-tok', tok); } catch (e) {} }
+  catch (e) { AU.me = null; AU.tok = null; AU.msg = e.status === 401 ? '' : e.message; try { sessionStorage.removeItem('hz-tok'); } catch (x) {} }
+  auRail(); if (S.view === 'members') render();
+}
+function auOut() { AU.me = null; AU.tok = null; AU.members = null; try { sessionStorage.removeItem('hz-tok'); } catch (e) {} if (window.google && google.accounts) google.accounts.id.disableAutoSelect(); if (S.view === 'members') S.view = 'home'; auRail(); render(); }
+function auInit() {
+  google.accounts.id.initialize({ client_id: GCID, callback: r => auLogin(r.credential) });
+  let t = null; try { t = sessionStorage.getItem('hz-tok'); } catch (e) {}
+  if (t) auLogin(t); else auRail();
+}
+async function auLoadMembers() { try { const j = await auCall('/members'); AU.members = j.members; AU.roles = j.roles; } catch (e) { AU.note = e.message; if (e.status === 401) return auOut(); } if (S.view === 'members') render(); }
+function viewMembers() {
+  if (!AU.me) return '<div class="card"><div class="card-b">左の「Googleでログイン」からログインしてください。</div></div>';
+  if (AU.me.role !== 'admin') return '<div class="card"><div class="card-b">メンバーの管理は管理者だけができます。</div></div>';
+  if (!AU.members) { auLoadMembers(); return '<div class="card"><div class="card-b">読み込んでいます…</div></div>'; }
+  const opts = sel => Object.entries(AU.roles).map(([k, v]) => `<option value="${esc(k)}" ${k === sel ? 'selected' : ''}>${esc(v)}</option>`).join('');
+  const inp = 'padding:7px 9px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff';
+  return `<div class="card"><div class="card-h"><h2>メンバー（${AU.members.length}人）</h2></div><div class="card-b">
+    <div style="font-size:12.5px;color:var(--ink-3);margin-bottom:12px">ここにいる人だけが、Googleアカウントでログインできます。管理者＝人の追加と権限の変更・入稿／入稿できる＝画像や動画を入れて広告を作る／見るだけ＝ログインのみ。</div>
+    <table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr style="text-align:left;color:var(--ink-3);font-size:12px"><th style="padding:6px 4px">メールアドレス</th><th style="padding:6px 4px">権限</th><th></th></tr></thead><tbody>
+    ${AU.members.map(m => `<tr style="border-top:1px solid var(--line)"><td style="padding:9px 4px;word-break:break-all">${esc(m.email)}${m.owner ? ' <span style="font-size:11px;color:var(--ink-3)">（持ち主）</span>' : ''}</td><td style="padding:9px 4px">${m.owner ? '管理者' : `<select data-aurole="${esc(m.email)}" style="${inp}">${opts(m.role)}</select>`}</td><td style="padding:9px 4px;text-align:right">${m.owner ? '' : `<button class="btn" data-auth="del" data-email="${esc(m.email)}">外す</button>`}</td></tr>`).join('')}
+    </tbody></table>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)"><input id="auNew" type="email" placeholder="追加する人のメールアドレス" style="${inp};flex:1;min-width:220px"><select id="auNewRole" style="${inp}">${opts('post')}</select><button class="btn" data-auth="add">追加する</button></div>
+    ${AU.note ? `<div style="margin-top:10px;font-size:12.5px;color:#b3261e">${esc(AU.note)}</div>` : ''}</div></div>`;
+}
+async function auSave(method, body) { AU.note = ''; try { await auCall('/members', { method, body: JSON.stringify(body) }); } catch (e) { AU.note = e.message; if (e.status === 401) return auOut(); } AU.members = null; render(); }
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-auth]'); if (!t) return;
+  const a = t.dataset.auth;
+  if (a === 'out') auOut();
+  if (a === 'members') { S.proj = null; S.view = 'members'; AU.members = null; AU.note = ''; render(); auRail(); }
+  if (a === 'add') { const em = ($('#auNew').value || '').trim(); if (!em) return; auSave('POST', { email: em, role: $('#auNewRole').value }); }
+  if (a === 'del' && confirm(t.dataset.email + ' をメンバーから外しますか？')) auSave('DELETE', { email: t.dataset.email });
+});
+document.addEventListener('change', e => { const em = e.target.dataset && e.target.dataset.aurole; if (em) auSave('POST', { email: em, role: e.target.value }); });
+auRail();
+</script>
+<script src="https://accounts.google.com/gsi/client" async defer onload="auInit()"></script>
 </body>
 </html>
