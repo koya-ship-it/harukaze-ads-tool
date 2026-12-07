@@ -757,6 +757,8 @@ function viewDash() {
   /* 各段の率。予約ボタンの人数は累計なので、Lステップの登録も累計でそろえて割る */
   const rateIn = un ? '' : `<div class="s"><span>クリック→リストイン <b class="num">${now.click ? pct(now.listin / now.click) : '—'}</b>（クリック ${int(now.click)}件）${now.lpview ? ` ・ LP到達→リストイン <b class="num">${pct(now.listin / now.lpview)}</b>` : ''}</span></div>`;
   const rateRsv = rsv === null ? '' : viaL ? (lsAll ? `<div class="s"><span>LINE登録→予約 <b class="num">${pct(lsTap / lsAll)}</b>（登録 ${int(lsAll)}人のうち ${int(lsTap)}人・どちらもLステップの累計）</span></div>` : '') : (now.listin ? `<div class="s"><span>リストイン→予約 <b class="num">${pct(rsv / now.listin)}</b>（リストイン ${int(now.listin)}件のうち ${int(rsv)}人）</span></div>` : '');
+  /* 流れの図を予約まで伸ばす。率は予約数の枠と同じ割り方 */
+  if (rsv !== null) fn.push(['予約', rsv, viaL ? (lsAll ? lsTap / lsAll : null) : (now.listin ? rsv / now.listin : null)]);
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
   <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
@@ -783,10 +785,10 @@ function viewDash() {
     <div class="card"><div class="card-h"><h2>日ごとのリストイン</h2>
       <div class="legend"><span><i style="background:var(--green)"></i>リストイン数</span><span><i style="background:var(--ink);height:2px;vertical-align:3px"></i>1件の費用</span></div></div>
       <div class="card-b"><svg class="chart" id="chart"></svg></div></div>
-    <div class="card"><div class="card-h"><h2>広告からリストインまで</h2></div>
-      <div class="card-b"><div class="fn">${fn.map(([n, v], i) => `
-        ${i ? `<div class="fn-rate">↓ <b class="num">${pct(v / fn[i - 1][1], 1)}</b> が次へ</div>` : ''}
-        <div class="fn-row ${i === 3 ? 'last' : ''}"><span class="n">${n}</span><div class="fn-bar" style="width:${Math.max(18, [100, 72, 58, 40][i])}%">${int(v)}</div></div>`).join('')}
+    <div class="card"><div class="card-h"><h2>${rsv !== null ? '広告から予約まで' : '広告からリストインまで'}</h2></div>
+      <div class="card-b"><div class="fn">${fn.map(([n, v, r], i) => `
+        ${i ? `<div class="fn-rate">↓ <b class="num">${r === null ? '—' : pct(r === undefined ? v / fn[i - 1][1] : r, 1)}</b> が次へ${i === 4 && viaL ? '（Lステップの登録 ' + int(lsAll) + '人のうち）' : ''}</div>` : ''}
+        <div class="fn-row ${i >= 3 ? 'last' : ''}"><span class="n">${n}</span><div class="fn-bar" style="width:${Math.max(18, [100, 72, 58, 40, 30][i])}%">${int(v)}</div></div>`).join('')}
       </div></div></div>
   </div>
   <div class="grid2">
