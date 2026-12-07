@@ -763,6 +763,7 @@ function viewDash() {
   if (rsv !== null) fn.push(['予約', rsv, viaL ? (lsAll ? lsTap / lsAll : null) : (now.listin ? rsv / now.listin : null)]);
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
+  ${typeof dzHtml === 'function' ? dzHtml() : ''}
   <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
     <div class="card kpi hero"><div class="l">リストイン数（${perLbl()}）</div><div class="v">${int(now.listin)}<small>件</small></div>
       <div class="s">${delta(now.listin, prev.listin)}<span>${prevLbl()}</span></div>
