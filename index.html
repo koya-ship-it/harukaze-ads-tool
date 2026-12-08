@@ -755,6 +755,8 @@ function viewDash() {
   const rsvM = mk.length ? mk.reduce((t, i) => t + (i.daily || []).reduce((a, r) => a + (wset.has(dayN(r.date)) ? +r.ad || 0 : 0), 0), 0) : null;
   const ls = (LST.items || []).filter(i => !pj || pj.campaignIds.includes(i.campaignId));
   const lsN = ls.length ? ls.reduce((t, i) => t + (i.daily || []).reduce((x, r) => x + (wset.has(dayN(r.date)) ? +r.n || 0 : 0), 0), 0) : null;
+  /* 新規＝この経路を通った時に初めて友だち登録した人。新規を数えた日だけで率を出す */
+  const lsNR = ls.flatMap(i => i.daily || []).filter(r => r.new != null && wset.has(dayN(r.date))), lsNew = lsNR.length ? lsNR.reduce((t, r) => t + (+r.new || 0), 0) : null, lsNewBase = lsNR.reduce((t, r) => t + (+r.n || 0), 0);
   const lsTap = ls.some(i => i.reserveTap != null) ? ls.reduce((t, i) => t + (+i.reserveTap || 0), 0) : null;
   /* マーケツールの予約数が無い導線は、Lステップで予約ボタンを押した人数（累計）を予約数として使う */
   const viaL = rsvM === null && lsTap !== null, rsv = viaL ? lsTap : rsvM;
@@ -766,14 +768,14 @@ function viewDash() {
   /* 流れの図を予約まで伸ばす。率は予約数の枠と同じ割り方 */
   if (rsv !== null) fn.push(['予約', rsv, viaL ? (lsAll ? lsTap / lsAll : null) : (now.listin ? rsv / now.listin : null)]);
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
-  SMD = { now, prev, rsv, viaL, lsAll, lsTap, lsN, un, dl };
+  SMD = { now, prev, rsv, viaL, lsAll, lsTap, lsN, lsNew, lsNewBase, un, dl };
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
   ${typeof dzHtml === 'function' ? dzHtml() : ''}
   <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
     <div class="card kpi hero"><div class="l">リストイン数（${perLbl()}）</div><div class="v">${int(now.listin)}<small>件</small></div>
       <div class="s">${delta(now.listin, prev.listin)}<span>${prevLbl()}</span></div>
       <div class="s"><span>${un ? 'Metaで登録をほぼ計測できていません（参考値）' : `${last.getMonth() + 1}月の合計 <b class="num">${int(month)}</b>${hasG ? ` / 目標 ${int(AD_DATA.monthlyGoal)}件` : '件'}`}</span></div>
-      ${lsN === null ? '' : `<div class="s"><span>LINEの実際の登録（Lステップ） <b class="num">${int(lsN)}</b>件 ・ ${esc(lsAt)} に確認</span></div>`}${rateIn}</div>
+      ${lsN === null ? '' : `<div class="s"><span>LINEの実際の登録（Lステップ） <b class="num">${int(lsN)}</b>件 ・ ${esc(lsAt)} に確認</span></div>`}${lsNew === null || !lsNewBase ? '' : `<div class="s"><span>新規率 <b class="num">${pct(lsNew / lsNewBase)}</b>（新規 ${int(lsNew)}人・既存 ${int(lsNewBase - lsNew)}人）${lsNew && now.spend ? ` ・ 新規1人 <b class="num">${yen(now.spend / lsNew)}</b>` : ''}</span></div>`}${rateIn}</div>
     <div class="card kpi hero"><div class="l">予約数（${perLbl()}・広告から）</div><div class="v">${rsv === null ? '—' : int(rsv)}<small>${rsv === null ? '' : '人'}</small></div>
       <div class="s"><span>${viaL ? `Lステップで予約ボタンを押した人（配信開始からの累計） ・ ${esc(lsAt)} に確認` : rsv === null ? 'マーケツールの数字がまだ入っていません' : `${esc(MKT.source || 'マーケツール')} ・ ${esc(MKT.asOf || '')}時点`}</span></div>
       ${lsTap === null || viaL ? '' : `<div class="s"><span>LINEで予約ボタンを押した人（Lステップ・累計） <b class="num">${int(lsTap)}</b>人 ・ ${esc(lsAt)} に確認</span></div>`}${rateRsv}</div>
@@ -835,7 +837,9 @@ function smBrief() {
     const t = derive(sum(rows)), ds = [...new Set(rows.map(x => +x.date))].sort((a, b) => a - b).map(n => new Date(n)), broken = t.click > 50 && t.lpview / t.click < 0.2;
     const g = new Map(); list.forEach(c => { const k = base(c); g.set(k, (g.get(k) || []).concat(c.daily || [])); });
     const top = [...g].map(([k, v]) => ({ k, m: derive(sum(v)) })).filter(x => x.m.spend > 0).sort((a, b) => b.m.spend - a.m.spend).slice(0, 4);
-    return `- ${o.name}（${md(ds[0])}〜${md(ds[ds.length - 1])}・配信 ${ds.length}日・${[...new Set(list.map(c => c.format))].join('と')}）：広告費 ${yen(t.spend)}｜クリック率 ${pct(t.ctr)}｜クリック1回 ${t.click ? yen(t.spend / t.click) : '—'}｜${broken ? 'LP到達と登録は計測が取れていない（比べない）' : `LP到達率 ${r(t.lpview, t.click)}｜LPからの登録率 ${r(t.listin, t.lpview)}｜クリックからの登録率 ${r(t.listin, t.click)}｜1件 ${cpaTxt(t)}`}
+    const lr = (LST.items || []).filter(i => (o.campaignIds || []).includes(i.campaignId)).flatMap(i => i.daily || []), ln = lr.reduce((a, x) => a + (+x.n || 0), 0), lw = lr.filter(x => x.new != null), lnw = lw.reduce((a, x) => a + (+x.new || 0), 0), lwb = lw.reduce((a, x) => a + (+x.n || 0), 0);
+    const lsTxt = ln ? `｜Lステップで確かめた実際の登録 ${int(ln)}人（1人 ${yen(t.spend / ln)}・クリックから ${r(ln, t.click)}）${lwb ? `・新規率 ${r(lnw, lwb)}${lnw ? `（新規1人 ${yen(t.spend / lnw)}）` : ''}` : ''}` : '';
+    return `- ${o.name}（${md(ds[0])}〜${md(ds[ds.length - 1])}・配信 ${ds.length}日・${[...new Set(list.map(c => c.format))].join('と')}）：広告費 ${yen(t.spend)}｜クリック率 ${pct(t.ctr)}｜クリック1回 ${t.click ? yen(t.spend / t.click) : '—'}${lsTxt}｜${broken ? 'LP到達と登録は計測が取れていない（比べない）' : `LP到達率 ${r(t.lpview, t.click)}｜LPからの登録率 ${r(t.listin, t.lpview)}｜クリックからの登録率 ${r(t.listin, t.click)}｜1件 ${cpaTxt(t)}`}
 ${top.map(x => `   ・${x.k}：${yen(x.m.spend)}｜クリック率 ${pct(x.m.ctr)}${broken ? '' : `｜クリックからの登録率 ${pct(x.m.cvr, 1)}｜1件 ${cpaTxt(x.m)}`}`).join('\n')}`; }).filter(Boolean);
   const data = `■ 導線
 - 名前：${pj.name}
@@ -847,7 +851,7 @@ ${D.un ? '- 注意：この導線は、Metaで登録（リストイン）をほ�
 - 表示 ${int(m.imp)} → クリック ${int(m.click)}（クリック率 ${pct(m.ctr)}${vs(`／前の期間 ${pct(pv.ctr)}`)}）
 - LP到達 ${int(m.lpview)}（クリックからの率 ${r(m.lpview, m.click)}）
 - リストイン ${int(m.listin)}（クリックからの率 ${r(m.listin, m.click)}${vs(`／前の期間 ${int(pv.listin)}件`)}）・1件の費用 ${cpaTxt(m)}${vs(`（前の期間 ${cpaTxt(pv)}）`)}
-${D.lsN === null ? '' : `- LINEの実際の登録（Lステップ・この期間） ${int(D.lsN)}件\n`}${D.rsv === null ? '- 予約数：まだ数字が入っていない' : D.viaL ? `- 予約 ${int(D.rsv)}人（Lステップで予約ボタンを押した人・配信開始からの累計）。LINE登録 ${int(D.lsAll)}人のうち ${r(D.lsTap, D.lsAll)}` : `- 予約 ${int(D.rsv)}人（広告から）。リストインからの率 ${r(D.rsv, m.listin)}`}
+${D.lsN === null ? '' : `- LINEの実際の登録（Lステップ・この期間） ${int(D.lsN)}件${D.lsNew === null || !D.lsNewBase ? '' : `。新規率 ${r(D.lsNew, D.lsNewBase)}（新規 ${int(D.lsNew)}人・既存 ${int(D.lsNewBase - D.lsNew)}人。新規＝この広告で初めてLINEに登録した人）${D.lsNew && m.spend ? `。新規1人 ${yen(m.spend / D.lsNew)}` : ''}`}\n`}${D.rsv === null ? '- 予約数：まだ数字が入っていない' : D.viaL ? `- 予約 ${int(D.rsv)}人（Lステップで予約ボタンを押した人・配信開始からの累計）。LINE登録 ${int(D.lsAll)}人のうち ${r(D.lsTap, D.lsAll)}` : `- 予約 ${int(D.rsv)}人（広告から）。リストインからの率 ${r(D.rsv, m.listin)}`}
 ${D.rsv && m.spend ? `- 予約1人の費用 ${yen(m.spend / D.rsv)}\n- ROASの予測：予約→参加 ${FC.attend}%、参加→成約 ${FC.close}%、単価 ${yen(FC.price)} と置くと、成約 ${int(won)}人・売上 ${yen(won * FC.price)}・ROAS ${(won * FC.price / m.spend * 100).toFixed(0)}%（置いた数字であって実績ではない）\n` : ''}${D.dl && D.dl.n ? `- 実際の成約 ${int(D.dl.n)}件・売上 ${yen(D.dl.amt)}\n` : ''}
 ■ 日ごと（広告費｜クリック｜リストイン）
 ${days.map(([k, t]) => `- ${k}：${yen(t.spend)}｜${int(t.click)}｜${int(t.listin)}`).join('\n')}
