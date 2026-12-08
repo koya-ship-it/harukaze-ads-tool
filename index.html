@@ -385,7 +385,7 @@ table.tb { width: 100%; border-collapse: collapse; font-size: 13px; }
     <div class="rail-sec">導線</div>
     <div id="railProj"></div>
     <div id="railAuth"></div>
-    <div class="rail-foot">データ更新：<span id="src">Grok Bot</span><br><span id="updated"></span><div id="tok"></div></div>
+    <div class="rail-foot">データ更新：<span id="src">Grok Bot</span><br><span id="updated"></span><div id="tok"></div><button class="btn" id="refBtn" style="margin-top:8px;width:100%;justify-content:center">数値を最新にする</button><div id="refMsg" style="margin-top:4px"></div></div>
   </nav>
 
   <div class="main">
@@ -1512,7 +1512,7 @@ function boot() {
   S.lp = AD_DATA.lps[0].id;
   $('#railProj').innerHTML = AD_DATA.projects.map(p => `<button class="rail-item sub" data-proj="${esc(p.id)}"><span class="dot"></span><span class="t">${esc(p.name)}</span></button>`).join('');
   $('#updated').textContent = AD_DATA.updatedAt;
-  if (AD_DATA.listinSource) $('#src').textContent = 'Metaから毎朝自動';
+  if (AD_DATA.listinSource) $('#src').textContent = 'Metaから3時間おき';
   if (AD_DATA.tokenExpiresAt) { const left = Math.ceil((new Date(AD_DATA.tokenExpiresAt) - new Date()) / 864e5); $('#tok').textContent = left >= 0 ? `トークン期限 あと${left}日` : 'トークンの期限切れ'; if (left < 10) $('#tok').style.color = '#ff8f8f'; }
   /* #rank や #lp、#lp-sp、#lp=lp2 を付けて開くと、その画面から始まる */
   location.hash.slice(1).split('-').forEach(h => { const [k, v] = h.split('='); if (k === 'p' && AD_DATA.projects.some(p => p.id === v)) enter(v); if (['dash', 'rank', 'lp'].includes(k)) S.view = k; if (k === 'trend') { S.proj = null; S.view = 'trend'; } if (k === 'sp') S.dev = 'sp'; if (k === 'lp' && lpOf(v)) S.lp = v; });
@@ -1563,6 +1563,26 @@ function auInit() {
   let t = null; try { t = localStorage.getItem('hz-ses'); } catch (e) {}
   if (t) { AU.tok = t; auEnter(); } else auRail();
 }
+/* 数値を最新にする：受け口にMetaの取り直しを頼み、data.json の時刻が変わったら開き直す。Lステップと属性は毎日9時・17時の自動確認のまま */
+async function refNow() {
+  const b = $('#refBtn'), m = $('#refMsg'); if (!b || b.disabled) return;
+  if (!AU.me) { m.textContent = '先にGoogleでログインしてください。'; return; }
+  const at = async () => { try { return (await (await fetch('data.json?t=' + Date.now(), { cache: 'no-store' })).json()).updatedAt; } catch (e) { return null; } };
+  b.disabled = true; b.textContent = '取り直しています…'; m.textContent = '';
+  try {
+    const before = await at();
+    await auCall('/refresh', { method: 'POST' });
+    m.textContent = '1〜3分ほどで新しくなります。このままお待ちください。';
+    for (let i = 0; i < 36; i++) {
+      await new Promise(r => setTimeout(r, 10000));
+      const now = await at();
+      if (now && now !== before) { location.reload(); return; }
+    }
+    m.textContent = '時間がかかっています。少しおいてページを開き直してください。';
+  } catch (e) { m.textContent = e.message; }
+  b.disabled = false; b.textContent = '数値を最新にする';
+}
+document.addEventListener('click', e => { if (e.target.id === 'refBtn') refNow(); });
 async function auLoadMembers() { try { const j = await auCall('/members'); AU.members = j.members; AU.roles = j.roles; } catch (e) { AU.note = e.message; if (e.status === 401) return auOut(); } if (S.view === 'members') render(); }
 function viewMembers() {
   if (!AU.me) return '<div class="card"><div class="card-b">左の「Googleでログイン」からログインしてください。</div></div>';
