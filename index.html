@@ -823,10 +823,20 @@ function smBrief() {
   const m = D.now, pv = D.prev, hasPv = pv.spend > 0, vs = t => hasPv ? t : '', r = (a, b) => b ? pct(a / b, 1) : '—';
   const line = (n, x) => `${yen(x.spend)}｜表示 ${int(x.imp)}｜クリック ${int(x.click)}（率 ${pct(x.ctr)}）｜リストイン ${int(x.listin)}（クリックからの率 ${pct(x.cvr, 1)}）｜1件 ${cpaTxt(x)}`;
   /* 同じ名前の広告は、広告セットをまたいで1つにまとめる */
+  const base = c => c.adset && c.name.endsWith('｜' + c.adset) ? c.name.slice(0, -c.adset.length - 1) : c.name;
   const by = (key) => { const g = new Map(); cs.forEach(c => { const k = key(c); if (!g.has(k)) g.set(k, []); g.get(k).push(c); }); return [...g].map(([k, list]) => ({ k, list, m: derive(sum(list.flatMap(c => slice(c)))) })).filter(o => o.m.spend > 0).sort((a, b) => D.un ? b.m.click - a.m.click : b.m.listin - a.m.listin || b.m.spend - a.m.spend); };
-  const base = c => c.adset && c.name.endsWith('｜' + c.adset) ? c.name.slice(0, -c.adset.length - 1) : c.name, crs = by(base), sets = by(c => c.adset || '（不明）'), lps = lpsNow().map(l => ({ l, ...lpStat(l) })).filter(o => o.m.spend > 0);
+  const crs = by(base), sets = by(c => c.adset || '（不明）'), lps = lpsNow().map(l => ({ l, ...lpStat(l) })).filter(o => o.m.spend > 0);
   const days = (() => { const g = new Map(); cs.forEach(c => slice(c).forEach(x => { const k = md(x.date); const t = g.get(k) || { spend: 0, imp: 0, click: 0, lpview: 0, listin: 0 }; for (const f in t) t[f] += x[f]; g.set(k, t); })); return [...g].filter(([, t]) => t.spend > 0); })();
   const at = FC.attend / 100, cl = FC.close / 100, won = D.rsv ? Math.round(D.rsv * at * cl) : 0;
+  /* 比べる相手：ほかの導線の、データにある全期間の数字 */
+  const others = (AD_DATA.projects || []).filter(o => o.id !== pj.id).map(o => {
+    const list = AD_DATA.creatives.filter(c => (o.campaignIds || []).includes(c.campaignId)), rows = list.flatMap(c => c.daily || []).filter(x => x.spend > 0);
+    if (!rows.length) return null;
+    const t = derive(sum(rows)), ds = [...new Set(rows.map(x => +x.date))].sort((a, b) => a - b).map(n => new Date(n)), broken = t.click > 50 && t.lpview / t.click < 0.2;
+    const g = new Map(); list.forEach(c => { const k = base(c); g.set(k, (g.get(k) || []).concat(c.daily || [])); });
+    const top = [...g].map(([k, v]) => ({ k, m: derive(sum(v)) })).filter(x => x.m.spend > 0).sort((a, b) => b.m.spend - a.m.spend).slice(0, 4);
+    return `- ${o.name}（${md(ds[0])}〜${md(ds[ds.length - 1])}・配信 ${ds.length}日・${[...new Set(list.map(c => c.format))].join('と')}）：広告費 ${yen(t.spend)}｜クリック率 ${pct(t.ctr)}｜クリック1回 ${t.click ? yen(t.spend / t.click) : '—'}｜${broken ? 'LP到達と登録は計測が取れていない（比べない）' : `LP到達率 ${r(t.lpview, t.click)}｜LPからの登録率 ${r(t.listin, t.lpview)}｜クリックからの登録率 ${r(t.listin, t.click)}｜1件 ${cpaTxt(t)}`}
+${top.map(x => `   ・${x.k}：${yen(x.m.spend)}｜クリック率 ${pct(x.m.ctr)}${broken ? '' : `｜クリックからの登録率 ${pct(x.m.cvr, 1)}｜1件 ${cpaTxt(x.m)}`}`).join('\n')}`; }).filter(Boolean);
   const data = `■ 導線
 - 名前：${pj.name}
 - 見ている期間：${recent()}${hasPv ? '（比べる相手：その前の同じ長さ）' : '（この期間より前は配信が無いので、前との比較は無い）'}
@@ -851,11 +861,17 @@ ${crs.map((o, i) => { const c = o.list[0]; return `${i + 1}. ${o.k}［${c.format
 ${sets.map(o => `- ${o.k}（広告 ${o.list.length}本）：${line('', o.m)}`).join('\n')}
 
 ■ LPごと
-${lps.length ? lps.map(o => `- ${o.l.name}（${o.l.url || 'URL不明'}）：広告 ${o.cs.length}本｜${line('', o.m)}`).join('\n') : '- この期間に配信のあるLPはない'}`;
+${lps.length ? lps.map(o => `- ${o.l.name}（${o.l.url || 'URL不明'}）：広告 ${o.cs.length}本｜${line('', o.m)}`).join('\n') : '- この期間に配信のあるLPはない'}
+- この導線のLP到達率 ${r(m.lpview, m.click)}｜LPからの登録率 ${r(m.listin, m.lpview)}｜クリック1回 ${m.click ? yen(m.spend / m.click) : '—'}
+${others.length ? `
+■ ほかの導線（比べる相手。広告ツールにある全期間の数字。期間・形式・リストインの数え方が違うので目安として使う）
+${others.join('\n')}` : ''}`;
   const doFunnel = SM.scope !== 'cr', doCr = SM.scope !== 'funnel';
   const steps = [
     `実物を見る。${doCr ? '上の「実物」のURLを全部開いて、画像は目で見る（動画は冒頭3秒と全体の流れを見る）。' : ''}LPも開いて、ファーストビューから登録ボタンまでを見る。名前や数字だけから中身を想像して書かない。開けなかった物は「見られなかった」と書く。`,
     doFunnel && `ファネル全体を見る。表示 → クリック → LP到達 → リストイン → 予約 のどの段が一番細いか、${hasPv ? '前の期間と比べてどの段が動いたかを、' : ''}数字で言う。その段が細い理由を、広告・LP・LINEの中身から考える。`,
+    `導線ひとつだけで語らない。「ほかの導線」の数字を引いて、広告全体の目線で言う。クリック率・クリック1回の費用・LP到達率・LPからの登録率・1件の費用を並べ、「あの導線はこうだったが、今回はこうだった」の形で、今回の数字が良いのか悪いのかを判断する。同じ形の広告（同じコピー、体験談の動画、告知バナーなど）がほかの導線にあれば、その結果も引く。計測が取れていない導線は比べず、そう書く。`,
+    doCr && `クリエイティブを、当たり・外れ・まだ判断できない の3つに仕分ける。基準を先に書く（例：1件の費用が導線の平均より安い＝当たり、高い＝外れ、広告費が少なすぎる＝まだ判断できない）。当たりの章と外れの章に分け、それぞれの最後に「当たりに共通すること」「外れに共通すること」を、ほかの導線の例も引いて1枚にまとめる。`,
     doCr && `クリエイティブを、全部、1本ずつ考察する。上位だけにしない。1本ごとに次の4つを書く。
    ・狙い：この広告は何を試したのか（どんな相手に、何で目を止め、何を約束したか）。実物を見て言葉にする
    ・当たった仮説：数字で裏付けられたこと（例：クリック率が高い＝最初の一目で止まっている）
@@ -872,9 +888,11 @@ ${lps.length ? lps.map(o => `- ${o.l.name}（${o.l.url || 'URL不明'}）：広�
     '表紙：導線の名前、期間',
     '結論：この期間に起きたことを3行で',
     '全体の数字：広告費・リストイン・1件の費用・予約・予約1人の費用' + (hasPv ? '（前の期間との比較つき）' : ''),
-    doFunnel && 'ファネル：表示から予約までの図と、一番細い段、その理由',
-    doCr && 'クリエイティブごと：全部を1本1枚の「考察ボード」にする。制作意図の手書き解説ボードと同じ形で、中央に実物のデザインを大きく置き、デザインの該当する場所から引き出し線を伸ばして、手書き風の書体で注記を書く。注記の中身は制作意図ではなく結果の考察：その部分が「なぜ受けたか」（緑の線）／「なぜ受けなかったか」（赤茶の線）を、根拠の数字と一緒に2〜3行で。注記は1枚に3〜4つ。上に、その広告の結論を1文で。下に、広告費・クリック率・登録率・リストイン・1件の費用を並べる。動画は、冒頭のコマと流れが分かるコマを並べた上で同じように注記する。配信が少ない物も省かず、線を灰色にして「まだ判断できない」と兆しを書く。作品集やフォルダに制作意図の記録があれば読み、意図どおりに受けたか・外れたかを照らして書く',
-    doCr && 'クリエイティブから見えた型：当たった物の共通点と、外れた物との違い',
+    '目次',
+    'ほかの導線と比べる：導線どうしの表（クリック率・クリック1回・LP到達率・LPの登録率・1件）と、そこから言えること',
+    doFunnel && 'ファネル：表示から予約までの図と、一番細い段、その理由。各段の割合は、ほかの導線の同じ割合と並べて見せる',
+    doCr && 'クリエイティブの仕分け：当たり／外れ／まだ判断できない の3列に、実物の小さな画像と1件の費用を並べる。基準を書く',
+    doCr && 'クリエイティブごと：当たり → 当たりに共通すること → 外れ → 外れに共通すること → まだ判断できない の順に並べ、各ボードの下に「ほかの導線では」を1行添える。全部を1本1枚の「考察ボード」にする。制作意図の手書き解説ボードと同じ形で、中央に実物のデザインを大きく置き、デザインの該当する場所から引き出し線を伸ばして、手書き風の書体で注記を書く。注記の中身は制作意図ではなく結果の考察：その部分が「なぜ受けたか」（緑の線）／「なぜ受けなかったか」（赤茶の線）を、根拠の数字と一緒に2〜3行で。注記は1枚に3〜4つ。上に、その広告の結論を1文で。下に、広告費・クリック率・登録率・リストイン・1件の費用を並べる。動画は、冒頭のコマと流れが分かるコマを並べた上で同じように注記する。配信が少ない物も省かず、線を灰色にして「まだ判断できない」と兆しを書く。作品集やフォルダに制作意図の記録があれば読み、意図どおりに受けたか・外れたかを照らして書く',
     doCr && 'クリエイティブの一覧：全部を1表に。当たり／外れ／まだ判断できない の印つき',
     'LP：LPごとの数字と、気づいたこと',
     '原因のまとめ：事実・推測・未確認に分けて',
@@ -892,6 +910,7 @@ ${slides.map((t, i) => `${i + 1}. ${t}`).join('\n')}
 
 ■ スライドの作り方
 - DesignNOWのスライド機能で作る。この作業フォルダのルール（AGENTS.md）にあるスライドの基準を、作る前と出す前に読む。
+- 見た目はDesignNOWのトンマナ（法人資料の見た目の決まり）に合わせる。
 - 1枚に言うことは1つ。見出しは、その枚の結論を文で書く（「クリエイティブ分析」ではなく「赤い背景の広告だけが登録を取れている」のように）。
 - クリエイティブの枚には、実物の画像を必ず貼る。画像なしで語らない。
 - 数字は大きく、説明は短く。グラフや図にできるものは図にする。
