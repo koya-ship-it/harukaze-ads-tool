@@ -767,8 +767,11 @@ function viewDash() {
   const rateRsv = rsv === null ? '' : viaL ? (lsAll ? `<div class="s"><span>LINE登録→予約 <b class="num">${pct(lsTap / lsAll)}</b>（登録 ${int(lsAll)}人のうち ${int(lsTap)}人・どちらもLステップの累計）</span></div>` : '') : (now.listin ? `<div class="s"><span>リストイン→予約 <b class="num">${pct(rsv / now.listin)}</b>（リストイン ${int(now.listin)}件のうち ${int(rsv)}人）</span></div>` : '');
   /* 流れの図を予約まで伸ばす。率は予約数の枠と同じ割り方 */
   if (rsv !== null) fn.push(['予約', rsv, viaL ? (lsAll ? lsTap / lsAll : null) : (now.listin ? rsv / now.listin : null)]);
+  /* 予約した人の属性。広告経由の内訳があればそれを、無ければ全体を出す */
+  const attL = pj ? (ATT.items || []).filter(i => pj.campaignIds.includes(i.campaignId)) : [], att = attL.find(i => i.scope === '広告経由' && !i.segment) || attL.find(i => i.scope === '全体') || null;
+  const attTxt = i => (i.attributes || []).filter(a => a.n > 0).map(a => `${a.name} ${pct(a.n / i.answered, 0)}`).join('・');
   const dl = dealSum(d => !pj || pj.campaignIds.includes(d.campaignId));
-  SMD = { now, prev, rsv, viaL, lsAll, lsTap, lsN, lsNew, lsNewBase, un, dl };
+  SMD = { now, prev, rsv, viaL, lsAll, lsTap, lsN, lsNew, lsNewBase, un, dl, attL };
   return `${un ? '<div class="pj-w" style="margin:0 0 14px;font-size:12.5px;padding:10px 14px">この導線は、Metaで登録（リストイン）をほぼ計測できていません。LPにMetaの計測タグが入っていないか、登録がLINE側で起きているためです。下の数字はクリックを基準に見てください。リストイン数と1件の費用は、実態と違うので参考にしないでください。</div>' : ''}
   ${typeof dzHtml === 'function' ? dzHtml() : ''}
   <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
@@ -778,7 +781,7 @@ function viewDash() {
       ${lsN === null ? '' : `<div class="s"><span>LINEの実際の登録（Lステップ） <b class="num">${int(lsN)}</b>件 ・ ${esc(lsAt)} に確認</span></div>`}${lsNew === null || !lsNewBase ? '' : `<div class="s"><span>新規率 <b class="num">${pct(lsNew / lsNewBase)}</b>（新規 ${int(lsNew)}人・既存 ${int(lsNewBase - lsNew)}人）${lsNew && now.spend ? ` ・ 新規1人 <b class="num">${yen(now.spend / lsNew)}</b>` : ''}</span></div>`}${rateIn}</div>
     <div class="card kpi hero"><div class="l">予約数（${perLbl()}・広告から）</div><div class="v">${rsv === null ? '—' : int(rsv)}<small>${rsv === null ? '' : '人'}</small></div>
       <div class="s"><span>${viaL ? `Lステップで予約ボタンを押した人（配信開始からの累計） ・ ${esc(lsAt)} に確認` : rsv === null ? 'マーケツールの数字がまだ入っていません' : `${esc(MKT.source || 'マーケツール')} ・ ${esc(MKT.asOf || '')}時点`}</span></div>
-      ${lsTap === null || viaL ? '' : `<div class="s"><span>LINEで予約ボタンを押した人（Lステップ・累計） <b class="num">${int(lsTap)}</b>人 ・ ${esc(lsAt)} に確認</span></div>`}${rateRsv}</div>
+      ${lsTap === null || viaL ? '' : `<div class="s"><span>LINEで予約ボタンを押した人（Lステップ・累計） <b class="num">${int(lsTap)}</b>人 ・ ${esc(lsAt)} に確認</span></div>`}${rateRsv}${att && att.answered ? `<div class="s"><span>予約した人の仕事（${esc(att.scope)}・回答 ${int(att.answered)}人）：${esc(attTxt(att))} ・ ${esc(ATT.asOf || '')}時点</span></div>` : ''}</div>
     ${k('使った広告費', yen(now.spend), delta(now.spend, prev.spend), `<span>クリック率 ${pct(now.ctr)}${now.click ? ` ・ クリック1回 ${yen(now.cpc)}` : ''}</span>`)}
     ${k('リストインCPA（1件の費用）', cpaTxt(now), delta(now.cpa, prev.cpa, true), hasT() ? `<span>目標 ${yen(AD_DATA.targetCpa)}</span>` : '')}
     <div class="card kpi"><div class="l">予約CPA（予約1人の費用）</div><div class="v">${rsv && now.spend ? yen(now.spend / rsv) : '—'}</div><div class="s"><span>広告費 ÷ 広告からの予約</span></div></div>
@@ -839,8 +842,10 @@ function smBrief() {
     const top = [...g].map(([k, v]) => ({ k, m: derive(sum(v)) })).filter(x => x.m.spend > 0).sort((a, b) => b.m.spend - a.m.spend).slice(0, 4);
     const lr = (LST.items || []).filter(i => (o.campaignIds || []).includes(i.campaignId)).flatMap(i => i.daily || []), ln = lr.reduce((a, x) => a + (+x.n || 0), 0), lw = lr.filter(x => x.new != null), lnw = lw.reduce((a, x) => a + (+x.new || 0), 0), lwb = lw.reduce((a, x) => a + (+x.n || 0), 0);
     const lsTxt = ln ? `｜Lステップで確かめた実際の登録 ${int(ln)}人（1人 ${yen(t.spend / ln)}・クリックから ${r(ln, t.click)}）${lwb ? `・新規率 ${r(lnw, lwb)}${lnw ? `（新規1人 ${yen(t.spend / lnw)}）` : ''}` : ''}` : '';
+    const oa = (ATT.items || []).filter(i => (o.campaignIds || []).includes(i.campaignId)), oat = oa.find(i => i.scope === '全体') || oa[0];
+    const attO = oat && oat.answered ? `\n   ・予約した人の属性（${oat.scope}・回答 ${int(oat.answered)}人）：${oat.attributes.filter(a => a.n > 0).map(a => `${a.name} ${r(a.n, oat.answered)}`).join('／')}` : '';
     return `- ${o.name}（${md(ds[0])}〜${md(ds[ds.length - 1])}・配信 ${ds.length}日・${[...new Set(list.map(c => c.format))].join('と')}）：広告費 ${yen(t.spend)}｜クリック率 ${pct(t.ctr)}｜クリック1回 ${t.click ? yen(t.spend / t.click) : '—'}${lsTxt}｜${broken ? 'LP到達と登録は計測が取れていない（比べない）' : `LP到達率 ${r(t.lpview, t.click)}｜LPからの登録率 ${r(t.listin, t.lpview)}｜クリックからの登録率 ${r(t.listin, t.click)}｜1件 ${cpaTxt(t)}`}
-${top.map(x => `   ・${x.k}：${yen(x.m.spend)}｜クリック率 ${pct(x.m.ctr)}${broken ? '' : `｜クリックからの登録率 ${pct(x.m.cvr, 1)}｜1件 ${cpaTxt(x.m)}`}`).join('\n')}`; }).filter(Boolean);
+${top.map(x => `   ・${x.k}：${yen(x.m.spend)}｜クリック率 ${pct(x.m.ctr)}${broken ? '' : `｜クリックからの登録率 ${pct(x.m.cvr, 1)}｜1件 ${cpaTxt(x.m)}`}`).join('\n')}${attO}`; }).filter(Boolean);
   const data = `■ 導線
 - 名前：${pj.name}
 - 見ている期間：${recent()}${hasPv ? '（比べる相手：その前の同じ長さ）' : '（この期間より前は配信が無いので、前との比較は無い）'}
@@ -853,7 +858,11 @@ ${D.un ? '- 注意：この導線は、Metaで登録（リストイン）をほ�
 - リストイン ${int(m.listin)}（クリックからの率 ${r(m.listin, m.click)}${vs(`／前の期間 ${int(pv.listin)}件`)}）・1件の費用 ${cpaTxt(m)}${vs(`（前の期間 ${cpaTxt(pv)}）`)}
 ${D.lsN === null ? '' : `- LINEの実際の登録（Lステップ・この期間） ${int(D.lsN)}件${D.lsNew === null || !D.lsNewBase ? '' : `。新規率 ${r(D.lsNew, D.lsNewBase)}（新規 ${int(D.lsNew)}人・既存 ${int(D.lsNewBase - D.lsNew)}人。新規＝この広告で初めてLINEに登録した人）${D.lsNew && m.spend ? `。新規1人 ${yen(m.spend / D.lsNew)}` : ''}`}\n`}${D.rsv === null ? '- 予約数：まだ数字が入っていない' : D.viaL ? `- 予約 ${int(D.rsv)}人（Lステップで予約ボタンを押した人・配信開始からの累計）。LINE登録 ${int(D.lsAll)}人のうち ${r(D.lsTap, D.lsAll)}` : `- 予約 ${int(D.rsv)}人（広告から）。リストインからの率 ${r(D.rsv, m.listin)}`}
 ${D.rsv && m.spend ? `- 予約1人の費用 ${yen(m.spend / D.rsv)}\n- ROASの予測：予約→参加 ${FC.attend}%、参加→成約 ${FC.close}%、単価 ${yen(FC.price)} と置くと、成約 ${int(won)}人・売上 ${yen(won * FC.price)}・ROAS ${(won * FC.price / m.spend * 100).toFixed(0)}%（置いた数字であって実績ではない）\n` : ''}${D.dl && D.dl.n ? `- 実際の成約 ${int(D.dl.n)}件・売上 ${yen(D.dl.amt)}\n` : ''}
-■ 日ごと（広告費｜クリック｜リストイン）
+${(D.attL || []).length ? `■ 予約した人の属性（マーケツールの予約後アンケート。${ATT.asOf || ''}時点。割合の分母は回答した人）
+${D.attL.map(i => `- ${i.scope}${i.segment ? '・' + i.segment : ''}（予約 ${int(i.total)}人・回答 ${int(i.answered)}人。設問「${i.question}」）：${i.attributes.map(a => `${a.name} ${int(a.n)}人（${r(a.n, i.answered)}）`).join('／')}${i.note ? `\n   注：${i.note}` : ''}`).join('\n')}
+- 広告・クリエイティブごとの属性は記録が無く、分けられない。属性は導線全体の事実として使い、広告ごとの話は推測と明記する。
+
+` : ''}■ 日ごと（広告費｜クリック｜リストイン）
 ${days.map(([k, t]) => `- ${k}：${yen(t.spend)}｜${int(t.click)}｜${int(t.listin)}`).join('\n')}
 
 ■ クリエイティブごと（${crs.length}本。同じ名前の広告は広告セットをまたいで合計。${D.un ? 'クリック' : 'リストイン'}が多い順。この並びがそのまま順位）
@@ -909,9 +918,10 @@ ${others.join('\n')}` : ''}`;
     'ほかの導線と比べる：導線どうしの表（クリック率・クリック1回・LP到達率・登録率・1人の費用・新規率）と、そこから言えること',
     doFunnel && 'ファネル：表示から予約までの図と、一番細い段、その理由。各段の割合は、ほかの導線の同じ割合と並べて見せる',
     doFunnel && '配信先（広告セット）ごと：どの相手で取れたか。リストイン数・広告費・登録率を並べる',
-    doCr && 'クリエイティブの順位と仕分け：順位の順に、実物の小さな画像・リストイン数・広告費を並べ、当たり／外れ／まだ判断できない に分ける。基準を書く',
-    doCr && 'クリエイティブごと：当たり → 当たりに共通すること → 外れ → 外れに共通すること → まだ判断できない の順に並べ、各ボードの下に「ほかの導線では」を1行添える。全部を1本1枚の「考察ボード」にする。中央に実物のデザインを大きく置き、デザインの該当する場所から引き出し線を伸ばして、手書き風の書体で注記を書く。注記は「見た人がそこで何を思ったか」と「なぜ受けたか」（緑の線）／「なぜ受けなかったか」（赤茶の線）を、裏付けの数字と一緒に2〜3行で。注記は1枚に3〜4つ。上に、その広告の結論を1文で（誰のどんな気持ちに届いたか）。下に、順位・リストイン数・広告費・登録率・クリック率を並べ、1件の費用は参考として小さく。動画は、冒頭のコマと流れが分かるコマを並べた上で同じように注記する。配信が少ない物も省かず、線を灰色にして「まだ判断できない」と兆しを書く。作品集やフォルダに制作意図の記録があれば読み、意図どおりに受けたか・外れたかを照らして書く',
-    doCr && 'クリエイティブの一覧：全部を順位の順に1表に。当たり／外れ／まだ判断できない の印つき',
+    '誰が来たのか：予約した人の属性の内訳（人数と割合の棒）。ほかの導線の内訳、広告で初めて来た人だけの内訳と並べ、そこから言えることを1文で。属性の記録が無い導線は「未確認」と書いてこの枚を置く',
+    doCr && 'クリエイティブの順位と仕分け：順位の順に、実物の小さな画像・リストイン数・広告費を並べ、当たり／伸びしろ／外れ／まだ判断できない の4列に分ける。基準を書く',
+    doCr && 'クリエイティブごと：当たり → 当たりに共通すること → 伸びしろ → 外れ → 伸びしろと外れから分かること → まだ判断できない の順に並べ、各ボードの下に「ほかの導線では」を1行添える。全部を1本1枚の「考察ボード」にする。中央に実物のデザインを大きく置き、デザインの該当する場所から引き出し線を伸ばして、手書き風の書体で注記を書く。注記は「見た人がそこで何を思ったか」と「なぜ受けたか」（緑の線）／「なぜ受けなかったか」（赤茶の線）を、裏付けの数字と一緒に2〜3行で。注記は1枚に4つ（左右に2つずつ）で、1つ目は「見た人の気持ち」。1つの注記は、見出し1行と本文2〜3行、1行は全角13字まで。上に、その広告の結論を1文で（誰のどんな気持ちに届いたか）。下に、リストイン数・全体に占める割合・広告費・広告費の割合・登録率・クリック率を並べる（1件の費用はボードに載せず、一覧表に参考として薄く載せる）。動画は、冒頭のコマと流れが分かるコマを並べた上で同じように注記する。配信が少ない物も省かず、線を灰色にして「まだ判断できない」と兆しを書く。作品集やフォルダに制作意図の記録があれば読み、意図どおりに受けたか・外れたかを照らして書く',
+    doCr && 'クリエイティブの一覧：全部を順位の順に1表に。当たり／伸びしろ／外れ／まだ判断できない の印つき',
     'LP：LPごとの数字と、気づいたこと',
     '原因のまとめ：事実・推測・未確認に分けて',
     '次にやること：3つまで、優先順'
@@ -1060,6 +1070,7 @@ function dealGrid(t, m, id, note) {
   return `<div class="mgrid"><div>成約<b class="num">${int(t.n)}</b></div><div>売上<b class="num">${t.amt ? yen(t.amt) : '—'}</b></div><div>成約率（成約÷リストイン）<b class="num">${t.n > 0 && m.listin ? (t.n / m.listin * 100).toFixed(1) + '%' : '—'}</b></div><div>成約1件の費用<b class="num">${t.n > 0 && m.spend ? yen(m.spend / t.n) : '—'}</b></div><div>ROAS（売上÷広告費）<b class="num">${t.amt > 0 && m.spend ? (t.amt / m.spend * 100).toFixed(0) + '%' : '—'}</b></div></div>
     <div class="deal-a"><a class="btn" data-deal="${esc(id)}" href="${REPO}/actions/workflows/add-deal.yml" target="_blank" rel="noopener">成約を記入する</a><span class="deal-n" id="dealOk">${note}</span></div>`;
 }
+let ATT = { items: [] };  /* 予約した人の属性（attributes.json）。マーケツールの予約後アンケートの人数だけ。名前は入れない */
 let LST = { items: [] };  /* Lステップで確かめた実際のLINE登録（lstep.json）。人数の集計だけ。名前は入れない */
 let MKT = { items: [] };  /* マーケツールから持ってきた予約数（marketing.json） */
 const GENRES = [
@@ -1492,6 +1503,7 @@ document.addEventListener('change', e => { if (e.target.id === 'alw') { AL.w = e
 document.addEventListener('input', e => { if (e.target.id !== 'rvq') return; R.q = e.target.value; render(); const i = $('#rvq'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); });
 fetch('deals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (Array.isArray(a)) { DEALS = a; if (S.view !== 'home' && S.view !== 'trend') render(); } }).catch(() => {});
 fetch('rivals.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { RIV = a; if (S.view === 'trend') render(); } }).catch(() => {});
+fetch('attributes.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { ATT = a; if (S.view === 'dash') render(); } }).catch(() => {});
 fetch('lstep.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { LST = a; if (S.view === 'dash') render(); } }).catch(() => {});
 fetch('marketing.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(a => { if (a && Array.isArray(a.items)) { MKT = a; if (S.view === 'dash') render(); } }).catch(() => {});
 addEventListener('resize', () => S.view === 'dash' && drawChart());
