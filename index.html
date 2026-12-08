@@ -820,23 +820,23 @@ let SMD = null;
 const SM = { scope: 'all', out: 'slide', open: false };
 function smBrief() {
   const pj = P(), D = SMD, cs = AD_DATA.creatives.filter(inCamp), abs = u => { try { return new URL(u, location.href).href; } catch (e) { return u; } };
-  const m = D.now, pv = D.prev, r = (a, b) => b ? pct(a / b, 1) : '—';
+  const m = D.now, pv = D.prev, hasPv = pv.spend > 0, vs = t => hasPv ? t : '', r = (a, b) => b ? pct(a / b, 1) : '—';
   const line = (n, x) => `${yen(x.spend)}｜表示 ${int(x.imp)}｜クリック ${int(x.click)}（率 ${pct(x.ctr)}）｜リストイン ${int(x.listin)}（クリックからの率 ${pct(x.cvr, 1)}）｜1件 ${cpaTxt(x)}`;
   /* 同じ名前の広告は、広告セットをまたいで1つにまとめる */
   const by = (key) => { const g = new Map(); cs.forEach(c => { const k = key(c); if (!g.has(k)) g.set(k, []); g.get(k).push(c); }); return [...g].map(([k, list]) => ({ k, list, m: derive(sum(list.flatMap(c => slice(c)))) })).filter(o => o.m.spend > 0).sort((a, b) => D.un ? b.m.click - a.m.click : b.m.listin - a.m.listin || b.m.spend - a.m.spend); };
-  const crs = by(c => c.name), sets = by(c => c.adset || '（不明）'), lps = lpsNow().map(l => ({ l, ...lpStat(l) })).filter(o => o.m.spend > 0);
+  const base = c => c.adset && c.name.endsWith('｜' + c.adset) ? c.name.slice(0, -c.adset.length - 1) : c.name, crs = by(base), sets = by(c => c.adset || '（不明）'), lps = lpsNow().map(l => ({ l, ...lpStat(l) })).filter(o => o.m.spend > 0);
   const days = (() => { const g = new Map(); cs.forEach(c => slice(c).forEach(x => { const k = md(x.date); const t = g.get(k) || { spend: 0, imp: 0, click: 0, lpview: 0, listin: 0 }; for (const f in t) t[f] += x[f]; g.set(k, t); })); return [...g].filter(([, t]) => t.spend > 0); })();
   const at = FC.attend / 100, cl = FC.close / 100, won = D.rsv ? Math.round(D.rsv * at * cl) : 0;
   const data = `■ 導線
 - 名前：${pj.name}
-- 見ている期間：${recent()}（比べる相手：その前の同じ長さ）
-- データの時点：${AD_DATA.updatedAt ? new Date(AD_DATA.updatedAt).toLocaleString('ja-JP') : '不明'}
+- 見ている期間：${recent()}${hasPv ? '（比べる相手：その前の同じ長さ）' : '（この期間より前は配信が無いので、前との比較は無い）'}
+- データの時点：${AD_DATA.updatedAt || '不明'}
 ${D.un ? '- 注意：この導線は、Metaで登録（リストイン）をほぼ計測できていない。リストインの数字は実態と違うので、クリックを基準に見る。\n' : ''}
 ■ 全体の数字（広告 → 予約）
-- 広告費 ${yen(m.spend)}（前の期間 ${yen(pv.spend)}）
-- 表示 ${int(m.imp)} → クリック ${int(m.click)}（クリック率 ${pct(m.ctr)}／前の期間 ${pct(pv.ctr)}）
+- 広告費 ${yen(m.spend)}${vs(`（前の期間 ${yen(pv.spend)}）`)}
+- 表示 ${int(m.imp)} → クリック ${int(m.click)}（クリック率 ${pct(m.ctr)}${vs(`／前の期間 ${pct(pv.ctr)}`)}）
 - LP到達 ${int(m.lpview)}（クリックからの率 ${r(m.lpview, m.click)}）
-- リストイン ${int(m.listin)}（クリックからの率 ${r(m.listin, m.click)}／前の期間 ${int(pv.listin)}件）・1件の費用 ${cpaTxt(m)}（前の期間 ${cpaTxt(pv)}）
+- リストイン ${int(m.listin)}（クリックからの率 ${r(m.listin, m.click)}${vs(`／前の期間 ${int(pv.listin)}件`)}）・1件の費用 ${cpaTxt(m)}${vs(`（前の期間 ${cpaTxt(pv)}）`)}
 ${D.lsN === null ? '' : `- LINEの実際の登録（Lステップ・この期間） ${int(D.lsN)}件\n`}${D.rsv === null ? '- 予約数：まだ数字が入っていない' : D.viaL ? `- 予約 ${int(D.rsv)}人（Lステップで予約ボタンを押した人・配信開始からの累計）。LINE登録 ${int(D.lsAll)}人のうち ${r(D.lsTap, D.lsAll)}` : `- 予約 ${int(D.rsv)}人（広告から）。リストインからの率 ${r(D.rsv, m.listin)}`}
 ${D.rsv && m.spend ? `- 予約1人の費用 ${yen(m.spend / D.rsv)}\n- ROASの予測：予約→参加 ${FC.attend}%、参加→成約 ${FC.close}%、単価 ${yen(FC.price)} と置くと、成約 ${int(won)}人・売上 ${yen(won * FC.price)}・ROAS ${(won * FC.price / m.spend * 100).toFixed(0)}%（置いた数字であって実績ではない）\n` : ''}${D.dl && D.dl.n ? `- 実際の成約 ${int(D.dl.n)}件・売上 ${yen(D.dl.amt)}\n` : ''}
 ■ 日ごと（広告費｜クリック｜リストイン）
@@ -844,7 +844,7 @@ ${days.map(([k, t]) => `- ${k}：${yen(t.spend)}｜${int(t.click)}｜${int(t.lis
 
 ■ クリエイティブごと（${crs.length}本。同じ名前の広告は広告セットをまたいで合計。${D.un ? 'クリック' : 'リストイン'}が多い順）
 ${crs.map((o, i) => { const c = o.list[0]; return `${i + 1}. ${o.k}［${c.format}${o.list.every(isOff) ? '・停止済み' : ''}］
-   ${line('', o.m)}
+   ${line('', o.m)}${o.list.length > 1 ? '\n   広告セット別：' + o.list.map(x => ({ x, m: stat(x) })).filter(y => y.m.spend > 0).map(y => `${y.x.adset} ${yen(y.m.spend)}・リストイン ${int(y.m.listin)}・1件 ${cpaTxt(y.m)}`).join('／') : ''}
    実物：${c.format === '動画' && imgOk(c.videoUrl) ? c.videoUrl + '（動画）' : imgOk(c.imageUrl) ? abs(c.imageUrl) : '（画像が取れていない）'}`; }).join('\n')}
 
 ■ 広告セットごと
@@ -855,7 +855,7 @@ ${lps.length ? lps.map(o => `- ${o.l.name}（${o.l.url || 'URL不明'}）：広�
   const doFunnel = SM.scope !== 'cr', doCr = SM.scope !== 'funnel';
   const steps = [
     `実物を見る。${doCr ? '上の「実物」のURLを全部開いて、画像は目で見る（動画は冒頭3秒と全体の流れを見る）。' : ''}LPも開いて、ファーストビューから登録ボタンまでを見る。名前や数字だけから中身を想像して書かない。開けなかった物は「見られなかった」と書く。`,
-    doFunnel && `ファネル全体を見る。表示 → クリック → LP到達 → リストイン → 予約 のどの段が一番細いか、前の期間と比べてどの段が動いたかを、数字で言う。その段が細い理由を、広告・LP・LINEの中身から考える。`,
+    doFunnel && `ファネル全体を見る。表示 → クリック → LP到達 → リストイン → 予約 のどの段が一番細いか、${hasPv ? '前の期間と比べてどの段が動いたかを、' : ''}数字で言う。その段が細い理由を、広告・LP・LINEの中身から考える。`,
     doCr && `クリエイティブごとに見る。当たった物・外れた物に分け、1本ずつ「なぜそうなったか」を書く。見るのは、最初に目に入るもの、コピーの切り口、絵とコピーの関係、誰に向けているか、LPの約束とのつながり。当たった物どうしの共通点と、外れた物との違いを、並べて言葉にする。`,
     doCr && `判断できない物は、判断しない。表示やクリックが少なすぎる広告、配信が始まったばかりの広告は「まだ判断できない」に分け、理由（表示の数、配信の日数）を書く。無理に当たり外れを付けない。`,
     `LPごとに見る。同じ広告でもLPで登録率が違うか、LPの中のどこで離れていそうかを書く。`,
@@ -866,7 +866,7 @@ ${lps.length ? lps.map(o => `- ${o.l.name}（${o.l.url || 'URL不明'}）：広�
   const slides = [
     '表紙：導線の名前、期間',
     '結論：この期間に起きたことを3行で',
-    '全体の数字：広告費・リストイン・1件の費用・予約・予約1人の費用（前の期間との比較つき）',
+    '全体の数字：広告費・リストイン・1件の費用・予約・予約1人の費用' + (hasPv ? '（前の期間との比較つき）' : ''),
     doFunnel && 'ファネル：表示から予約までの図と、一番細い段、その理由',
     doCr && '当たったクリエイティブ：実物の画像、数字、なぜ当たったか（1本1枚。多い時は上位3〜5本）',
     doCr && '外れたクリエイティブ：実物の画像、数字、なぜ外れたか（同じく1本1枚）',
