@@ -50,7 +50,7 @@ jobs:
         id: chk
         run: |
           older=$(gh api "repos/$REPO/actions/workflows/update.yml/runs?per_page=30" \
-            -q "[.workflow_runs[] | select(.status != \"completed\") | select(.id < $ME)] | length")
+            -q "[.workflow_runs[] | select(.status != \"completed\") | select(.id < $ME) | select(.created_at > (now - 14400 | todate))] | length")
           echo "older=$older" >> "$GITHUB_OUTPUT"
           echo "自分より前から動いている実行: $older 件"
       - name: 2時間55分待って、次を呼ぶ
