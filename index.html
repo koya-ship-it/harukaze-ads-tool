@@ -1563,25 +1563,33 @@ function auInit() {
   let t = null; try { t = localStorage.getItem('hz-ses'); } catch (e) {}
   if (t) { AU.tok = t; auEnter(); } else auRail();
 }
-/* 数値を最新にする：受け口にMetaの取り直しを頼み、data.json の時刻が変わったら開き直す。Lステップと属性は毎日9時・17時の自動確認のまま */
+/* 数値を最新にする：受け口に頼むと、Metaの数字はGitHubが取り直し、Lステップの人数はこのMacの見張り役がChromeで数える。
+   data.json と lstep.json の時刻が両方変わったら開き直す。Lステップが数えられなかった時は理由を出す（属性は毎日9時・17時の自動確認のまま） */
 async function refNow() {
   const b = $('#refBtn'), m = $('#refMsg'); if (!b || b.disabled) return;
   if (!AU.me) { m.textContent = '先にGoogleでログインしてください。'; return; }
-  const at = async () => { try { return (await (await fetch('data.json?t=' + Date.now(), { cache: 'no-store' })).json()).updatedAt; } catch (e) { return null; } };
+  const get = async f => { try { return await (await fetch(f + '?t=' + Date.now(), { cache: 'no-store' })).json(); } catch (e) { return null; } };
+  const done = note => { try { note ? sessionStorage.setItem('hz-ref', note) : sessionStorage.removeItem('hz-ref'); } catch (e) {} location.reload(); };
   b.disabled = true; b.textContent = '取り直しています…'; m.textContent = '';
   try {
-    const before = await at();
+    const d0 = (await get('data.json') || {}).updatedAt, l0 = (await get('lstep.json') || {}).updatedAt, t0 = Date.now();
     await auCall('/refresh', { method: 'POST' });
-    m.textContent = '1〜3分ほどで新しくなります。このままお待ちください。';
-    for (let i = 0; i < 36; i++) {
+    m.textContent = 'Metaは1〜3分、Lステップは2〜5分ほどで新しくなります。このままお待ちください。';
+    let meta = false;
+    for (let i = 0; i < 42; i++) {
       await new Promise(r => setTimeout(r, 10000));
-      const now = await at();
-      if (now && now !== before) { location.reload(); return; }
+      if (!meta) { const d = (await get('data.json') || {}).updatedAt; if (d && d !== d0) { meta = true; m.textContent = 'Metaの数字は新しくなりました。Lステップを数えています…'; } }
+      const l = (await get('lstep.json') || {}).updatedAt;
+      if (l && l !== l0) { if (meta) return done(''); continue; }
+      const st = await get('lstep_status.json');
+      if (st && st.at && new Date(st.at).getTime() > t0 && meta) return done('Lステップは数えられませんでした：' + (st.message || ''));
     }
+    if (meta) return done('Lステップは新しくなりませんでした。数えるMacが起きていて、ChromeでLステップにログインしている時だけ反映されます。');
     m.textContent = '時間がかかっています。少しおいてページを開き直してください。';
   } catch (e) { m.textContent = e.message; }
   b.disabled = false; b.textContent = '数値を最新にする';
 }
+try { const n = sessionStorage.getItem('hz-ref'); if (n) { sessionStorage.removeItem('hz-ref'); addEventListener('load', () => { const m = $('#refMsg'); if (m) m.textContent = n; }); } } catch (e) {}
 document.addEventListener('click', e => { if (e.target.id === 'refBtn') refNow(); });
 async function auLoadMembers() { try { const j = await auCall('/members'); AU.members = j.members; AU.roles = j.roles; } catch (e) { AU.note = e.message; if (e.status === 401) return auOut(); } if (S.view === 'members') render(); }
 function viewMembers() {
