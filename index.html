@@ -684,6 +684,65 @@ function viewTrend() {
       </div>
     </button>`).join('')}</div>` : `<div class="tr-empty">条件に合う広告がありません。</div>`) + lib;
 }
+/* ---------- 他社の広告を参考に、自社の導線のバナーを作る依頼文 ---------- */
+const RB = { id: null, proj: '' };
+function rivalBrief(t) {
+  const proj = AD_DATA.projects.find(p => p.id === RB.proj) || AD_DATA.projects[0];
+  const abs = u => { try { return new URL(u, location.href).href; } catch (e) { return u; } };
+  const own = !proj ? [] : AD_DATA.creatives.filter(x => proj.campaignIds.includes(x.campaignId) && imgOk(x.imageUrl)).map(x => ({ x, m: stat(x) })).sort((a, b) => b.m.listin - a.m.listin || b.m.click - a.m.click);
+  const best = own[0], lp = best ? (lpOf(best.x.lpId) || {}) : {};
+  const video = t.format === '動画';
+  return `DesignNOWのバナー機能で、次の他社の広告を参考にして、Harukazeの広告バナーを3案作ってください。
+
+■ 参考にする広告（他社）
+- 出している会社：${t.page}
+- 種類：${t.format}
+- 画像：${imgOk(t.thumb) ? abs(t.thumb) : '（未登録。実物を添付します）'}${video ? '\n- この広告は動画です。上の画像は最初の1コマです。動画そのものは下の広告ライブラリで見てください。' : ''}
+- 広告ライブラリ：${rvLib(t)}
+- 見出し：${t.title || '（なし）'}
+- 本文：${(t.body || '（なし）').replace(/\s+/g, ' ')}
+- ボタン：${t.cta || '（なし）'}
+- 飛び先：${t.link || '（LPには飛ばず、広告の中のフォームで登録を受けている）'}
+- 配信の状況：${rvDays(t)}日続けて配信中／同じ広告が${int(t.copies)}本／${t.page}の中で表示が多い順に${t.rank}位
+  （長く配信が続いている広告と、本数を増やしている広告は、成果が出ている可能性が高い）
+
+■ 作る広告（Harukaze）
+- 導線：${proj ? proj.name : ''}
+- リンク先のLP：${lp.url || '（不明。LPのURLを伝えます）'}
+- 今この導線で一番リストインが取れているバナー：${best ? `${best.x.name}（${abs(best.x.imageUrl)}）` : '（まだありません）'}
+  コピーの事実（日付・講師名・特典・価格）と、Harukazeらしさの基準はこのバナーとLPから取る。
+
+■ やってほしいこと
+1. まず参考にする広告の「型」を言葉にする。誰に向けているか／何を約束しているか／最初の一目で何を見せているか／情報の順番／文字と絵の割合／色の使い方／行動の促し方。
+2. その型を、上のHarukazeの導線の中身に当てはめて3案作る。3案は「型のどこを借りるか」がそれぞれ違うこと（例：掴みの作り方を借りる／情報の順番を借りる／絵の見せ方を借りる）。
+3. 借りるのは型だけ。他社のコピーの文言・写真・イラスト・人物・ロゴ・社名・サービス名・数字は使わない。並べて見た時に、他社の広告と見間違える案は出さない。
+4. コピーはHarukazeのLPとバナーにある内容だけで書く。LPにない約束・実績・数字は足さない。
+5. サイズは1080×1080と、上のHarukazeのバナーと同じ比率の2つ。
+
+■ 情報量の決まり（コピーが一瞬で入ること）
+1. 主役はコピー。スマホの大きさで見て、1秒でメインコピーが読めること。読めない案は出さない。
+2. 写真やイラストの中に文字を入れない（看板・画面・吹き出し・ラベルの文字も不可）。
+3. 主役の絵は1つ。この広告の中身と関係が説明できない絵は入れない。
+4. 奇抜さは要らない。見た人が不自然だと感じる絵は出さない。
+
+■ 出すもの
+- 作る前に、読み取った型と、3案の方向を1行ずつ見せて、一度止まる。
+- 完成したバナー3枚。名前は「${proj ? proj.name : 'Harukaze'}_${t.page}参考_A」〜「_C」。
+- 各案に「借りた型／Harukazeの中身に置き換えた所／確かめたい仮説」を1行ずつ。
+- 参考にした広告と3案を並べた比較の1枚（似すぎていないかを自分で確かめるため）。`;
+}
+function rvAiRender() {
+  const t = (RIV.items || []).find(x => x.id === RB.id), box = $('#rvBox'); if (!t || !box) return;
+  if (!AD_DATA.projects.find(p => p.id === RB.proj)) RB.proj = (AD_DATA.projects[0] || {}).id || '';
+  BRIEF = rivalBrief(t);
+  const open = !$('#aiTxt') ? false : !$('#aiTxt').hidden;
+  box.innerHTML = `
+    <div class="ai-h"><b>この広告を参考に、Harukazeのバナーを作る</b><span>この広告の型（掴み・情報の順番・見せ方）を読み取り、選んだ導線の中身で3案作ります。他社のコピーや素材は使いません</span></div>
+    <div class="ai-r"><span>どの導線の広告</span><div class="seg">${AD_DATA.projects.map(p => `<button data-rp="${esc(p.id)}" class="${p.id === RB.proj ? 'on' : ''}">${esc(p.name)}</button>`).join('')}</div></div>
+    <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで作る</button><button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
+    <div class="ai-ok" id="aiOk"></div><textarea id="aiTxt" readonly ${open ? '' : 'hidden'}></textarea>`;
+  $('#aiTxt').value = BRIEF;
+}
 function openRival(id) {
   const t = (RIV.items || []).find(x => x.id === id); if (!t) return;
   const same = (RIV.items || []).filter(x => x.link === t.link).length;
@@ -696,12 +755,14 @@ function openRival(id) {
         ${t.link ? `<button class="btn" data-rk="lp" data-rv="${esc(t.link)}" data-rtab="lp">飛び先のLPを見る</button>
         <button class="btn" data-rk="only" data-rv="${esc(t.link)}" data-rtab="ads">同じLPの広告 ${same}本</button>` : ''}
       </div>
+      <div class="ai" id="rvBox" style="margin-bottom:14px"></div>
       <div class="mgrid"><div>順位（${esc(t.page)}の中）<b class="num">${t.rank}位</b></div><div>配信が続いている<b class="num">${rvDays(t)}日</b></div><div>配信開始<b class="num">${esc(t.start)}</b></div><div>同じ広告の本数<b class="num">${int(t.copies)}本</b></div></div>
       ${t.title ? `<div class="sub" style="margin-top:14px">見出し</div><div style="font-weight:700;margin-top:2px">${esc(t.title)}</div>` : ''}
       ${t.body ? `<div class="sub" style="margin-top:12px">本文</div><div style="white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.7;margin-top:2px">${esc(t.body)}</div>` : ''}
       ${t.by && t.by !== t.page ? `<div class="sub" style="margin-top:12px">広告を出している名義</div><div style="font-size:13px;margin-top:2px">${esc(t.by)}</div>` : ''}
       <div class="sub" style="margin-top:12px">飛び先</div><div style="font-size:12.5px;word-break:break-all;margin-top:2px">${t.link ? esc(t.link) : 'LPには飛ばず、広告の中のフォームで登録を受けています。'}</div>
     </div>`;
+  RB.id = id; rvAiRender();
   $('#drawer').classList.add('open'); $('#shade').classList.add('open');
 }
 
@@ -1437,10 +1498,11 @@ function render() {
 document.addEventListener('click', e => {
   if (S.calOpen && !e.target.closest('#cal,#calBtn')) { S.calOpen = false; S.pick = null; $('#cal').hidden = true; }
   if (NT.open && !e.target.closest('#ntPanel,#ntBtn')) { NT.open = false; $('#ntPanel').hidden = true; }
-  const t = e.target.closest('[data-rvad],[data-rk],[data-nt],[data-ntcr],[data-ntgo],[data-deal],[data-al],[data-fx],[data-gn],[data-sm],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
+  const t = e.target.closest('[data-rvad],[data-rp],[data-rk],[data-nt],[data-ntcr],[data-ntgo],[data-deal],[data-al],[data-fx],[data-gn],[data-sm],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
   if (e.target.id === 'shade') return closeDrawer();
   if (!t) return;
   const d = t.dataset;
+  if (d.rp) { RB.proj = d.rp; rvAiRender(); return; }
   if (d.rvad) return openRival(d.rvad);
   if (d.nt) { NT.open = !NT.open; ntRender(); return; }
   if (d.ntcr) { NT.open = false; if (d.ntp) enter(d.ntp); if (d.ntk) { B.kind = d.ntk; B.fix = d.ntf ? d.ntf.split(',') : []; } render(); openDrawer(d.ntcr); return; }
