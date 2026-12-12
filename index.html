@@ -685,13 +685,52 @@ function viewTrend() {
     </button>`).join('')}</div>` : `<div class="tr-empty">条件に合う広告がありません。</div>`) + lib;
 }
 /* ---------- 他社の広告を参考に、自社の導線のバナーを作る依頼文 ---------- */
-const RB = { id: null, proj: '' };
+const RB = { id: null, proj: '', kind: 'video' };  /* kind：video＝動画を作る、banner＝バナーを作る */
 function rivalBrief(t) {
   const proj = AD_DATA.projects.find(p => p.id === RB.proj) || AD_DATA.projects[0];
   const abs = u => { try { return new URL(u, location.href).href; } catch (e) { return u; } };
   const own = !proj ? [] : AD_DATA.creatives.filter(x => proj.campaignIds.includes(x.campaignId) && imgOk(x.imageUrl)).map(x => ({ x, m: stat(x) })).sort((a, b) => b.m.listin - a.m.listin || b.m.click - a.m.click);
   const best = own[0], lp = best ? (lpOf(best.x.lpId) || {}) : {};
   const video = t.format === '動画';
+  if (RB.kind === 'video') return `DesignNOWの動画（モーション）機能で、次の他社の広告を参考にして、Harukazeの動画広告を作ってください。
+
+■ 参考にする広告（他社）
+- 出している会社：${t.page}
+- 種類：${t.format}
+- 広告ライブラリ：${rvLib(t)}
+- ${video ? '最初の1コマ' : '画像'}：${imgOk(t.thumb) ? abs(t.thumb) : '（未登録。実物を添付します）'}
+- 見出し：${t.title || '（なし）'}
+- 本文：${(t.body || '（なし）').replace(/\s+/g, ' ')}
+- ボタン：${t.cta || '（なし）'}
+- 飛び先：${t.link || '（LPには飛ばず、広告の中のフォームで登録を受けている）'}
+- 配信の状況：${rvDays(t)}日続けて配信中／同じ広告が${int(t.copies)}本／${t.page}の中で表示が多い順に${t.rank}位
+  （長く配信が続いている広告と、本数を増やしている広告は、成果が出ている可能性が高い）
+
+■ 作る広告（Harukaze）
+- 導線：${proj ? proj.name : ''}
+- リンク先のLP：${lp.url || '（不明。LPのURLを伝えます）'}
+- 今この導線で一番リストインが取れているバナー：${best ? `${best.x.name}（${abs(best.x.imageUrl)}）` : '（まだありません）'}
+  コピーの事実（日付・講師名・特典・価格）と、Harukazeらしさの基準はこのバナーとLPから取る。
+
+■ 進め方
+1. ${video ? '上の広告ライブラリのリンクをブラウザで開き、動画を最初から最後まで見る。開けない・再生できない時は、1コマの画像だけで推測して進めず、ここで止まって動画ファイルを頼む。' : 'この広告は画像なので、上の画像を読み取る。これを動画にした時の流れを考える。'}
+2. 参考にする広告の「型」を言葉にして、編集の指示書にする。${video ? '最初の1〜2秒で何を見せて目を止めているか／場面の順番と、それぞれの秒数／テロップの出し方（位置・大きさ・1画面の文字数・出るタイミング）／カットのテンポ／人が話しているか・音やBGMの使い方／最後の行動の促し方。' : '最初の一目で何を見せているか／情報の順番／文字と絵の割合／色の使い方／行動の促し方。'}
+3. その型を、上のHarukazeの導線の中身に当てはめた構成（場面ごとの絵・テロップ・秒数の表）を作り、見せて一度止まる。
+4. OKが出たら動画を作る。
+
+■ 作り方の決まり
+1. 借りるのは型だけ。他社のコピーの文言・映像・写真・人物・声・BGM・ロゴ・社名・サービス名・数字は使わない。並べて見た時に、他社の広告と見間違える動画は出さない。
+2. テロップの言葉はHarukazeのLPとバナーにある内容だけで書く。LPにない約束・実績・数字は足さない。
+3. 長さは${video ? '参考にする広告と同じくらい（長くても30秒）' : '6〜15秒'}。比率は縦長（9:16）と正方形（1:1）の2つ。
+4. 音が無くても伝わること。テロップは、スマホで見て1画面1メッセージで読める大きさにする。
+5. 最初の1秒で何の広告か分かること。最後は行動を促す1画面で締める。
+6. 人物の実写や声が必要な型で、Harukazeの素材が無い時は、勝手に作らず「この素材が要ります」と書き出して止まる。
+
+■ 出すもの
+- 読み取った型の指示書（場面・秒数・テロップ・動き）。
+- Harukaze版の構成の表。
+- 完成した動画2本（9:16と1:1）。名前は「${proj ? proj.name : 'Harukaze'}_${t.page}参考_動画」。
+- 「借りた型／Harukazeの中身に置き換えた所／確かめたい仮説」を1行ずつ。`;
   return `DesignNOWのバナー機能で、次の他社の広告を参考にして、Harukazeの広告バナーを3案作ってください。
 
 ■ 参考にする広告（他社）
@@ -737,9 +776,10 @@ function rvAiRender() {
   BRIEF = rivalBrief(t);
   const open = !$('#aiTxt') ? false : !$('#aiTxt').hidden;
   box.innerHTML = `
-    <div class="ai-h"><b>この広告を参考に、Harukazeのバナーを作る</b><span>この広告の型（掴み・情報の順番・見せ方）を読み取り、選んだ導線の中身で3案作ります。他社のコピーや素材は使いません</span></div>
+    <div class="ai-h"><b>この広告を参考に、Harukazeの${RB.kind === 'video' ? '動画' : 'バナー'}を作る</b><span>${RB.kind === 'video' ? 'この広告の型（最初の掴み・場面の順番・テロップ・テンポ）を読み取り、選んだ導線の中身で動画にします' : 'この広告の型（掴み・情報の順番・見せ方）を読み取り、選んだ導線の中身で3案作ります'}。他社のコピーや素材は使いません</span></div>
+    <div class="ai-r"><span>作るもの</span><div class="seg"><button data-rkind="video" class="${RB.kind === 'video' ? 'on' : ''}">動画</button><button data-rkind="banner" class="${RB.kind === 'banner' ? 'on' : ''}">バナー</button></div></div>
     <div class="ai-r"><span>どの導線の広告</span><div class="seg">${AD_DATA.projects.map(p => `<button data-rp="${esc(p.id)}" class="${p.id === RB.proj ? 'on' : ''}">${esc(p.name)}</button>`).join('')}</div></div>
-    <div class="ai-a"><button class="btn primary" data-brief="codex">Codexで作る</button><button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
+    <div class="ai-a">${RB.kind === 'video' ? '<button class="btn primary" data-brief="claude">Claude Codeで作る</button><button class="btn" data-brief="codex">Codexで作る</button>' : '<button class="btn primary" data-brief="codex">Codexで作る</button>'}<button class="btn" data-brief="copy">依頼文をコピー</button><button class="btn" data-brief="show">依頼文を見る</button></div>
     <div class="ai-ok" id="aiOk"></div><textarea id="aiTxt" readonly ${open ? '' : 'hidden'}></textarea>`;
   $('#aiTxt').value = BRIEF;
 }
@@ -1498,11 +1538,12 @@ function render() {
 document.addEventListener('click', e => {
   if (S.calOpen && !e.target.closest('#cal,#calBtn')) { S.calOpen = false; S.pick = null; $('#cal').hidden = true; }
   if (NT.open && !e.target.closest('#ntPanel,#ntBtn')) { NT.open = false; $('#ntPanel').hidden = true; }
-  const t = e.target.closest('[data-rvad],[data-rp],[data-rk],[data-nt],[data-ntcr],[data-ntgo],[data-deal],[data-al],[data-fx],[data-gn],[data-sm],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
+  const t = e.target.closest('[data-rvad],[data-rp],[data-rkind],[data-rk],[data-nt],[data-ntcr],[data-ntgo],[data-deal],[data-al],[data-fx],[data-gn],[data-sm],[data-bk],[data-brief],[data-cal],[data-calm],[data-calx],[data-day],[data-trend],[data-home],[data-proj],[data-go],[data-d],[data-sort],[data-mode],[data-cr],[data-lp],[data-dev],[data-close]');
   if (e.target.id === 'shade') return closeDrawer();
   if (!t) return;
   const d = t.dataset;
   if (d.rp) { RB.proj = d.rp; rvAiRender(); return; }
+  if (d.rkind) { RB.kind = d.rkind; rvAiRender(); return; }
   if (d.rvad) return openRival(d.rvad);
   if (d.nt) { NT.open = !NT.open; ntRender(); return; }
   if (d.ntcr) { NT.open = false; if (d.ntp) enter(d.ntp); if (d.ntk) { B.kind = d.ntk; B.fix = d.ntf ? d.ntf.split(',') : []; } render(); openDrawer(d.ntcr); return; }
